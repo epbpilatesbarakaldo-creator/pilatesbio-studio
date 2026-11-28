@@ -1,0 +1,6 @@
+anatomia.glb — modelo anatómico derivado de Z-Anatomy (https://github.com/Z-Anatomy/Models-of-human-anatomy),
+a su vez basado en BodyParts3D. Licencia: Creative Commons Atribución-CompartirIgual 4.0 (CC BY-SA 4.0).
+Cambios: se han extraído los sistemas esquelético y muscular, se han eliminado fascias, ligamentos y estructuras
+pequeñas de cabeza y cuello, y la malla se ha simplificado y comprimido (gltfpack) para su uso en web.
+Este archivo derivado se distribuye bajo la misma licencia CC BY-SA 4.0.
+Proceso reproducible: scripts/za_export.py (Blender) + gltfpack -si 0.35 -cc -kn -ke.

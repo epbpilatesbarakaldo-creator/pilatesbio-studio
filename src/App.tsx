@@ -1,0 +1,93 @@
+import React, { useEffect, useState } from 'react';
+import { Activity, BookOpenCheck, Bone, Bot, ClipboardCheck, ClipboardList, Dumbbell, GraduationCap, Hand, Map, Microscope } from 'lucide-react';
+import { FREF_DEFAULT } from './data';
+import Generador from './pages/Generador';
+import Simulador from './pages/Simulador';
+import Anatomia from './pages/Anatomia';
+import Tutor from './pages/Tutor';
+import Biomecanica from './pages/Biomecanica';
+import Laboratorio from './pages/Laboratorio';
+import Evaluacion from './pages/Evaluacion';
+import Valoracion from './pages/Valoracion';
+import Manos from './pages/Manos';
+import CasosResueltos from './pages/CasosResueltos';
+import Directo, { ClaseDirecto } from './pages/Directo';
+import { cx } from './components/ui';
+
+export interface Global { equipos: string[]; nivel: number; duracion: number; pats: string[]; trimestre: number; altura: number; peso: number; fref: number; exFicha: string; simEx: string;
+  atlasSel: string; rutaSel: string; etapaSel: number; progreso: Record<string, number[]>; notas: Record<string, number>; testSel: string; evalTab: string;
+  tipoClase: string; modoGen: string; diasSemana: Record<string, string>; extraPrior: string[]; extraEvitar: string[]; valoracionNombre: string;
+  valoraciones: { nombre: string; fecha: string; res: Record<string, string> }[]; cadenaSel: string; atlasModo: string; casoResSel: string; directo: ClaseDirecto | null }
+const INICIAL: Global = { equipos: ['mat', 'reformer', 'cadillac', 'silla', 'barrel'], nivel: 2, duracion: 45, pats: [], trimestre: 2, altura: 170, peso: 68, fref: FREF_DEFAULT, exFicha: 'mat_hundred', simEx: 'ref_footwork',
+  atlasSel: 'gluteo_medio', rutaSel: '', etapaSel: 0, progreso: {}, notas: {}, testSel: '', evalTab: 'tests',
+  tipoClase: 'general', modoGen: 'sesion', diasSemana: { Lunes: 'general', 'Miércoles': 'core', Viernes: 'movilidad' }, extraPrior: [], extraEvitar: [], valoracionNombre: '', valoraciones: [], cadenaSel: 'lps', atlasModo: 'estructuras', casoResSel: '', directo: null };
+const CLAVE = 'pilatesbio-studio-v5';
+
+const VISTAS = [
+  { id: 'laboratorio', l: 'Laboratorio', largo: 'Laboratorio de rutas', icon: Map },
+  { id: 'generador', l: 'Generador', largo: 'Generador de clases', icon: ClipboardList },
+  { id: 'casos', l: 'Casos', largo: 'Casos resueltos', icon: BookOpenCheck },
+  { id: 'valoracion', l: 'Valoración', largo: 'Sesión de valoración', icon: ClipboardCheck },
+  { id: 'simulador', l: 'Simulador', largo: 'Simulador de fuerzas', icon: Activity },
+  { id: 'biomecanica', l: 'Biomecánica', largo: 'Biomecánica del ejercicio', icon: Microscope },
+  { id: 'manos', l: 'Manos', largo: 'Guiar con las manos', icon: Hand },
+  { id: 'anatomia', l: 'Atlas', largo: 'Atlas anatómico 3D', icon: Bone },
+  { id: 'evaluacion', l: 'Tests', largo: 'Tests y casos clínicos', icon: GraduationCap },
+  { id: 'tutor', l: 'Tutor', largo: 'Tutor biomecánico', icon: Bot },
+];
+const vistaDeHash = () => (VISTAS.some((v) => v.id === location.hash.slice(1)) || location.hash === '#directo' ? location.hash.slice(1) : 'laboratorio');
+
+export default function App() {
+  const [g, setGState] = useState<Global>(() => {
+    try { return { ...INICIAL, ...JSON.parse(localStorage.getItem(CLAVE) || '{}') }; } catch { return INICIAL; }
+  });
+  const setG = (p: Partial<Global>) => setGState((s) => ({ ...s, ...p }));
+  useEffect(() => { try { localStorage.setItem(CLAVE, JSON.stringify(g)); } catch { /* sin almacenamiento */ } }, [g]);
+
+  const [vista, setVista] = useState(vistaDeHash);
+  useEffect(() => { const f = () => { setVista(vistaDeHash()); window.scrollTo(0, 0); }; window.addEventListener('hashchange', f); return () => window.removeEventListener('hashchange', f); }, []);
+
+  return (
+    <div className="min-h-screen lg:flex">
+      <aside className="hidden w-64 shrink-0 flex-col bg-slate-900 p-5 text-slate-200 lg:flex lg:sticky lg:top-0 lg:h-screen">
+        <div className="mb-8 flex items-center gap-2 font-display text-lg font-bold text-white"><Dumbbell className="h-6 w-6 text-cobalt-500" />PilatesBio Studio</div>
+        <nav className="space-y-1">
+          {VISTAS.map((v) => (
+            <a key={v.id} href={`#${v.id}`} aria-current={vista === v.id ? 'page' : undefined}
+              className={cx('flex min-h-[44px] items-center gap-3 rounded-xl px-3 font-medium', vista === v.id ? 'bg-cobalt-600 text-white' : 'hover:bg-slate-800')}>
+              <v.icon className="h-5 w-5" />{v.largo}</a>
+          ))}
+        </nav>
+        <div className="mt-auto text-xs text-slate-400">Estudio Pilates Barakaldo · herramienta de estudio</div>
+      </aside>
+
+      <div className="min-w-0 flex-1">
+        <header className="flex items-center gap-2 bg-slate-900 px-4 py-3 font-display font-bold text-white lg:hidden"><Dumbbell className="h-5 w-5 text-cobalt-500" />PilatesBio Studio</header>
+        <main className="mx-auto max-w-7xl px-4 pb-28 pt-6 sm:px-6 lg:pb-10">
+          {vista === 'laboratorio' && <Laboratorio g={g} setG={setG} />}
+          {vista === 'evaluacion' && <Evaluacion g={g} setG={setG} />}
+          {vista === 'valoracion' && <Valoracion g={g} setG={setG} />}
+          {vista === 'manos' && <Manos g={g} setG={setG} />}
+          {vista === 'generador' && <Generador g={g} setG={setG} />}
+          {vista === 'casos' && <CasosResueltos g={g} setG={setG} />}
+          {vista === 'directo' && <Directo g={g} setG={setG} />}
+          {vista === 'simulador' && <Simulador g={g} setG={setG} />}
+          {vista === 'anatomia' && <Anatomia g={g} setG={setG} />}
+          {vista === 'biomecanica' && <Biomecanica g={g} setG={setG} />}
+          {vista === 'tutor' && <Tutor g={g} setG={setG} />}
+          <footer className="mt-10 border-t border-slate-200 pt-4 text-xs text-slate-500">
+            <b>Aviso legal:</b> PilatesBio Studio es una herramienta de apoyo profesional para instructores. No sustituye el diagnóstico ni la prescripción de un médico o fisioterapeuta. Los cálculos biomecánicos son modelos simplificados con fines formativos.
+          </footer>
+        </main>
+      </div>
+
+      <nav className="fixed inset-x-0 bottom-0 z-10 flex overflow-x-auto border-t border-slate-200 bg-white lg:hidden">
+        {VISTAS.map((v) => (
+          <a key={v.id} href={`#${v.id}`} aria-current={vista === v.id ? 'page' : undefined}
+            className={cx('flex min-h-[60px] min-w-[76px] flex-1 flex-col items-center justify-center gap-0.5 text-xs font-medium', vista === v.id ? 'text-cobalt-600' : 'text-slate-500')}>
+            <v.icon className="h-5 w-5" />{v.l}</a>
+        ))}
+      </nav>
+    </div>
+  );
+}

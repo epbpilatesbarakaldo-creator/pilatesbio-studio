@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{overflow-x:clip}
+input[type=range]{accent-color:#1f47d6}

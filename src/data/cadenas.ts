@@ -1,0 +1,95 @@
+type V = [number, number, number];
+export type Evidencia = 'Fuerte' | 'Moderada' | 'Limitada' | 'Sin evidencia' | 'No evaluada';
+
+export interface Cadena {
+  id: string; nombre: string; color: number; recorrido: string[]; funcion: string; pilates: string;
+  evidencia: Evidencia; evidenciaTexto: string; caminos: V[][]; implica: (e: any) => boolean;
+}
+
+const espejo = (p: V[]): V[] => p.map(([x, y, z]) => [-x, y, z]);
+const ambos = (p: V[]) => [p, espejo(p)];
+const M = (e: any, ...ms: string[]) => ms.some((m) => (e.movimientos || []).includes(m));
+const T = (e: any, ...ts: string[]) => ts.some((t) => e.tags.includes(t));
+const WILKE = 'Revisión sistemática de disecciones anatómicas (Wilke et al., 2016, Arch Phys Med Rehabil).';
+
+export const CADENAS: Cadena[] = [
+  { id: 'lps', nombre: 'Línea posterior superficial', color: 0x2f5bea, evidencia: 'Fuerte',
+    evidenciaTexto: `Las 3 transiciones verificadas en 14 estudios. ${WILKE}`,
+    recorrido: ['Fascia plantar', 'Tríceps sural', 'Isquiosurales', 'Ligamento sacrotuberoso', 'Erectores de la columna', 'Fascia epicraneal'],
+    funcion: 'Sostiene la postura erguida y produce la extensión de tronco y cadera; limita la flexión.',
+    pilates: 'Se acorta en Swan y Swimming y se alarga en Spine Stretch, Roll Up y Elephant.',
+    caminos: ambos([[0.09, 0.02, 0.05], [0.1, 0.04, -0.05], [0.1, 0.3, -0.08], [0.1, 0.47, -0.05], [0.1, 0.7, -0.09], [0.08, 0.86, -0.12], [0.035, 0.97, -0.115], [0.04, 1.2, -0.125], [0.03, 1.45, -0.09], [0.02, 1.6, -0.1], [0.02, 1.72, -0.01], [0.02, 1.68, 0.08]]),
+    implica: (e) => M(e, 'ext_tronco', 'ext_cadera', 'flex_plantar') || (T(e, 'flexion_espinal') || M(e, 'flex_tronco')) && M(e, 'ext_rodilla', 'flex_cadera') },
+  { id: 'las', nombre: 'Línea anterior superficial', color: 0xe5484d, evidencia: 'Sin evidencia',
+    evidenciaTexto: `Ninguna transición verificada en 7 estudios. ${WILKE}`,
+    recorrido: ['Extensores de los dedos y tibial anterior', 'Cuádriceps', 'Recto abdominal', 'Esternón', 'Esternocleidomastoideo'],
+    funcion: 'Equilibra a la línea posterior: flexión de tronco y cadera y extensión de rodilla.',
+    pilates: 'Se acorta en Hundred, Roll Up y Teaser y se alarga en Swan y Semi-Circle.',
+    caminos: ambos([[0.1, 0.04, 0.1], [0.1, 0.3, 0.04], [0.1, 0.48, 0.075], [0.1, 0.7, 0.09], [0.08, 0.95, 0.085], [0.04, 1.1, 0.125], [0.03, 1.35, 0.115], [0.05, 1.5, 0.05], [0.075, 1.6, -0.01]]),
+    implica: (e) => M(e, 'flex_tronco', 'ext_rodilla') || T(e, 'cabeza_elevada') },
+  { id: 'll', nombre: 'Línea lateral', color: 0xd97706, evidencia: 'Limitada',
+    evidenciaTexto: `2 de 5 transiciones verificadas en 10 estudios. ${WILKE}`,
+    recorrido: ['Peroneos', 'Cintilla iliotibial y tensor de la fascia lata', 'Glúteo medio', 'Oblicuos', 'Intercostales', 'Esternocleidomastoideo y esplenio'],
+    funcion: 'Estabiliza en el plano frontal e inclina el tronco; frena la inclinación hacia el lado contrario.',
+    pilates: 'Mermaid, Side Kick, plancha lateral y Side sit-ups.',
+    caminos: ambos([[0.13, 0.03, 0.0], [0.13, 0.3, 0.0], [0.135, 0.47, 0.0], [0.155, 0.7, 0.0], [0.16, 0.88, 0.0], [0.165, 0.98, 0.0], [0.175, 1.15, 0.0], [0.165, 1.35, 0.0], [0.07, 1.52, 0.0], [0.085, 1.62, 0.0]]),
+    implica: (e) => M(e, 'incl_tronco', 'abd_cadera', 'add_cadera', 'estab_lateral') || T(e, 'gluteo_medio', 'inclinacion_lateral') },
+  { id: 'le', nombre: 'Línea espiral', color: 0x7c3aed, evidencia: 'Moderada',
+    evidenciaTexto: `5 de 9 transiciones verificadas en 21 estudios. ${WILKE}`,
+    recorrido: ['Esplenio', 'Romboides del lado contrario', 'Serrato anterior', 'Oblicuo externo y oblicuo interno contrario', 'Tensor de la fascia lata y tibial anterior', 'Peroneo largo', 'Bíceps femoral', 'Erectores'],
+    funcion: 'Envuelve el cuerpo en doble hélice: rotación y equilibrio entre los dos lados.',
+    pilates: 'Saw, Spine Twist, Criss Cross y Corkscrew.',
+    caminos: [[[0.05, 1.6, -0.07], [-0.06, 1.37, -0.135], [-0.15, 1.3, 0.03], [0.0, 1.05, 0.13], [0.09, 0.95, 0.085], [0.14, 0.75, 0.04], [0.1, 0.3, 0.05], [0.08, 0.02, 0.04], [0.125, 0.3, -0.02], [0.12, 0.65, -0.07], [0.045, 0.9, -0.11], [0.04, 1.3, -0.12], [0.02, 1.58, -0.09]]],
+    implica: (e) => M(e, 'rot_tronco', 'circ_cadera', 'rot_ext_cadera') || T(e, 'flexion_rotacion', 'rotacion_espinal') },
+  { id: 'lfp', nombre: 'Línea frontal profunda', color: 0x059669, evidencia: 'No evaluada',
+    evidenciaTexto: 'No se incluyó en la revisión sistemática; su recorrido se apoya en descripciones anatómicas.',
+    recorrido: ['Tibial posterior', 'Aductores', 'Psoas ilíaco', 'Diafragma', 'Mediastino', 'Largo del cuello'],
+    funcion: 'El núcleo del cuerpo: sostiene el arco del pie, estabiliza la cadera y conecta respiración y columna.',
+    pilates: 'Respiración costal, Toe Taps, Arcos de fémur y Leg springs.',
+    caminos: ambos([[0.07, 0.03, 0.02], [0.09, 0.3, -0.02], [0.07, 0.47, 0.0], [0.06, 0.7, 0.0], [0.065, 0.85, 0.03], [0.03, 1.08, -0.03], [0.0, 1.18, 0.0], [0.0, 1.32, 0.0], [0.0, 1.5, 0.015], [0.0, 1.58, 0.0]]),
+    implica: (e) => M(e, 'estab_lumbar', 'flex_cadera', 'add_cadera') || T(e, 'respiracion') },
+  { id: 'lfpost', nombre: 'Línea funcional posterior', color: 0x0ea5e9, evidencia: 'Fuerte',
+    evidenciaTexto: `Las 3 transiciones verificadas en 8 estudios. ${WILKE}`,
+    recorrido: ['Dorsal ancho', 'Fascia toracolumbar', 'Glúteo mayor del lado contrario', 'Vasto lateral', 'Tendón rotuliano'],
+    funcion: 'Une brazo y pierna contrarios por la espalda: marcha, lanzamientos y estabilidad sacroilíaca.',
+    pilates: 'Swimming, Superman, Natación prep y Scooter.',
+    caminos: ambos([[0.21, 1.33, -0.05], [0.1, 1.15, -0.12], [0.0, 1.0, -0.12], [-0.09, 0.88, -0.14], [-0.145, 0.65, 0.0], [-0.1, 0.48, 0.075]]),
+    implica: (e) => (M(e, 'ext_cadera') && M(e, 'flex_hombro', 'ext_hombro')) || (T(e, 'asimetrico') && M(e, 'ext_cadera')) },
+  { id: 'lfant', nombre: 'Línea funcional anterior', color: 0xdb2777, evidencia: 'Fuerte',
+    evidenciaTexto: `Sus 2 transiciones verificadas. ${WILKE}`,
+    recorrido: ['Pectoral mayor (porción inferior)', 'Vaina de los rectos', 'Pubis', 'Aductor largo del lado contrario'],
+    funcion: 'Une brazo y pierna contrarios por delante: rotación con flexión y lanzamientos.',
+    pilates: 'Criss Cross, Saw y Teaser.',
+    caminos: ambos([[0.2, 1.35, 0.03], [0.08, 1.25, 0.11], [0.04, 1.0, 0.125], [0.0, 0.87, 0.075], [-0.07, 0.72, 0.035], [-0.09, 0.58, 0.01]]),
+    implica: (e) => M(e, 'flex_tronco') && (M(e, 'rot_tronco', 'flex_hombro', 'add_hombro') || T(e, 'flexion_rotacion')) },
+  { id: 'lsab', nombre: 'Línea superficial anterior del brazo', color: 0xf97316, evidencia: 'No evaluada',
+    evidenciaTexto: 'Las líneas del brazo no se incluyeron en la revisión sistemática.',
+    recorrido: ['Pectoral mayor y dorsal ancho', 'Septo intermuscular medial', 'Flexores del antebrazo', 'Túnel carpiano'],
+    funcion: 'Lleva el brazo hacia el cuerpo y hacia abajo; activa en tracciones y apoyos.',
+    pilates: 'Arm series, Pulling Straps y Rowing.',
+    caminos: ambos([[0.08, 1.3, 0.1], [0.2, 1.38, 0.035], [0.225, 1.15, 0.01], [0.245, 0.9, 0.035]]),
+    implica: (e) => M(e, 'ext_hombro', 'add_hombro', 'abd_hombro_h') },
+  { id: 'lpab', nombre: 'Línea profunda anterior del brazo', color: 0x84cc16, evidencia: 'No evaluada',
+    evidenciaTexto: 'Las líneas del brazo no se incluyeron en la revisión sistemática.',
+    recorrido: ['Pectoral menor', 'Coracoides', 'Bíceps y coracobraquial', 'Radio', 'Musculatura tenar'],
+    funcion: 'Estabiliza la escápula por delante y controla el pulgar y el antebrazo.',
+    pilates: 'Apoyos sobre manos: Elephant, Long Stretch y planchas.',
+    caminos: ambos([[0.1, 1.33, 0.085], [0.16, 1.4, 0.045], [0.22, 1.2, 0.025], [0.24, 0.95, 0.025], [0.25, 0.85, 0.02]]),
+    implica: (e) => M(e, 'protr_escapula') || T(e, 'apoyo_manos_carga_alta', 'apoyo_manos_carga_parcial') },
+  { id: 'lsbp', nombre: 'Línea superficial posterior del brazo', color: 0x14b8a6, evidencia: 'No evaluada',
+    evidenciaTexto: 'Las líneas del brazo no se incluyeron en la revisión sistemática.',
+    recorrido: ['Trapecio', 'Deltoides', 'Septo intermuscular lateral', 'Extensores del antebrazo'],
+    funcion: 'Eleva y separa el brazo del cuerpo.',
+    pilates: 'Brazos por encima de la cabeza: Swimming, Mermaid y Roll Up.',
+    caminos: ambos([[0.05, 1.45, -0.085], [0.22, 1.41, -0.025], [0.24, 1.15, -0.02], [0.25, 0.9, -0.02]]),
+    implica: (e) => M(e, 'flex_hombro', 'abd_hombro') || T(e, 'overhead') },
+  { id: 'lppb', nombre: 'Línea profunda posterior del brazo', color: 0x64748b, evidencia: 'No evaluada',
+    evidenciaTexto: 'Las líneas del brazo no se incluyeron en la revisión sistemática.',
+    recorrido: ['Romboides y elevador de la escápula', 'Manguito rotador', 'Tríceps', 'Cúbito', 'Musculatura hipotenar'],
+    funcion: 'Estabiliza la escápula por detrás y el hombro en apoyos y empujes.',
+    pilates: 'Triceps press, Push Up y Chest expansion.',
+    caminos: ambos([[0.05, 1.36, -0.135], [0.15, 1.38, -0.105], [0.225, 1.15, -0.06], [0.24, 0.9, -0.035], [0.245, 0.85, -0.02]]),
+    implica: (e) => M(e, 'retr_escapula', 'depr_escapula', 'ext_codo') || T(e, 'escapula_estabilidad') },
+];
+
+export const cadenasDe = (ex: any) => CADENAS.filter((c) => c.implica(ex));

@@ -1,0 +1,1 @@
+export default { content: ['./index.html','./src/**/*.{ts,tsx}'], theme: { extend: { colors: { cobalt: { 50:'#eef3ff',100:'#dbe5ff',500:'#2f5bea',600:'#1f47d6',700:'#1a3bb0' } }, fontFamily: { sans: ['Inter','system-ui','sans-serif'], display: ['Sora','Inter','sans-serif'] } } }, plugins: [] };
