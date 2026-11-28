@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "esbuild tests/engine.test.ts --bundle --platform=node --outfile=.tmp/t.cjs && node .tmp/t.cjs"
+    "test": "./scripts/test.sh"
   },
   "dependencies": {
     "lucide-react": "0.454.0",

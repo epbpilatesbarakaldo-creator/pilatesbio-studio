@@ -1,0 +1,19 @@
+# PilatesBio Studio — guía para Claude
+
+App de Andoni (Estudio Pilates Barakaldo). Responde siempre en español; Andoni prefiere recomendaciones directas.
+
+## Estructura
+- `src/data/pilatesbio-data.json`: ejercicios (159), patologías (42), vocabulario de tags, muelles. Ampliaciones con `scripts/ampliar*.py`.
+- `src/data/casosResueltos.ts`: 42 casos resueltos (uno por patología, 3 fases). `src/data/casos.ts` deriva de ellos los casos interactivos.
+- `src/engine/rules.ts`: motor de reglas (excluir → sustituir → precauciones). Toda recomendación debe pasar por él.
+- Páginas en `src/pages/` (Generador, Casos resueltos, Directo, Tutor con IA, Atlas, etc.).
+
+## Comprobaciones obligatorias antes de publicar
+1. `npm ci` (si no hay node_modules) · `npx tsc --noEmit -p .` · `npm test` (incluye validar que ningún ejercicio de los casos resueltos esté excluido por el motor) · `npm run build`.
+2. Nada de datos clínicos inventados: cada ejercicio nuevo con tags correctos del vocabulario; si un tag de riesgo falta, el motor dejará pasar algo peligroso.
+
+## Publicar
+- Código en `main`. `./scripts/publicar.sh` construye y actualiza la rama `deploy`; luego `git push origin main deploy`.
+- La web (https://estudiopilatesbarakaldo.es/app-pilates/) se actualiza sola: `httpdocs/_deploy/actualizar.php` comprueba la rama `deploy` cada 5 min cuando alguien abre la app. Forzar y verificar: WebFetch a `https://estudiopilatesbarakaldo.es/_deploy/actualizar.php?ya` (debe dar `"actualizada":true` o `"sin cambios"` con el SHA corto del último commit de `deploy`).
+- Copia en Claude: artefacto `d386765d-f4c8-44ff-bfe6-2605da9a3cc9` (publish_files de `dist/index.html`, base_version de get_artifact). Declara `assets` y `sample`.
+- No toques `despliegue/actualizar.php` salvo que el despliegue esté roto.
