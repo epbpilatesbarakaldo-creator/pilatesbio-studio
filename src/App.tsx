@@ -64,7 +64,7 @@ export default function App() {
               <v.icon className="h-5 w-5" />{v.largo}</a>
           ))}
         </nav>
-        <div className="mt-auto text-xs text-slate-400">Estudio Pilates Barakaldo · herramienta de estudio</div>
+        <div className="mt-auto text-xs text-slate-400">Estudio Pilates Barakaldo · herramienta de estudio<br />Versión {__VERSION__}</div>
       </aside>
 
       <div className="min-w-0 flex-1">
@@ -85,6 +85,7 @@ export default function App() {
           {vista === 'tutor' && <Tutor g={g} setG={setG} />}
           <footer className="mt-10 border-t border-slate-200 pt-4 text-xs text-slate-500">
             <b>Aviso legal:</b> PilatesBio Studio es una herramienta de apoyo profesional para instructores. No sustituye el diagnóstico ni la prescripción de un médico o fisioterapeuta. Los cálculos biomecánicos son modelos simplificados con fines formativos.
+            <span className="mt-1 block">Versión {__VERSION__}</span>
           </footer>
         </main>
       </div>
