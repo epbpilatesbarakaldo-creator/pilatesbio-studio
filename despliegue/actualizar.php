@@ -26,7 +26,7 @@ function pedir(string $url, ?string $archivo = null): array {
   $ch = curl_init($url);
   $fp = $archivo ? fopen($archivo, 'wb') : null;
   curl_setopt_array($ch, [CURLOPT_FOLLOWLOCATION => true, CURLOPT_TIMEOUT => 120, CURLOPT_USERAGENT => 'pilatesbio-actualizador',
-    CURLOPT_HTTPHEADER => ['Accept: application/vnd.github+json']] + ($fp ? [CURLOPT_FILE => $fp] : [CURLOPT_RETURNTRANSFER => true]));
+    ] + ($fp ? [CURLOPT_FILE => $fp] : [CURLOPT_RETURNTRANSFER => true]));
   $cuerpo = curl_exec($ch);
   $http = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
   curl_close($ch); if ($fp) fclose($fp);
@@ -50,10 +50,11 @@ if (($ahora - (int)($estado['comprobado'] ?? 0)) < ESPERA && !isset($_GET['ya'])
   responder(['ok' => true, 'actualizada' => false, 'version' => $estado['sha'] ?? null, 'msg' => 'comprobado hace poco']);
 
 // 1) ¿Hay versión nueva?
-[$http, $json] = pedir('https://api.github.com/repos/' . REPO . '/commits/' . RAMA);
+// Se lee la lista de ramas del protocolo git (no gasta el límite de la API de GitHub)
+[$http, $refs] = pedir('https://github.com/' . REPO . '.git/info/refs?service=git-upload-pack');
 $estado['comprobado'] = $ahora;
 @file_put_contents($estadoRuta, json_encode($estado));
-$sha = json_decode($json, true)['sha'] ?? null;
+$sha = preg_match('~([0-9a-f]{40}) refs/heads/' . preg_quote(RAMA, '~') . '\b~', $refs, $m) ? $m[1] : null;
 if ($http !== 200 || !$sha) { anotar($log, "GitHub $http"); responder(['ok' => false, 'error' => "GitHub respondió $http"], 502); }
 if (($estado['sha'] ?? '') === $sha && is_file($destino . '/index.html'))
   responder(['ok' => true, 'actualizada' => false, 'version' => substr($sha, 0, 7), 'msg' => 'sin cambios']);
