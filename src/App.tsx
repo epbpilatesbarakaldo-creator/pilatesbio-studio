@@ -45,6 +45,12 @@ export default function App() {
   useEffect(() => { try { localStorage.setItem(CLAVE, JSON.stringify(g)); } catch { /* sin almacenamiento */ } }, [g]);
 
   const [vista, setVista] = useState(vistaDeHash);
+  // En la web del estudio, comprueba si hay versión nueva publicada en GitHub
+  const [nueva, setNueva] = useState(false);
+  useEffect(() => {
+    if (!/estudiopilatesbarakaldo\.es$/.test(location.hostname)) return;
+    fetch('/_deploy/actualizar.php', { cache: 'no-store' }).then((r) => r.json()).then((j) => { if (j?.actualizada) setNueva(true); }).catch(() => {});
+  }, []);
   useEffect(() => { const f = () => { setVista(vistaDeHash()); window.scrollTo(0, 0); }; window.addEventListener('hashchange', f); return () => window.removeEventListener('hashchange', f); }, []);
 
   return (
@@ -63,6 +69,8 @@ export default function App() {
 
       <div className="min-w-0 flex-1">
         <header className="flex items-center gap-2 bg-slate-900 px-4 py-3 font-display font-bold text-white lg:hidden"><Dumbbell className="h-5 w-5 text-cobalt-500" />PilatesBio Studio</header>
+        {nueva && <div role="status" className="sticky top-0 z-20 flex items-center justify-center gap-3 bg-emerald-600 px-4 py-2 text-sm font-medium text-white">Hay una versión nueva de la app
+          <button onClick={() => location.reload()} className="min-h-[36px] rounded-lg bg-white/20 px-3 hover:bg-white/30">Recargar</button></div>}
         <main className="mx-auto max-w-7xl px-4 pb-28 pt-6 sm:px-6 lg:pb-10">
           {vista === 'laboratorio' && <Laboratorio g={g} setG={setG} />}
           {vista === 'evaluacion' && <Evaluacion g={g} setG={setG} />}

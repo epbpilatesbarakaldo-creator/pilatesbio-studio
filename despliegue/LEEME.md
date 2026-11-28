@@ -1,7 +1,8 @@
 # Despliegue en Plesk sin la extensión Git
 
-- `actualizar.php` → subir a `httpdocs/_deploy/actualizar.php`
-- `pilatesbio-config.php` → subir al directorio raíz de la suscripción (junto a `httpdocs`, NO dentro). Contiene el token de GitHub (solo lectura del repo) y el secreto del webhook; no está en el repositorio.
-- Webhook de GitHub: `https://estudiopilatesbarakaldo.es/_deploy/actualizar.php`, tipo `application/json`, secreto = el de la configuración, evento `push`.
-- Prueba manual: `https://estudiopilatesbarakaldo.es/_deploy/actualizar.php?clave=SECRETO`
-- Registro: `pilatesbio-actualizar.log` junto a `httpdocs`. La versión anterior queda en `httpdocs/app-pilates.anterior/`.
+`actualizar.php` va en `httpdocs/_deploy/actualizar.php`. No necesita configuración ni token (el repositorio es público).
+
+La app lo llama al abrirse en estudiopilatesbarakaldo.es. Cada 5 minutos como mucho, consulta el último commit de la rama `deploy`; si es nuevo, descarga el zip, lo instala en `httpdocs/app-pilates/` y deja la versión anterior en `httpdocs/app-pilates.anterior/`. La app muestra entonces «Nueva versión · Recargar».
+
+Forzar la comprobación: `https://estudiopilatesbarakaldo.es/_deploy/actualizar.php?ya`
+Registro: `pilatesbio-actualizar.log` en la raíz de la suscripción.
