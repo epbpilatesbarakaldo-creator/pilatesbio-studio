@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "meta": {
     "app": "PilatesBio Studio",
     "nota": "Contenido orientativo para instructores. Las reglas no sustituyen la valoración de fisioterapeuta o médico.",
@@ -171,9 +171,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "fund_arcos_femur",
-        "mat_toe_taps",
-        "mat_double_leg_stretch"
+        "mat_double_leg_stretch",
+        "mat_criss_cross",
+        "mat_rolling_ball"
       ],
       "movimientos": [
         "flex_tronco",
@@ -247,9 +247,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_toe_taps",
-        "fund_arcos_femur",
-        "cad_roll_down"
+        "cad_roll_down",
+        "mat_open_leg_rocker_prep",
+        "mat_rest_position"
       ],
       "movimientos": [
         "flex_tronco",
@@ -303,9 +303,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_toe_taps",
+        "mat_roll_up",
         "mat_teaser_prep",
-        "mat_roll_up"
+        "mat_rolling_ball"
       ],
       "movimientos": [
         "flex_tronco",
@@ -362,8 +362,8 @@
       ],
       "sustitutos": [
         "fund_arcos_femur",
-        "fund_costal_oposicion",
-        "fund_liberar_cadera"
+        "fund_liberar_cadera",
+        "fund_respiracion"
       ],
       "movimientos": [
         "flex_cadera",
@@ -489,8 +489,8 @@
       ],
       "sustitutos": [
         "mat_swan_neck_roll",
-        "mat_spine_stretch",
-        "mat_mermaid"
+        "ref_down_stretch",
+        "sc_swan"
       ],
       "movimientos": [
         "ext_tronco",
@@ -616,7 +616,7 @@
       "sustitutos": [
         "ref_bridging",
         "fund_liberar_cadera",
-        "fund_costal_oposicion"
+        "ref_running"
       ],
       "movimientos": [
         "ext_rodilla",
@@ -680,8 +680,8 @@
       ],
       "sustitutos": [
         "ref_bridging",
-        "mat_shoulder_bridge",
-        "mat_one_leg_circle"
+        "mat_one_leg_circle",
+        "mat_shoulder_bridge"
       ],
       "movimientos": [
         "ext_cadera",
@@ -753,8 +753,8 @@
       ],
       "sustitutos": [
         "fund_superman",
-        "ref_knee_stretch",
-        "mat_leg_pull_front"
+        "fund_hover",
+        "ref_short_box_flat"
       ],
       "movimientos": [
         "flex_hombro_ext",
@@ -816,7 +816,7 @@
       "sustitutos": [
         "chair_hamstring3",
         "mat_spine_stretch",
-        "ref_mermaid"
+        "chair_spine_stretch"
       ],
       "movimientos": [
         "ext_cadera",
@@ -873,9 +873,9 @@
         "Extender la lumbar"
       ],
       "sustitutos": [
-        "ref_rowing",
-        "cad_arm_springs",
-        "ref_arms_supine"
+        "sc_apertura",
+        "acc_foam_toracico",
+        "ref_rowing"
       ],
       "movimientos": [
         "ext_hombro",
@@ -941,8 +941,8 @@
       ],
       "sustitutos": [
         "ref_footwork",
-        "chair_triceps_press",
-        "ref_bridging"
+        "ref_bridging",
+        "chair_triceps_press"
       ],
       "movimientos": [
         "ext_rodilla",
@@ -1075,9 +1075,9 @@
         "Hombros elevados"
       ],
       "sustitutos": [
-        "ref_elephant",
-        "chair_spine_twist",
-        "chair_spine_stretch"
+        "sc_apertura",
+        "acc_foam_toracico",
+        "ref_rowing"
       ],
       "movimientos": [
         "ext_tronco",
@@ -1130,8 +1130,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "fund_rotacion_lateral",
-        "fund_arcos_femur",
-        "fund_liberar_cadera"
+        "chair_spine_twist",
+        "mat_spine_twist"
       ],
       "movimientos": [
         "rot_tronco",
@@ -1192,8 +1192,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "fund_costal_oposicion",
-        "fund_arcos_femur",
-        "fund_liberar_cadera"
+        "chair_spine_twist",
+        "mat_spine_twist"
       ],
       "movimientos": [
         "rot_tronco",
@@ -1253,9 +1253,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "ref_rowing",
-        "fund_rotacion_lateral",
-        "fund_liberar_cadera"
+        "acc_foam_toracico",
+        "sc_apertura",
+        "ref_rowing"
       ],
       "movimientos": [
         "ext_tronco",
@@ -1317,7 +1317,7 @@
       "sustitutos": [
         "fund_liberar_cadera",
         "mat_toe_taps",
-        "fund_costal_oposicion"
+        "fund_respiracion"
       ],
       "movimientos": [
         "flex_cadera",
@@ -1366,8 +1366,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "fund_arcos_femur",
-        "fund_costal_oposicion",
-        "mat_toe_taps"
+        "mat_toe_taps",
+        "fund_respiracion"
       ],
       "movimientos": [
         "ext_rodilla",
@@ -1478,9 +1478,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "cad_roll_down",
+        "fund_arcos_femur",
         "fund_liberar_cadera",
-        "fund_arcos_femur"
+        "fund_respiracion"
       ],
       "movimientos": [
         "flex_tronco",
@@ -1537,8 +1537,8 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "acc_puente_aro",
         "mat_inner_thigh",
+        "acc_puente_aro",
         "mat_shoulder_bridge"
       ],
       "movimientos": [
@@ -1597,9 +1597,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "fund_gato",
-        "fund_superman",
-        "mat_open_leg_rocker_prep"
+        "mat_open_leg_rocker_prep",
+        "mat_rest_position",
+        "cad_roll_down"
       ],
       "movimientos": [
         "flex_tronco",
@@ -1661,9 +1661,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_toe_taps",
         "mat_teaser_prep",
-        "mat_roll_up"
+        "mat_roll_up",
+        "mat_rolling_ball"
       ],
       "movimientos": [
         "flex_tronco",
@@ -1715,9 +1715,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_toe_taps",
         "mat_roll_up",
-        "fund_costal_oposicion"
+        "mat_teaser_prep",
+        "mat_rolling_ball"
       ],
       "movimientos": [
         "rot_tronco",
@@ -1773,9 +1773,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_mermaid",
-        "fund_costal_oposicion",
-        "chair_spine_twist"
+        "chair_spine_stretch",
+        "cad_roll_down",
+        "cad_roll_back"
       ],
       "movimientos": [
         "flex_tronco"
@@ -1823,9 +1823,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_toe_taps",
         "mat_spine_stretch",
-        "mat_side_circles"
+        "cad_roll_down",
+        "chair_spine_stretch"
       ],
       "movimientos": [
         "ext_rodilla",
@@ -1885,8 +1885,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_toe_taps",
-        "fund_liberar_cadera",
-        "fund_arcos_femur"
+        "fund_arcos_femur",
+        "fund_liberar_cadera"
       ],
       "movimientos": [
         "circ_cadera",
@@ -1956,8 +1956,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_spine_stretch",
-        "chair_spine_twist",
-        "mat_mermaid"
+        "chair_spine_stretch",
+        "cad_roll_down"
       ],
       "movimientos": [
         "rot_tronco",
@@ -2005,9 +2005,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_spine_stretch",
-        "mat_mermaid",
-        "ref_mermaid"
+        "acc_foam_toracico",
+        "sc_apertura",
+        "fund_unipodal"
       ],
       "movimientos": [
         "ext_tronco",
@@ -2056,8 +2056,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_spine_stretch",
-        "mat_mermaid",
-        "fund_costal_oposicion"
+        "chair_spine_stretch",
+        "cad_roll_down"
       ],
       "movimientos": [
         "flex_tronco",
@@ -2157,8 +2157,8 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_side_up_down",
         "mat_side_kick",
+        "mat_side_up_down",
         "mat_inner_thigh"
       ],
       "movimientos": [
@@ -2207,8 +2207,8 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "acc_puente_aro",
         "mat_side_circles",
+        "acc_puente_aro",
         "mat_one_leg_circle"
       ],
       "movimientos": [
@@ -2258,9 +2258,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_corkscrew_prep",
-        "mat_toe_taps",
-        "mat_one_leg_circle"
+        "mat_open_leg_rocker_prep",
+        "mat_rest_position",
+        "mat_spine_stretch"
       ],
       "movimientos": [
         "flex_tronco",
@@ -2327,8 +2327,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_swan_neck_roll",
-        "mat_spine_stretch",
-        "mat_mermaid"
+        "acc_fitball_extension",
+        "sc_swan"
       ],
       "movimientos": [
         "ext_cadera",
@@ -2385,7 +2385,7 @@
       "sustitutos": [
         "ref_mermaid",
         "chair_mermaid",
-        "mat_spine_stretch"
+        "mat_spine_twist"
       ],
       "movimientos": [
         "incl_tronco",
@@ -2433,9 +2433,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "fund_gato",
-        "mat_mermaid",
-        "mat_open_leg_rocker_prep"
+        "mat_open_leg_rocker_prep",
+        "mat_rest_position",
+        "cad_roll_down"
       ],
       "movimientos": [
         "flex_tronco",
@@ -2607,8 +2607,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_open_leg_rocker_prep",
-        "fund_superman",
-        "mat_toe_taps"
+        "ref_short_box_round",
+        "ref_stomach_massage"
       ],
       "movimientos": [
         "flex_tronco",
@@ -2676,9 +2676,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "ref_elephant",
-        "chair_hamstring3",
-        "chair_spine_stretch"
+        "fund_superman",
+        "fund_dead_bug",
+        "chair_triceps_press"
       ],
       "movimientos": [
         "flex_tronco",
@@ -2728,8 +2728,8 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_teaser_prep",
         "mat_roll_up",
+        "mat_teaser_prep",
         "sc_teaser"
       ],
       "movimientos": [
@@ -2903,9 +2903,9 @@
         "Colgarse de la correa"
       ],
       "sustitutos": [
-        "ref_short_box_flat",
-        "mat_toe_taps",
-        "bar_side_sit_ups"
+        "cad_roll_down",
+        "chair_spine_stretch",
+        "ref_rowing_back"
       ],
       "movimientos": [
         "flex_tronco",
@@ -2957,8 +2957,8 @@
       ],
       "sustitutos": [
         "mat_toe_taps",
-        "fund_liberar_cadera",
-        "fund_arcos_femur"
+        "fund_arcos_femur",
+        "fund_liberar_cadera"
       ],
       "movimientos": [
         "ext_cadera",
@@ -3127,9 +3127,9 @@
         "Rotar el tronco"
       ],
       "sustitutos": [
-        "chair_mermaid",
         "mat_mermaid",
-        "mat_spine_stretch"
+        "chair_mermaid",
+        "ref_rowing"
       ],
       "movimientos": [
         "incl_tronco",
@@ -3240,8 +3240,8 @@
         "Arquear al subir los brazos"
       ],
       "sustitutos": [
-        "chair_triceps_press",
         "cad_arm_springs",
+        "chair_triceps_press",
         "ref_rowing"
       ],
       "movimientos": [
@@ -3298,9 +3298,9 @@
         "Tirar con los brazos"
       ],
       "sustitutos": [
-        "fund_arcos_femur",
-        "fund_liberar_cadera",
-        "fund_rotacion_lateral"
+        "cad_roll_back",
+        "chair_spine_stretch",
+        "mat_spine_stretch"
       ],
       "movimientos": [
         "flex_tronco"
@@ -3354,9 +3354,9 @@
         "Despegar la pelvis"
       ],
       "sustitutos": [
-        "ref_bridging",
         "mat_shoulder_bridge",
-        "acc_puente_aro"
+        "acc_puente_aro",
+        "ref_bridging"
       ],
       "movimientos": [
         "ext_cadera",
@@ -3470,7 +3470,7 @@
       "sustitutos": [
         "mat_swan_neck_roll",
         "fund_porteria",
-        "ref_rowing"
+        "sc_swan"
       ],
       "movimientos": [
         "ext_tronco",
@@ -3524,9 +3524,9 @@
         "Hundir las escápulas"
       ],
       "sustitutos": [
-        "ref_knee_stretch",
-        "ref_elephant",
-        "chair_spine_stretch"
+        "fund_superman",
+        "fund_hover",
+        "fund_dead_bug"
       ],
       "movimientos": [
         "flex_tronco",
@@ -3580,8 +3580,8 @@
         "Arquear al tirar"
       ],
       "sustitutos": [
-        "ref_rowing",
         "ref_arms_supine",
+        "ref_rowing",
         "chair_triceps_press"
       ],
       "movimientos": [
@@ -3691,9 +3691,9 @@
         "Tirar con los brazos"
       ],
       "sustitutos": [
-        "mat_corkscrew_prep",
         "ref_short_box_round",
-        "ref_short_box_flat"
+        "chair_washer_woman",
+        "mat_open_leg_rocker_prep"
       ],
       "movimientos": [
         "flex_tronco",
@@ -3745,9 +3745,9 @@
         "Perder la elongación"
       ],
       "sustitutos": [
-        "mat_toe_taps",
+        "ref_short_box_round",
         "ref_stomach_massage",
-        "ref_short_box_round"
+        "mat_open_leg_rocker_prep"
       ],
       "movimientos": [
         "flex_cadera",
@@ -3800,8 +3800,8 @@
         "Peso en el cuello"
       ],
       "sustitutos": [
-        "ref_elephant",
         "mat_spine_stretch",
+        "ref_elephant",
         "chair_hamstring3"
       ],
       "movimientos": [
@@ -3912,8 +3912,8 @@
       ],
       "sustitutos": [
         "chair_seated_pumping",
-        "mat_side_up_down",
-        "mat_side_kick"
+        "mat_side_kick",
+        "mat_side_up_down"
       ],
       "movimientos": [
         "ext_cadera",
@@ -4019,9 +4019,9 @@
         "Cargar el peso en las manos"
       ],
       "sustitutos": [
-        "chair_spine_twist",
         "mat_spine_stretch",
-        "chair_mermaid"
+        "cad_roll_down",
+        "cad_roll_back"
       ],
       "movimientos": [
         "flex_tronco",
@@ -4071,7 +4071,7 @@
       "sustitutos": [
         "mat_swan_neck_roll",
         "chair_swan_front",
-        "ref_mermaid"
+        "sc_swan"
       ],
       "movimientos": [
         "ext_tronco",
@@ -4117,9 +4117,9 @@
         "Tirar del cuello"
       ],
       "sustitutos": [
-        "mat_toe_taps",
-        "ref_short_box_flat",
-        "ref_mermaid"
+        "ref_mermaid",
+        "ref_short_box_side",
+        "mat_mermaid"
       ],
       "movimientos": [
         "incl_tronco"
@@ -4165,9 +4165,9 @@
         "Hiperextensión lumbar"
       ],
       "sustitutos": [
-        "ref_bridging",
-        "mat_shoulder_bridge_kick",
-        "mat_shoulder_bridge"
+        "ref_semi_circle",
+        "sc_apertura",
+        "acc_foam_toracico"
       ],
       "movimientos": [
         "ext_cadera",
@@ -4276,9 +4276,9 @@
         "Forzar el cuello"
       ],
       "sustitutos": [
-        "fund_costal_oposicion",
-        "fund_rotacion_lateral",
-        "fund_arcos_femur"
+        "fund_arcos_femur",
+        "fund_respiracion",
+        "ref_footwork"
       ],
       "movimientos": [
         "ext_tronco",
@@ -4325,9 +4325,9 @@
         "Impulsarse con los brazos"
       ],
       "sustitutos": [
-        "mat_corkscrew_prep",
-        "sc_leg_circles",
-        "ref_short_box_round"
+        "ref_short_box_round",
+        "chair_washer_woman",
+        "mat_open_leg_rocker_prep"
       ],
       "movimientos": [
         "flex_tronco",
@@ -4375,8 +4375,8 @@
         "Hundirse en el hombro"
       ],
       "sustitutos": [
-        "mat_side_up_down",
         "mat_side_kick",
+        "mat_side_up_down",
         "mat_side_circles"
       ],
       "movimientos": [
@@ -4524,9 +4524,9 @@
         "Extender la lumbar"
       ],
       "sustitutos": [
-        "fund_costal_oposicion",
-        "fund_rotacion_lateral",
-        "fund_arcos_femur"
+        "fund_arcos_femur",
+        "fund_respiracion",
+        "fund_liberar_cadera"
       ],
       "movimientos": [
         "ext_tronco"
@@ -4583,9 +4583,9 @@
         "Caer de golpe"
       ],
       "sustitutos": [
-        "ref_bridging",
-        "cad_leg_springs",
-        "mat_shoulder_bridge"
+        "mat_control_balance",
+        "chair_hamstring3",
+        "ref_knee_stretch"
       ],
       "movimientos": [
         "flex_tronco",
@@ -4643,8 +4643,8 @@
       ],
       "sustitutos": [
         "ref_short_box_flat",
-        "ref_mermaid",
-        "ref_elephant"
+        "fund_liberar_cadera",
+        "ref_footwork"
       ],
       "movimientos": [
         "ext_tronco",
@@ -4709,9 +4709,9 @@
         "Balancear el tronco"
       ],
       "sustitutos": [
-        "ref_short_box_flat",
-        "ref_footwork",
-        "chair_seated_pumping"
+        "ref_elephant",
+        "cad_roll_down",
+        "chair_spine_stretch"
       ],
       "movimientos": [
         "ext_rodilla",
@@ -4767,8 +4767,8 @@
       ],
       "sustitutos": [
         "ref_elephant",
-        "mat_push_up",
-        "chair_hamstring3"
+        "chair_hamstring3",
+        "ref_short_spine"
       ],
       "movimientos": [
         "flex_cadera",
@@ -4816,9 +4816,9 @@
         "Forzar la flexión lumbar"
       ],
       "sustitutos": [
-        "cad_leg_springs",
-        "mat_one_leg_circle",
-        "mat_spine_stretch"
+        "mat_spine_stretch",
+        "mat_saw",
+        "cad_push_through_sentado"
       ],
       "movimientos": [
         "flex_tronco",
@@ -4869,9 +4869,9 @@
         "Inclinarse"
       ],
       "sustitutos": [
-        "chair_spine_stretch",
-        "mat_spine_stretch",
-        "chair_mermaid"
+        "mat_spine_twist",
+        "fund_costal_oposicion",
+        "fund_rotacion_lateral"
       ],
       "movimientos": [
         "rot_tronco"
@@ -4924,9 +4924,9 @@
         "Hundirse en las escápulas"
       ],
       "sustitutos": [
-        "mat_leg_pull_front",
-        "mat_push_up",
-        "chair_triceps_press"
+        "chair_washer_woman",
+        "cad_breathing",
+        "mat_rolling_ball"
       ],
       "movimientos": [
         "flex_cadera",
@@ -4980,7 +4980,7 @@
       "sustitutos": [
         "chair_spine_stretch",
         "ref_elephant",
-        "chair_spine_twist"
+        "mat_spine_stretch"
       ],
       "movimientos": [
         "flex_cadera",
@@ -5053,7 +5053,7 @@
       "sustitutos": [
         "mat_roll_up",
         "mat_open_leg_rocker_prep",
-        "mat_toe_taps"
+        "mat_rolling_ball"
       ]
     },
     {
@@ -5174,8 +5174,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "chair_spine_twist",
-        "fund_rotacion_lateral",
-        "fund_costal_oposicion"
+        "fund_costal_oposicion",
+        "fund_rotacion_lateral"
       ]
     },
     {
@@ -5239,9 +5239,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "cad_roll_back",
         "mat_spine_stretch",
-        "fund_dead_bug"
+        "cad_roll_back",
+        "mat_rollover"
       ]
     },
     {
@@ -5301,9 +5301,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "cad_roll_back",
         "mat_spine_stretch",
-        "fund_arcos_femur"
+        "cad_roll_back",
+        "mat_control_balance"
       ]
     },
     {
@@ -5354,9 +5354,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "mat_toe_taps",
-        "mat_corkscrew_prep",
-        "fund_hover"
+        "fund_costal_oposicion",
+        "ref_short_box_twist",
+        "fund_rotacion_lateral"
       ]
     },
     {
@@ -5427,8 +5427,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "mat_teaser_prep",
-        "fund_dead_bug",
-        "mat_toe_taps"
+        "mat_rolling_ball",
+        "mat_open_leg_rocker"
       ]
     },
     {
@@ -5489,9 +5489,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "mat_shoulder_bridge",
-        "fund_puente_unipodal",
-        "acc_fitball_puente"
+        "mat_control_balance",
+        "mat_rollover",
+        "mat_roll_up"
       ]
     },
     {
@@ -5552,9 +5552,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "acc_fitball_puente",
-        "mat_shoulder_bridge",
-        "mat_shoulder_bridge_kick"
+        "acc_foam_toracico",
+        "sc_apertura",
+        "acc_fitball_puente"
       ]
     },
     {
@@ -5607,9 +5607,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "mat_spine_twist",
-        "mat_spine_stretch",
-        "acc_fitball_puente"
+        "ref_semi_circle",
+        "acc_foam_toracico",
+        "sc_apertura"
       ]
     },
     {
@@ -5711,9 +5711,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "mat_spine_twist",
         "ref_semi_circle",
-        "mat_spine_stretch"
+        "acc_foam_toracico",
+        "sc_apertura"
       ]
     },
     {
@@ -5774,9 +5774,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "mat_toe_taps",
-        "mat_corkscrew_prep",
-        "fund_hover"
+        "ref_short_box_twist",
+        "fund_costal_oposicion",
+        "fund_rotacion_lateral"
       ]
     },
     {
@@ -5827,9 +5827,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "mat_shoulder_bridge_kick",
-        "fund_puente_unipodal",
-        "ref_elephant"
+        "ref_elephant",
+        "mat_spine_stretch",
+        "chair_hamstring3"
       ]
     },
     {
@@ -5888,8 +5888,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "mat_control_balance",
-        "mat_spine_twist",
-        "mat_spine_stretch"
+        "mat_spine_stretch",
+        "mat_rest_position"
       ]
     },
     {
@@ -5953,9 +5953,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "fund_plancha_lateral",
-        "mat_side_up_down",
-        "sc_side_kick"
+        "bar_side_sit_ups",
+        "ref_short_box_side",
+        "mat_mermaid"
       ]
     },
     {
@@ -6019,8 +6019,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "mat_shoulder_bridge",
-        "fund_puente_unipodal",
-        "acc_fitball_puente"
+        "acc_fitball_puente",
+        "fund_puente_unipodal"
       ]
     },
     {
@@ -6178,9 +6178,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "fund_respiracion",
+        "fund_arcos_femur",
         "fund_liberar_cadera",
-        "fund_arcos_femur"
+        "fund_respiracion"
       ]
     },
     {
@@ -6226,9 +6226,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "fund_respiracion",
         "fund_liberar_cadera",
-        "fund_costal_oposicion"
+        "fund_respiracion",
+        "fund_arcos_femur"
       ]
     },
     {
@@ -6297,7 +6297,7 @@
       "sustitutos": [
         "mat_toe_taps",
         "fund_liberar_cadera",
-        "fund_costal_oposicion"
+        "fund_arcos_femur"
       ]
     },
     {
@@ -6691,9 +6691,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "mat_spine_twist",
         "fund_clam",
-        "mat_side_up_down"
+        "mat_side_up_down",
+        "mat_side_kick"
       ]
     },
     {
@@ -6742,9 +6742,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "fund_costal_oposicion",
         "acc_aro_press",
-        "acc_banda_extension_toracica"
+        "acc_banda_extension_toracica",
+        "fund_arcos_femur"
       ]
     },
     {
@@ -6893,7 +6893,7 @@
       "sustitutos": [
         "acc_banda_remo",
         "ref_rowing",
-        "fund_rotacion_lateral"
+        "fund_arcos_femur"
       ]
     },
     {
@@ -6997,9 +6997,9 @@
       ],
       "fisica": "fitball",
       "sustitutos": [
-        "mat_shoulder_bridge",
-        "fund_sentadilla_pared",
-        "acc_puente_aro"
+        "acc_foam_toracico",
+        "sc_apertura",
+        "mat_shoulder_bridge"
       ]
     },
     {
@@ -7045,9 +7045,9 @@
       ],
       "fisica": "fitball",
       "sustitutos": [
-        "mat_toe_taps",
         "ref_short_box_round",
-        "ref_short_box_twist"
+        "mat_open_leg_rocker_prep",
+        "mat_saw"
       ]
     },
     {
@@ -7149,9 +7149,9 @@
       ],
       "fisica": "rulo",
       "sustitutos": [
-        "fund_costal_oposicion",
         "acc_banda_extension_toracica",
-        "fund_respiracion"
+        "fund_respiracion",
+        "fund_arcos_femur"
       ]
     },
     {
@@ -7378,8 +7378,8 @@
       "fisica": "carro_empuje",
       "sustitutos": [
         "ref_footwork_unipodal",
-        "sc_side_kick",
-        "mat_side_kick"
+        "mat_side_kick",
+        "sc_side_kick"
       ]
     },
     {
@@ -7450,9 +7450,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
-        "sc_teaser",
+        "mat_roll_up",
         "mat_teaser_prep",
-        "mat_roll_up"
+        "sc_teaser"
       ]
     },
     {
@@ -7579,8 +7579,8 @@
       ],
       "fisica": "correas",
       "sustitutos": [
-        "sc_teaser",
         "cad_teaser",
+        "sc_teaser",
         "mat_teaser_prep"
       ]
     },
@@ -7640,8 +7640,8 @@
       "fisica": "correas",
       "sustitutos": [
         "mat_control_balance",
-        "mat_bicycle",
-        "mat_rollover"
+        "mat_rollover",
+        "cad_short_spine"
       ]
     },
     {
@@ -7694,9 +7694,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
-        "ref_rowing",
-        "ref_arms_supine",
-        "ref_elephant"
+        "ref_elephant",
+        "cad_roll_back",
+        "mat_spine_stretch"
       ]
     },
     {
@@ -7749,9 +7749,9 @@
       ],
       "fisica": "caja",
       "sustitutos": [
-        "ref_short_box_side",
         "mat_spine_twist",
-        "bar_side_sit_ups"
+        "chair_spine_twist",
+        "fund_costal_oposicion"
       ]
     },
     {
@@ -7804,8 +7804,8 @@
       "fisica": "caja",
       "sustitutos": [
         "bar_side_sit_ups",
-        "ref_short_box_twist",
-        "ref_mermaid"
+        "ref_mermaid",
+        "mat_mermaid"
       ]
     },
     {
@@ -7865,8 +7865,8 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
-        "ref_knee_stretch",
-        "ref_elephant",
+        "sc_apertura",
+        "acc_foam_toracico",
         "fund_superman"
       ]
     },
@@ -7928,8 +7928,8 @@
       "fisica": "carro_inestable",
       "sustitutos": [
         "fund_hover",
-        "ref_elephant",
-        "ref_short_box_twist"
+        "ref_short_box_flat",
+        "ref_arms_supine"
       ]
     },
     {
@@ -7984,9 +7984,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
-        "ref_elephant",
-        "chair_triceps_press",
-        "mat_spine_twist"
+        "sc_apertura",
+        "acc_foam_toracico",
+        "chair_triceps_press"
       ]
     },
     {
@@ -8042,9 +8042,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
-        "ref_rowing_back",
         "cad_arm_springs",
-        "ref_rowing"
+        "ref_rowing",
+        "ref_bridging"
       ]
     },
     {
@@ -8156,7 +8156,7 @@
       "sustitutos": [
         "ref_bridging",
         "acc_fitball_puente",
-        "ref_rowing_back"
+        "mat_shoulder_bridge"
       ]
     },
     {
@@ -8211,8 +8211,8 @@
       "fisica": "carro_inestable",
       "sustitutos": [
         "ref_footwork",
-        "ref_side_footwork",
-        "ref_footwork_unipodal"
+        "ref_footwork_unipodal",
+        "ref_side_footwork"
       ]
     },
     {
@@ -8325,9 +8325,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
+        "ref_scooter",
         "ref_lunge",
-        "fund_sentadilla_pared",
-        "ref_scooter"
+        "fund_sentadilla_pared"
       ]
     },
     {
@@ -8383,9 +8383,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
-        "fund_plancha_lateral",
-        "ref_mermaid",
-        "ref_elephant"
+        "mat_spine_twist",
+        "chair_spine_twist",
+        "ref_short_box_twist"
       ]
     },
     {
@@ -8441,9 +8441,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
-        "fund_plancha_lateral",
-        "ref_side_footwork",
-        "sc_side_kick"
+        "ref_short_box_side",
+        "bar_side_sit_ups",
+        "ref_mermaid"
       ]
     },
     {
@@ -8494,8 +8494,8 @@
       "fisica": "barra_asiste",
       "sustitutos": [
         "cad_roll_down",
-        "acc_banda_extension_toracica",
-        "ref_running"
+        "mat_spine_stretch",
+        "chair_spine_stretch"
       ]
     },
     {
@@ -8550,7 +8550,7 @@
       "sustitutos": [
         "mat_spine_stretch",
         "chair_spine_stretch",
-        "ref_mermaid"
+        "cad_roll_down"
       ]
     },
     {
@@ -8661,7 +8661,7 @@
       "sustitutos": [
         "chair_washer_woman",
         "mat_control_balance",
-        "mat_toe_taps"
+        "cad_roll_back"
       ]
     },
     {
@@ -8713,8 +8713,8 @@
       "fisica": "barra_asiste",
       "sustitutos": [
         "fund_sentadilla_pared",
-        "ref_side_footwork",
-        "ref_footwork_unipodal"
+        "ref_footwork_unipodal",
+        "ref_side_footwork"
       ]
     },
     {
@@ -8770,9 +8770,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
+        "ref_up_stretch",
         "fund_hover",
-        "ref_elephant",
-        "ref_up_stretch"
+        "mat_leg_pull_front"
       ]
     },
     {
@@ -8828,7 +8828,7 @@
       "sustitutos": [
         "ref_elephant",
         "chair_spine_stretch",
-        "fund_hover"
+        "chair_hamstring3"
       ]
     },
     {
@@ -8885,9 +8885,9 @@
       ],
       "fisica": "pedal_asiste",
       "sustitutos": [
-        "fund_sentadilla_pared",
+        "ref_scooter",
         "chair_standing_pump",
-        "ref_scooter"
+        "fund_sentadilla_pared"
       ]
     },
     {
@@ -8986,9 +8986,9 @@
       ],
       "fisica": "barril",
       "sustitutos": [
-        "bar_side_sit_ups",
-        "ref_short_box_twist",
-        "ref_short_box_side"
+        "mat_spine_stretch",
+        "cad_roll_down",
+        "chair_spine_stretch"
       ]
     },
     {
@@ -9081,9 +9081,9 @@
       ],
       "fisica": "barril",
       "sustitutos": [
-        "ref_side_footwork",
-        "ref_rowing",
-        "ref_mermaid"
+        "sc_apertura",
+        "acc_foam_toracico",
+        "ref_rowing"
       ]
     },
     {
@@ -9184,9 +9184,9 @@
       ],
       "fisica": "barril",
       "sustitutos": [
-        "mat_toe_taps",
-        "mat_corkscrew_prep",
-        "sc_teaser"
+        "sc_teaser",
+        "mat_rolling_ball",
+        "mat_open_leg_rocker"
       ]
     }
   ],
