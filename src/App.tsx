@@ -18,10 +18,10 @@ import { cx } from './components/ui';
 export interface Global { equipos: string[]; nivel: number; duracion: number; pats: string[]; trimestre: number; altura: number; peso: number; fref: number; exFicha: string; simEx: string;
   atlasSel: string; rutaSel: string; etapaSel: number; progreso: Record<string, number[]>; notas: Record<string, number>; testSel: string; evalTab: string;
   tipoClase: string; modoGen: string; diasSemana: Record<string, string>; extraPrior: string[]; extraEvitar: string[]; valoracionNombre: string;
-  valoraciones: { nombre: string; fecha: string; res: Record<string, string> }[]; cadenaSel: string; atlasModo: string; casoResSel: string; directo: ClaseDirecto | null; fundSel: string; fundHechos: string[] }
+  valoraciones: { nombre: string; fecha: string; res: Record<string, string> }[]; cadenaSel: string; atlasModo: string; casoResSel: string; directo: ClaseDirecto | null; fundSel: string; fundHechos: string[]; videos: Record<string, string> }
 const INICIAL: Global = { equipos: ['mat', 'reformer', 'cadillac', 'silla', 'barrel'], nivel: 2, duracion: 45, pats: [], trimestre: 2, altura: 170, peso: 68, fref: FREF_DEFAULT, exFicha: 'mat_hundred', simEx: 'ref_footwork',
   atlasSel: 'gluteo_medio', rutaSel: '', etapaSel: 0, progreso: {}, notas: {}, testSel: '', evalTab: 'tests',
-  tipoClase: 'general', modoGen: 'sesion', diasSemana: { Lunes: 'general', 'Miércoles': 'core', Viernes: 'movilidad' }, extraPrior: [], extraEvitar: [], valoracionNombre: '', valoraciones: [], cadenaSel: 'lps', atlasModo: 'estructuras', casoResSel: '', directo: null, fundSel: 'respiracion', fundHechos: [] };
+  tipoClase: 'general', modoGen: 'sesion', diasSemana: { Lunes: 'general', 'Miércoles': 'core', Viernes: 'movilidad' }, extraPrior: [], extraEvitar: [], valoracionNombre: '', valoraciones: [], cadenaSel: 'lps', atlasModo: 'estructuras', casoResSel: '', directo: null, fundSel: 'respiracion', fundHechos: [], videos: {} };
 const CLAVE = 'pilatesbio-studio-v5';
 
 const VISTAS = [

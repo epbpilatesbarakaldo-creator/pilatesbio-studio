@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Activity, ArrowDown, ArrowUp, Microscope, Search, GraduationCap, Target, SlidersHorizontal, Calculator } from 'lucide-react';
+import { Activity, ArrowDown, ArrowUp, Microscope, Search, GraduationCap, Target, SlidersHorizontal, Calculator, PlayCircle, Youtube, Link2 } from 'lucide-react';
 import { BLOQUES, COLORES, EQUIPOS, EX, NIVELES, exById } from '../data';
 import { fases, planos, contraindicaciones, escalera, equivalencias, FISICA } from '../engine/fichas';
 import { Badge, Card, Titulo, cx } from '../components/ui';
@@ -19,6 +19,8 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
   const [q, setQ] = useState('');
   const [eq, setEq] = useState('todos');
   const [tab, setTab] = useState(0);
+  const [editVid, setEditVid] = useState(false);
+  const [vid, setVid] = useState('');
   const ex = exById(g.exFicha) || EX[0];
   const lista = EX.filter((e) => (eq === 'todos' || e.equipo === eq) && (!q || norm(e.nombre + ' ' + e.enfoque.join(' ')).includes(norm(q))));
   const ci = useMemo(() => contraindicaciones(ex), [ex]);
@@ -55,9 +57,20 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
           <div className="mt-2 flex flex-wrap gap-1.5">
             <Badge tono="azul">{EQUIPOS[ex.equipo]}</Badge><Badge>{NIVELES[ex.nivel]}</Badge><Badge>{BLOQUES[ex.bloque]}</Badge><Badge>{POS[ex.posicion] || ex.posicion}</Badge>
             {ex.muelles && ex.muelles.map((m: any, i: number) => <Badge key={i}><span className="h-2.5 w-2.5 rounded-full" style={{ background: hex(m.color) }} />{m.n} {m.color}</Badge>)}
-            {ex.fuente && <Badge tono="verde">Manual del estudio</Badge>}
+            {ex.fuente && <Badge tono={ex.fuente.startsWith('Manual') ? 'verde' : 'gris'}>{ex.fuente.startsWith('Manual') ? 'Manual del estudio' : ex.fuente}</Badge>}
           </div>
           <p className="mt-2 text-sm text-slate-600"><b>Dosis:</b> {ex.dosis} · <b>Enfoque:</b> {ex.enfoque.join(', ')}</p>
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            {g.videos?.[ex.id] && /^https:\/\//.test(g.videos[ex.id]) && <a href={g.videos[ex.id]} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-emerald-600 px-3 text-sm font-medium text-white hover:bg-emerald-700"><PlayCircle className="h-4 w-4" />Tu vídeo</a>}
+            <a href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`pilates ${ex.nombre.split(' (')[0]} ${ex.equipo === 'mat' ? 'mat' : EQUIPOS[ex.equipo]} técnica`)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-slate-200 px-3 text-sm font-medium hover:border-cobalt-500"><Youtube className="h-4 w-4 text-red-600" />Buscar vídeos</a>
+            <button onClick={() => { setVid(g.videos?.[ex.id] || ''); setEditVid(true); }} className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-2 text-sm text-slate-600 hover:text-cobalt-700"><Link2 className="h-4 w-4" />{g.videos?.[ex.id] ? 'Cambiar mi vídeo' : 'Añadir mi vídeo'}</button>
+          </div>
+          {editVid && <form className="mt-2 flex flex-wrap gap-2" onSubmit={(e) => { e.preventDefault(); const u = vid.trim(); const v = { ...(g.videos || {}) }; if (/^https:\/\//.test(u)) v[ex.id] = u; else delete v[ex.id]; setG({ videos: v }); setEditVid(false); }}>
+            <label htmlFor="mi-video" className="sr-only">Enlace de tu vídeo</label>
+            <input id="mi-video" value={vid} onChange={(e) => setVid(e.target.value)} placeholder="https://… (YouTube, Drive, Instagram). Vacío para quitarlo" className="min-h-[44px] min-w-0 flex-1 rounded-xl border border-slate-200 px-3 text-base" />
+            <button type="submit" className="min-h-[44px] rounded-xl bg-cobalt-600 px-4 font-medium text-white">Guardar</button>
+            <button type="button" onClick={() => setEditVid(false)} className="min-h-[44px] rounded-xl px-3 text-slate-600">Cancelar</button>
+          </form>}
           {ex.biomecanica?.simulador && (
             <a href="#simulador" onClick={() => setG({ simEx: ex.id })} className="mt-2 inline-flex min-h-[40px] items-center gap-1.5 text-sm font-medium text-cobalt-600"><Activity className="h-4 w-4" />Abrir en el simulador de fuerzas</a>
           )}
