@@ -6,7 +6,7 @@ App de Andoni (Estudio Pilates Barakaldo). Responde siempre en español; Andoni 
 - `src/data/pilatesbio-data.json`: ejercicios (159), patologías (42), vocabulario de tags, muelles. Ampliaciones con `scripts/ampliar*.py`.
 - `src/data/casosResueltos.ts`: 42 casos resueltos (uno por patología, 3 fases). `src/data/casos.ts` deriva de ellos los casos interactivos.
 - `src/engine/rules.ts`: motor de reglas (excluir → sustituir → precauciones). Toda recomendación debe pasar por él.
-- Páginas en `src/pages/` (Generador, Casos resueltos, Directo, Tutor con IA, Atlas, etc.).
+- Páginas en `src/pages/` (Generador, Plan mensual, Grupo, Enseñar, Casos resueltos, Directo, Tutor con IA, Atlas, etc.). Motores: `engine/plan.ts`, `engine/grupo.ts`, `engine/ensenar.ts`, `engine/modificar.ts`.
 
 ## Comprobaciones obligatorias antes de publicar
 1. `npm ci` (si no hay node_modules) · `npx tsc --noEmit -p .` · `npm test` (incluye validar que ningún ejercicio de los casos resueltos esté excluido por el motor) · `npm run build`.
