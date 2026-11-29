@@ -1,0 +1,41 @@
+ref_bridging | Domina el puente en el suelo; Pies en la barra y sube articulando; Empuja el carro con la pelvis arriba y vuelve | Peso en los talones, pelvis nivelada | Hiperextiende la lumbar>>Subir solo hasta la línea hombros-rodillas | 8 empujes con la pelvis estable arriba
+ref_hundred | Domina el Hundred en el suelo; Correas en las manos y tira hacia las caderas; Eleva cabeza y piernas y bombea | Los brazos tiran hacia las caderas | Tensión cervical>>Cabeza apoyada y piernas en mesa | 10 series con mirada estable
+ref_short_box_round | Sentado en la caja con pies en la correa; Haz la C y rueda atrás un poco; Vuelve manteniendo la C | C larga, como sobre una pelota | Se cuelga de la correa>>Rodar menos | 4 repeticiones sin tirar de la correa
+ref_short_box_flat | Sentado con columna neutra y brazos al frente; Bisagra atrás desde la cadera; Vuelve sin perder el neutro | La columna es una tabla, se mueve la cadera | Arquea la lumbar>>Brazos cruzados en el pecho y menos rango | 4 bisagras con la columna neutra
+ref_knee_stretch | Cuadrupedia en el carro, espalda redonda; Empuja el carro con las piernas; Vuelve sin mover el tronco | El tronco no se mueve, solo las piernas | Mueve la columna>>Reducir el recorrido | 10 empujes con el tronco quieto
+ref_rowing | Sentado sobre los isquiones; Tira con escápulas abajo; Vuelve sin encoger | Crece mientras tiras | Eleva los hombros>>Muelle más ligero | 8 tirones con los hombros abajo
+ref_mermaid | Sentado con un isquion anclado; Desliza el carro inclinando; Vuelve con la exhalación | Isquiones anclados | Rota el tronco>>Menos rango | 3 por lado sin rotación
+ref_scooter | Domina el equilibrio unipodal; Pie en el carro y rodilla de apoyo alineada; Empuja atrás con la pierna libre | Rodilla de apoyo sobre el segundo dedo | Valgo de rodilla>>Menos flexión de la pierna de apoyo | 8 empujes por lado sin valgo
+ref_arms_supine | Supino con costillas cerradas; Baja las correas a los lados; Círculos de brazos sin abrir costillas | Costillas cerradas | Arquea al subir los brazos>>Recorrido más corto | 8 por serie sin perder el neutro
+cad_roll_down | Sentado con manos en la barra; Rueda hacia atrás con el muelle; Vuelve enrollando | El muelle te acompaña, no te arrastra | Tira con los brazos>>Muelle más ligero | 5 rodadas articulando
+cad_leg_springs | Supino con los muelles en los pies; Frog con el sacro pesado; Círculos pequeños | Sacro pesado | Despega la pelvis>>Piernas más altas | 8 por serie sin mover la pelvis
+cad_side_leg_springs | Decúbito lateral apilado; Baja la pierna contra el muelle; Vuelve controlando | Cadera sobre cadera | Rueda la pelvis>>Menos recorrido | 10 por lado sin rodar
+cad_swan | Prono con manos en la barra; Empuja y extiende desde la zona dorsal; Vuelve alargando | El muelle te ayuda a subir el pecho | Bisagra lumbar>>Menos extensión | 5 extensiones repartidas
+cad_cat_stretch | De rodillas con manos en la barra; Flexiona del coxis a la cabeza; Extiende y vuelve | Del coxis a la cabeza | Hunde las escápulas>>Empujar la barra | 4 repeticiones articulando
+cad_arm_springs | De pie en neutro; Tira de los muelles sin arquear; Vuelve controlando | Pelvis neutra de pie | Arquea al tirar>>Muelle más ligero | 8 tirones sin arquear
+cad_chest_expansion | De rodillas en neutro; Tira atrás y gira la cabeza; Vuelve | Pecho abierto sin arquear | Se inclina hacia atrás>>Muelle más ligero | 5 repeticiones con el tronco vertical
+cad_teaser | Domina el Teaser prep; Barra en las manos y sube a la V; Baja vértebra a vértebra | La barra asiste, el abdomen trabaja | Tira con los brazos>>Muelle más fuerte para más asistencia | 3 subidas sin tirar
+cad_breathing | Domina el Rollover y la inversión; Sube en inversión con la barra; Respira en la posición | Peso en los hombros, no en el cuello | Pierde la elongación>>No progresar sin dominar la inversión | 3 respiraciones estables en inversión
+cad_tower | Supino con los pies en la barra; Rueda la pelvis hacia arriba; Desenrolla vértebra a vértebra | Vértebra a vértebra | Peso en el cuello>>Rodar menos | 4 repeticiones articulando
+chair_mermaid | Sentado de lado en la silla; Baja el pedal inclinando; Vuelve | Isquiones anclados | Rota el tronco>>Menos rango | 3 por lado sin rotar
+chair_standing_pump | Domina el equilibrio unipodal; Pie en el pedal y pelvis nivelada; Baja y sube el pedal | Pelvis nivelada sobre la pierna de apoyo | Se inclina hacia la pierna que trabaja>>Mano en la pared | 10 bombeos sin inclinación
+chair_triceps_press | Sentado con hombros abajo; Baja el pedal con los brazos; Vuelve | Hombros abajo | Eleva los hombros>>Muelle más ligero | 8 repeticiones sin encoger
+chair_spine_stretch | Sentado con manos en el pedal; Flexiona desde la zona dorsal; Vuelve apilando | Movilidad dorsal, no lumbar | Carga el peso en las manos>>Muelle más fuerte | 4 repeticiones sin cargar las manos
+bar_swan_dive | Pies anclados en la escalera; Extiende sobre el barril; Vuelve alargando | Extensión repartida, no solo lumbar | Bisagra lumbar>>Menos rango | 4 extensiones repartidas
+bar_side_sit_ups | Lateral sobre el barril con pies anclados; Inclina y sube; Baja controlando | Sin rotar el tronco | Tira del cuello>>Manos cruzadas en el pecho | 5 por lado sin rotar
+bar_grasshopper | Prono sobre el barril con el pubis apoyado; Eleva las piernas; Baja | Pubis apoyado | Hiperextensión lumbar>>Elevar menos | 5 elevaciones sin dolor lumbar
+sc_leg_circles | Sacro sobre el arco; Piernas al techo con costillas cerradas; Círculos pequeños | Sacro sobre el arco, costillas cerradas | Arquea la lumbar>>Círculos más pequeños | 5 por sentido sin arquear
+sc_apertura | Arco bajo la zona dorsal; Brazos abiertos; Respira abriendo el pecho | Arco bajo la zona dorsal, no lumbar | Fuerza el cuello>>Cojín bajo la cabeza | 5 respiraciones cómodas
+sc_teaser | Supino sobre el arco; Sube a la V; Baja controlando | El arco asiste el inicio | Se impulsa con los brazos>>Rodillas flexionadas | 3 subidas sin impulso
+mat_side_kick_kneeling | Domina la plancha lateral en rodillas; Mano bajo el hombro y pierna elevada; Patada adelante y atrás | Hombro sobre la mano | Se hunde en el hombro>>Plancha lateral en antebrazo | 5 patadas por lado con el hombro estable
+mat_breast_stroke | Prono con brazos a los lados; Extiende la zona dorsal; Lleva los brazos al frente y vuelve | Extensión torácica | Eleva los hombros>>Escápulas abajo primero | 4 repeticiones con cuello largo
+acc_puente_aro | Aro entre las rodillas; Sube al puente apretando el aro; Baja manteniendo la presión | Presión constante del aro | Hiperextiende la lumbar>>Subir menos | 8 puentes con presión constante
+acc_foam_toracico | Rulo bajo las escápulas y manos en la nuca; Extiende sobre el rulo; Vuelve | Extensión sobre el rulo, no en la lumbar | Extiende la lumbar>>Glúteos apoyados y abdomen activo | 5 extensiones sin dolor lumbar
+ref_short_spine | Domina el Rollover; Pies en las correas y sube en inversión; Desenrolla vértebra a vértebra | Peso en los hombros, nunca en el cuello | Cae de golpe>>Muelle más ligero | 3 repeticiones controladas
+ref_semi_circle | Hombros contra los soportes; Rueda la pelvis; Extiende y vuelve | Hombros contra los soportes | Bisagra lumbar>>Menos rango | 3 por sentido sin pellizco lumbar
+ref_stomach_massage | Sentado en C; Empuja el carro; Vuelve sin mover la C | La C se mantiene quieta | Balancea el tronco>>Muelle más fuerte | 8 empujes con el tronco quieto
+ref_tendon_stretch | Domina la plancha y el Elephant; Manos en la base, caderas altas; Empuja el carro | Caderas altas | Hunde los hombros>>No progresar sin escápula estable | 4 repeticiones controladas
+cad_monkey | Supino con manos y pies en la barra; Flexiona y extiende; Vuelve | Movimiento suave | Fuerza la flexión lumbar>>Menos rango | 4 repeticiones sin forzar
+chair_spine_twist | Sentado, crece; Rota con el pedal; Vuelve | Crecer antes de rotar | Se inclina>>Menos rango | 3 por lado sin inclinar
+chair_pull_up | Domina la plancha y el Pike; Manos en la silla y pies en el pedal; Sube el pedal con el abdomen | Hombros sobre las manos | Se hunde en las escápulas>>Muelle más fuerte | 3 subidas con escápula estable
+chair_hamstring3 | De pie frente a la silla; Bisagra de cadera; Vuelve | Columna larga | Redondea la lumbar>>Menos rango | 4 bisagras con columna larga

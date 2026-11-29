@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Maximize, Minus, Pause, Play, Plus, RotateCcw, Volume2, VolumeX, X, AlertTriangle, SkipForward } from 'lucide-react';
 import { COLORES, EQUIPOS, exById } from '../data';
 import { cx } from '../components/ui';
+import { ensenarDe } from '../engine/ensenar';
 import type { Global } from '../App';
 
 export interface ItemDirecto { id: string; variante?: string; nombre: string; prec: string[] }
@@ -147,6 +148,11 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
             ))}
           </div>
 
+          {ensenarDe(ex.id) && <div className="mt-6 rounded-2xl border border-cobalt-500/40 bg-cobalt-500/10 p-4">
+            <div className="text-xs font-semibold uppercase tracking-wide text-cobalt-300">Indicación clave</div>
+            <p className="mt-1 text-2xl font-medium">«{ensenarDe(ex.id)!.cue}»</p>
+            {ensenarDe(ex.id)!.errores.slice(0, 1).map((e) => <p key={e.error} className="mt-2 text-base text-slate-300"><b className="text-amber-300">Si ves:</b> {e.error} <b className="text-emerald-300">→</b> {e.corregir}</p>)}
+          </div>}
           {ex.claves?.length > 0 && <ul className="mt-6 space-y-2 text-lg text-slate-200">
             {ex.claves.slice(0, 3).map((c: string) => <li key={c} className="flex gap-3"><span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-cobalt-500" />{c}</li>)}
           </ul>}

@@ -1,0 +1,74 @@
+mat_single_straight_leg | Domina Single Leg Stretch; Con cabeza apoyada alterna piernas estiradas; Eleva la cabeza y tira de la pierna de arriba | Tira de la pierna sin hundir el pecho | Baja demasiado la pierna>>Pierna de abajo más alta;;Tira del cuello>>Cabeza apoyada | 8 cambios con la lumbar anclada
+mat_double_straight_leg | Domina el Hundred; Manos en la nuca, piernas al techo; Baja las piernas solo hasta donde controla | El rango lo marca la lumbar | Lumbar despegada>>Menos rango o rodillas blandas;;Apnea>>Exhalar al subir | 6 repeticiones sin despegar la lumbar
+mat_spine_twist | Sentado sobre los isquiones; Crece y rota; Vuelve al centro | Crecer antes de girar | Se inclina atrás>>Cojín bajo los isquiones;;Gira solo los brazos>>Pensar en girar el esternón | 3 por lado con la pelvis quieta
+mat_neck_pull | Domina el Roll Up; Manos en la nuca y sube articulando; Alarga y baja vértebra a vértebra | Las manos sujetan, no tiran | Tira del cuello>>Brazos al frente como en el Roll Up;;Sube con impulso>>Volver al Roll Up | 4 repeticiones sin tirar
+mat_rollover | Domina el puente articulado y el Roll Up; Sube las piernas a 90° y rueda hacia atrás; Desenrolla vértebra a vértebra | El abdomen sube la pelvis | Rueda sobre las cervicales>>No pasar de la punta de las escápulas;;Cae de golpe>>Rodillas flexionadas | 3 por sentido controlados
+mat_corkscrew | Domina el Corkscrew prep; Círculo de piernas con elevación de pelvis; Vuelve | Piernas unidas como una palanca | Pierde el peso de los hombros>>Círculo más pequeño | 3 por sentido controlados
+mat_teaser | Domina el Teaser prep; Sube a la V con piernas estiradas; Baja vértebra a vértebra | Pecho abierto en la V | Sube con impulso>>Rodillas flexionadas;;Hombros encogidos>>Brazos más bajos | 3 subidas sin impulso
+mat_jackknife | Domina el Rollover; Proyecta las piernas al techo; Baja vértebra a vértebra | Brazos presionando el suelo | Peso en las cervicales>>Volver al Rollover | 3 repeticiones controladas
+mat_single_leg_kick | Prono con los antebrazos apoyados; Patada doble con una pierna; Cambia de pierna | Pubis anclado y abdomen dentro | Hunde la lumbar>>Frente apoyada sobre las manos;;Hombros a las orejas>>Codos más adelantados | 8 patadas por pierna sin dolor lumbar
+mat_double_leg_kick | Domina el Single Leg Kick; Tres patadas con las manos en la espalda; Extiende brazos y tronco | Abrir el pecho | Extensión solo lumbar>>Menos extensión | 3 por lado controlados
+mat_swan_dive | Domina el Swan y el Rocking; Extiende y balancea hacia delante; Balancea atrás | Arco tenso como una mecedora | Colapsa en la lumbar>>Volver al Swan | 4 balanceos sin colapsar
+mat_rocking | Domina el Swan; Agarra los tobillos; Balancea | Los pies empujan las manos | Dolor de rodilla>>Agarrar con una toalla | 5 balanceos controlados
+mat_hip_twist | Domina el Teaser prep; Apoya las manos atrás; Círculos de piernas | Pecho alto | Se hunde en los hombros>>Antebrazos apoyados | 3 por sentido controlados
+mat_control_balance | Domina el Rollover; Eleva una pierna; Cambia | Peso en las escápulas | Peso en las cervicales>>Volver al Rollover | 3 cambios controlados
+mat_boomerang | Domina el Teaser y el Rollover; Rueda atrás cruzando piernas; Sube al Teaser | Fluidez sin perder control | Impulso con la cabeza>>Volver a los ejercicios previos | 3 repeticiones fluidas
+mat_side_bend | Domina la plancha lateral en rodillas; Eleva la pelvis; Baja sin apoyar | Empujar el suelo con la mano | Hunde el hombro>>Plancha lateral en antebrazo;;Rota el tronco>>Pies uno delante del otro | 3 por lado controlados
+mat_leg_pull_back | Domina el puente invertido en mesa; Eleva la pelvis; Eleva una pierna | Dedos hacia los pies | Hombros hacia delante>>Volver a mesa;;Pelvis que cae>>Menos tiempo | 3 por pierna controlados
+mat_bicycle | Domina el Rollover; Manos en la pelvis; Pedalea | Pelvis sostenida por las manos | Peso en el cuello>>Volver a mesa | 5 por sentido controlados
+fund_respiracion | Manos en las costillas bajas; Inhala a las manos; Exhala cerrando las costillas | Las costillas se abren a los lados | Respiración apical>>Manos en las costillas y hombros pesados;;Abomba el abdomen>>Exhalar por una pajita | 5 respiraciones laterales sin tensión
+fund_basculacion | Supino con manos en la pelvis; Bascula adelante y atrás; Busca el neutro | Pequeño: solo la pelvis | Empuja con los pies>>Pies relajados;;Aprieta glúteos>>Glúteos sueltos | Encuentra el neutro sin ayuda
+fund_chin_tuck | Supino con cabeza apoyada; Asiente pequeño; Mantén 10 s | Un «sí» pequeño | Despega la cabeza>>Más pequeño;;Aprieta la mandíbula>>Lengua relajada | 10 × 10 s sin ECM
+fund_dead_bug | Mesa con brazos al techo; Desliza un talón; Extiende brazo y pierna contrarios | La lumbar no cambia | Arquea la lumbar>>Solo deslizar el talón;;Va rápido>>4 tiempos de ida y 4 de vuelta | 8 por lado sin perder el neutro
+fund_clam | Apilado con rodillas flexionadas; Abre la rodilla; Cierra | Pelvis apilada | Rota la pelvis>>Abrir menos;;Tira con el TFL>>Caderas más extendidas | 15 por lado sin rodar
+fund_puente_unipodal | Domina el puente; Eleva una pierna arriba; Sube y baja con una pierna | Vaso de agua en la pelvis | Cae la pelvis>>Volver al puente con dos piernas;;Calambre de isquios>>Talón más cerca | 8 por pierna nivelada
+fund_plancha_lateral | Apilado en antebrazo; Eleva la pelvis; Mantén respirando | Codo bajo el hombro | Hunde el hombro>>Menos tiempo;;Pelvis atrás>>Alinear con la pared | 30 s por lado
+fund_hover | Cuadrupedia neutra; Despega las rodillas 2 cm; Mantén | Espalda como una mesa | Sube la pelvis>>Menos tiempo;;Escápula alada>>Empujar el suelo | 5 × 10 s estables
+fund_sentadilla_pared | Espalda en la pared; Baja deslizando; Sube empujando | Rodillas al segundo dedo | Valgo>>Pelota entre rodillas o banda;;Talones que despegan>>Pies más adelantados | 10 sentadillas alineadas
+fund_talones | De pie con apoyo; Sube a puntillas; Baja lento | Peso entre primer y segundo dedo | Tobillo hacia fuera>>Pelota entre talones | 15 elevaciones controladas
+fund_unipodal | De pie con apoyo; Despega un pie; Mantén | Trípode del pie | Cadera hacia fuera>>Mano en la pared;;Bloquea la rodilla>>Rodilla suave | 30 s por pierna
+fund_wall_slide | Antebrazos en la pared; Desliza hacia arriba; Baja llevando las escápulas abajo | Costillas cerradas | Encoge hombros>>Menos rango;;Arquea la lumbar>>Paso atrás | 8 repeticiones sin encoger
+acc_banda_rot_ext | Toalla entre codo y costado; Abre el antebrazo; Vuelve lento | Escápula quieta | Separa el codo>>Toalla;;Inclina el tronco>>Banda más suave | 12 por lado
+acc_banda_remo | Sentado con la banda; Tira con escápulas primero; Vuelve | Primero la escápula | Hombros a las orejas>>Banda más suave | 12 repeticiones
+acc_banda_extension_toracica | Brazos al pecho con la banda; Abre; Cierra | Abrir sin proyectar costillas | Proyecta costillas>>Brazos más bajos | 12 aperturas
+acc_fitball_puente | Talones en la pelota; Puente; Recoge la pelota | Pelvis alta | Pelvis cae>>Solo puente mantenido;;Arquea la lumbar>>Menos altura | 8 recogidas
+acc_fitball_extension | Sobre la pelota con pies en la pared; Extiende hasta la línea; Vuelve | Solo hasta la línea recta | Hiperextensión>>Menos rango | 8 extensiones
+acc_fitball_curl | Sobre la pelota; Enrolla hasta las escápulas; Vuelve | Rango completo sin rebote | Tira del cuello>>Manos en el pecho;;Rebota>>Más lento | 10 curls
+acc_foam_dead_bug | Sobre el rulo; Desliza un talón; Extiende brazo y pierna | Equilibrio sin caer | Cae a un lado>>Menos rango | 6 por lado estables
+acc_foam_angels | Sobre el rulo; Abre los brazos; Vuelve | Costillas cerradas | Arquea>>Menos rango | 8 aperturas
+acc_aro_press | Sentado con el aro; Aprieta; Suelta | Codos suaves | Encoge hombros>>Menos presión | 10 × 3 s
+ref_footwork_unipodal | Domina el Footwork; Una pierna en la barra; Empuja | Pelvis nivelada | Rota la pelvis>>Muelle más ligero;;Bloquea la rodilla>>Rodilla suave | 8 por pierna
+ref_running | Footwork en dedos; Alterna talones; Ritmo | Carro quieto | Hiperextiende la rodilla>>Rodillas suaves | 30 alternancias
+ref_side_footwork | Lateral en el carro; Empuja con la pierna de arriba; Vuelve | Pelvis apilada | Rota la pelvis>>Menos recorrido;;Rodilla al suelo>>Talón a la altura de la cadera | 10 por lado
+ref_coordination | Domina el Hundred en Reformer; Estira brazos y piernas; Abre y cierra | Mantener la curva del tronco | Baja las piernas demasiado>>Piernas más altas | 5 repeticiones
+ref_backstroke | Domina Coordination; Brazos y piernas al techo; Círculo | Círculo simultáneo | Pierde la flexión>>Cabeza apoyada | 4 círculos
+ref_teaser_straps | Domina el Teaser; Correas en las manos; Sube a la V | Sube con el abdomen | Tira de las correas>>Muelle más fuerte | 3 subidas
+ref_long_spine | Domina el Short Spine; Piernas por encima; Desenrolla | Peso en escápulas | Carga el cuello>>Volver a Short Spine | 3 por sentido
+ref_rowing_back | Sentado en C; Abre los brazos; Vuelve | C antes de mover los brazos | Se inclina sin curva>>Muelle más ligero | 4 repeticiones
+ref_short_box_twist | Domina el flat back; Rota; Vuelve | Pelvis quieta | Rota desde la pelvis>>Menos rango | 3 por lado
+ref_short_box_side | Domina el flat back; Inclina; Vuelve | Plano frontal | Colapsa el lado corto>>Menos rango | 3 por lado
+ref_down_stretch | Domina el Swan; De rodillas en el carro; Empuja y extiende | Pecho entre los brazos | Bisagra lumbar>>Menos rango | 4 repeticiones
+ref_up_stretch | Domina Long Stretch y Elephant; V invertida; Empuja | Hombros sobre las manos | Hunde la escápula>>Volver al Elephant | 4 repeticiones
+ref_swan | Prono en la caja; Empuja la barra; Extiende | Pelvis anclada | Extensión lumbar>>Menos rango | 4 extensiones
+ref_kneeling_arms | De rodillas con correas; Tira; Vuelve | Pelvis neutra | Se inclina atrás>>Muelle más ligero | 8 por serie
+ref_chest_expansion | De rodillas; Tira atrás; Gira la cabeza | Brazos largos | Inclina el tronco>>Muelle más ligero | 5 repeticiones
+ref_thigh_stretch | Domina el de Cadillac; De rodillas con correas; Bisagra atrás | Línea recta | Dobla las caderas>>Menos rango | 4 repeticiones
+ref_lunge | Pie delante en la base; Desliza el carro atrás; Vuelve | Retroversión suave | Arquea la lumbar>>Menos rango | 3 × 20 s
+ref_side_splits | De pie en el carro; Abre; Cierra | Peso centrado | Se inclina>>Muelle más fuerte | 8 aperturas
+ref_front_splits | Domina el Lunge; Desliza atrás; Vuelve | Tronco vertical | Valgo>>Menos rango | 5 por lado
+ref_snake | Domina Long Stretch y Side Bend; Desliza en espiral; Vuelve | Hombro de apoyo estable | Pierde el hombro>>Volver a Side Bend | 3 por lado
+ref_star | Domina la plancha lateral; Abre en estrella; Vuelve | Plancha estable antes de abrir | Hunde el hombro>>Volver a plancha lateral | 3 por lado
+cad_roll_back | Sentado con la barra; Rueda atrás; Vuelve enrollando | El muelle asiste | Hombros encogidos>>Muelle más fuerte | 5 rodadas
+cad_push_through_sentado | Sentado con la barra; Empuja adelante enrollando; Vuelve | Crecer antes de flexionar | Bloquea codos>>Codos suaves | 4 repeticiones
+cad_thigh_stretch | De rodillas con los muelles; Bisagra atrás; Vuelve | Línea recta | Arquea la lumbar>>Menos rango | 4 repeticiones
+cad_short_spine | Domina el Rollover; Muelles en los pies; Desenrolla | Muelles largos en los pies | Carga el cuello>>Menos rango | 3 repeticiones
+cad_squat_push | Sujeta la barra; Baja; Sube | La barra da apoyo | Valgo>>Menos rango | 8 sentadillas
+chair_pike | Domina el Up Stretch; Manos en el pedal; Sube la pelvis | Hombros sobre las manos | Escápula alada>>Volver al hover | 4 repeticiones
+chair_washer_woman | De pie frente a la silla; Baja el pedal enrollando; Sube | Cabeza relajada | Mareo>>Evitar en hipertensión | 4 repeticiones
+chair_mountain_climb | Domina el Going Up Front; Sube; Baja | Rodilla alineada | Se empuja con el pie de atrás>>Muelle más ligero | 4 por pierna
+chair_side_leg_press | De pie al lado; Baja el pedal con la pierna; Sube | Pelvis nivelada | Inclina el tronco>>Mano en la pared | 8 por lado
+bar_short_box | Domina el Short Box en Reformer; Rueda sobre el barril; Vuelve | Pies anclados | Se deja caer>>Menos rango | 4 repeticiones
+bar_estiramientos | De pie con la pierna en el barril; Alarga; Vuelve | Columna larga | Redondea la lumbar>>Menos rango | 3 × 20 s
+sc_swan | Prono sobre el arco; Extiende; Vuelve | Extensión asistida | Extensión cervical>>Mirada al suelo | 5 extensiones
+sc_side_kick | Lateral sobre el arco; Pierna adelante y atrás; Vuelve | Costado sobre el arco | Rueda la pelvis>>Menos rango | 8 por lado
+sc_hundred | Supino sobre el arco; Bombea; Respira | Exigencia cervical reducida | Apnea>>Contar en voz alta | 10 series

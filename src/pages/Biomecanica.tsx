@@ -1,13 +1,14 @@
 import React, { useMemo, useState } from 'react';
-import { Activity, ArrowDown, ArrowUp, Microscope, Search } from 'lucide-react';
+import { Activity, ArrowDown, ArrowUp, Microscope, Search, GraduationCap, Target } from 'lucide-react';
 import { BLOQUES, COLORES, EQUIPOS, EX, NIVELES, exById } from '../data';
 import { fases, planos, contraindicaciones, escalera, equivalencias, FISICA } from '../engine/fichas';
 import { Badge, Card, Titulo, cx } from '../components/ui';
 import { cadenasDe } from '../data/cadenas';
+import { ensenarDe, fundamentosDe, fundById } from '../engine/ensenar';
 import type { Global } from '../App';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-const PEST = ['Fases', 'Planos y ejes', 'Aparato', 'Técnica', 'Contraindicaciones', 'Progresión', 'Equivalencias'];
+const PEST = ['Cómo enseñarlo', 'Fases', 'Planos y ejes', 'Aparato', 'Técnica', 'Contraindicaciones', 'Progresión', 'Equivalencias'];
 const TONO_C: Record<string, string> = { 'Concéntrica': 'azul', 'Excéntrica': 'ambar', 'Isométrica': 'gris' };
 const POS: Record<string, string> = { supino: 'Supino', prono: 'Prono', decubito_lateral: 'Decúbito lateral', sentado: 'Sedestación', sentado_sacro: 'Sentado sobre el sacro',
   cuadrupedia: 'Cuadrupedia', arrodillado: 'De rodillas', plancha: 'Plancha', de_pie: 'Bipedestación', de_pie_unipodal: 'Bipedestación unipodal',
@@ -63,7 +64,22 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
             {PEST.map((t, i) => <button key={t} role="tab" aria-selected={tab === i} onClick={() => setTab(i)} className={cx('min-h-[38px] flex-none rounded-lg px-3 text-sm font-medium', tab === i ? 'bg-white shadow' : 'text-slate-600')}>{t}</button>)}
           </div>
 
-          {tab === 0 && (
+          {tab === 0 && (() => { const en = ensenarDe(ex.id); const fs = fundamentosDe(ex); return (
+            <div className="space-y-4">
+              <div className="rounded-xl bg-cobalt-50 p-3">
+                <div className="mb-1.5 flex items-center gap-1.5 text-sm font-semibold text-cobalt-800"><GraduationCap className="h-4 w-4" />Antes, el alumno debe dominar</div>
+                <div className="flex flex-wrap gap-1.5">{fs.map((id) => <a key={id} href="#ensenar" onClick={() => setG({ fundSel: id })} className="min-h-[34px] rounded-full bg-white px-3 py-1.5 text-sm font-medium text-cobalt-700 shadow-sm hover:bg-cobalt-100">{fundById(id)?.corto}</a>)}</div>
+              </div>
+              {en && <>
+                <div><h3 className="mb-2 font-semibold">Pasos para enseñarlo</h3>
+                  <ol className="space-y-2">{en.pasos.map((p, i) => <li key={i} className="grid grid-cols-[auto_minmax(0,1fr)] gap-3"><span className="grid h-7 w-7 place-items-center rounded-full bg-slate-900 text-sm font-bold text-white">{i + 1}</span><span className="pt-0.5 text-sm">{p}</span></li>)}</ol></div>
+                <blockquote className="rounded-xl border-l-4 border-cobalt-500 bg-slate-50 p-3"><div className="text-xs font-semibold uppercase tracking-wide text-slate-500">Indicación clave</div><p className="mt-0.5 text-lg font-medium">«{en.cue}»</p></blockquote>
+                <div><h3 className="mb-2 font-semibold">Si ves… corrige…</h3>
+                  <ul className="space-y-2">{en.errores.map((e, i) => <li key={i} className="grid gap-1 rounded-xl border border-slate-100 p-3 sm:grid-cols-2 sm:gap-4"><p className="text-sm text-red-800"><b>Ves:</b> {e.error}</p><p className="text-sm text-emerald-800"><b>Corrige:</b> {e.corregir}</p></li>)}</ul></div>
+                <p className="flex gap-2 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-900"><Target className="mt-0.5 h-4 w-4 shrink-0" /><span><b>Lo domina cuando:</b> {en.senal}</span></p>
+              </>}
+            </div>); })()}
+          {tab === 1 && (
             <ol className="space-y-3">
               {fases(ex).map((f, i) => (
                 <li key={i} className="grid grid-cols-[auto_minmax(0,1fr)] gap-3 rounded-xl bg-slate-50 p-3">
@@ -75,26 +91,26 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
               <p className="text-xs text-slate-500">El tipo de contracción se deduce de la acción de cada fase; revísalo en los ejercicios con asistencia del muelle.</p>
             </ol>
           )}
-          {tab === 1 && (
+          {tab === 2 && (
             <div className="scroll"><table className="stack"><thead><tr className="text-left text-slate-500"><th className="py-2 pr-3">Movimiento</th><th className="pr-3">Articulación</th><th className="pr-3">Plano</th><th>Eje</th></tr></thead>
               <tbody>{planos(ex).map((m) => <tr key={m.c} className="border-t border-slate-100"><td className="py-2 pr-3 font-medium">{m.n}</td><td className="pr-3">{m.art}</td><td className="pr-3">{m.plano}</td><td>{m.eje}</td></tr>)}</tbody></table></div>
           )}
-          {tab === 1 && (
+          {tab === 2 && (
             <div className="mt-4"><h3 className="mb-2 text-sm font-semibold">Cadenas miofasciales implicadas</h3>
               <div className="flex flex-wrap gap-1.5">{cadenasDe(ex).map((c) => <a key={c.id} href="#anatomia" onClick={() => setG({ cadenaSel: c.id, atlasModo: 'cadenas' })} className="inline-flex min-h-[32px] items-center gap-1.5 rounded-full border border-slate-200 px-3 text-xs hover:border-cobalt-500"><span className="h-2.5 w-2.5 rounded-full" style={{ background: '#' + c.color.toString(16).padStart(6, '0') }} />{c.nombre}<span className="text-slate-400">· {c.evidencia.toLowerCase()}</span></a>)}</div>
               <p className="mt-1 text-xs text-slate-500">Estimación por movimientos. El enlace abre la cadena en el atlas (pestaña Cadenas).</p></div>
           )}
-          {tab === 2 && (
+          {tab === 3 && (
             <div className="rounded-xl bg-slate-900 p-4 text-slate-100"><div className="mb-1 font-semibold">{FISICA[ex.fisica]?.t}</div><p className="text-sm text-slate-300">{FISICA[ex.fisica]?.texto}</p>
               {ex.biomecanica?.simulador && <p className="mt-2 text-sm text-cobalt-100">Este ejercicio tiene cálculo de fuerzas en el simulador.</p>}</div>
           )}
-          {tab === 3 && (
+          {tab === 4 && (
             <div className="grid gap-4 sm:grid-cols-2">
               <div><h3 className="mb-2 font-semibold">Claves técnicas</h3><ul className="list-disc space-y-1 pl-5 text-sm">{ex.claves.map((c: string) => <li key={c}>{c}</li>)}</ul></div>
               <div><h3 className="mb-2 font-semibold">Compensaciones típicas</h3><ul className="list-disc space-y-1 pl-5 text-sm">{ex.errores.length ? ex.errores.map((c: string) => <li key={c}>{c}</li>) : <li>Sin datos todavía</li>}</ul></div>
             </div>
           )}
-          {tab === 4 && (
+          {tab === 5 && (
             <div className="space-y-4">
               <section><h3 className="mb-2 font-semibold text-red-700">Excluido en {ci.excl.length} patologías</h3>
                 <ul className="space-y-1 text-sm">{ci.excl.map(({ p, motivo }) => <li key={p.id}><b>{p.nombre}</b> <span className="text-slate-500">· {motivo}</span></li>)}</ul></section>
@@ -105,7 +121,7 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
               <p className="text-xs text-slate-500">Seguro en las {42 - ci.excl.length - ci.sust.length - ci.prec.length} patologías restantes según las reglas actuales.</p>
             </div>
           )}
-          {tab === 5 && (
+          {tab === 6 && (
             <div className="space-y-2">
               {esc.progresiones.slice().reverse().map((x) => <button key={x.id} onClick={() => abrir(x.id)} className="flex min-h-[44px] w-full items-center gap-2 rounded-xl border border-slate-200 px-3 text-left text-sm hover:border-cobalt-500"><ArrowUp className="h-4 w-4 text-emerald-600" />{x.nombre}<span className="ml-auto text-xs text-slate-500">{NIVELES[x.nivel]}</span></button>)}
               <div className="rounded-xl bg-slate-900 px-3 py-2.5 text-sm font-semibold text-white">{ex.nombre}</div>
@@ -113,7 +129,7 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
               <p className="text-xs text-slate-500">Arriba, progresiones (ejercicios para los que este es la alternativa segura). Abajo, regresiones con menos factores de riesgo.</p>
             </div>
           )}
-          {tab === 6 && (
+          {tab === 7 && (
             eqv.length ? <ul className="space-y-2">{eqv.map(({ eq: e2, o }) => (
               <li key={e2}><button onClick={() => abrir(o.id)} className="flex min-h-[52px] w-full items-center justify-between gap-2 rounded-xl border border-slate-200 px-3 text-left hover:border-cobalt-500">
                 <span><span className="block text-xs text-slate-500">{EQUIPOS[e2]}</span><span className="text-sm font-medium">{o.nombre}</span></span><Badge>{NIVELES[o.nivel]}</Badge></button></li>

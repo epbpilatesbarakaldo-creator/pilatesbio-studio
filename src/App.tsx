@@ -11,21 +11,23 @@ import Evaluacion from './pages/Evaluacion';
 import Valoracion from './pages/Valoracion';
 import Manos from './pages/Manos';
 import CasosResueltos from './pages/CasosResueltos';
+import Ensenar from './pages/Ensenar';
 import Directo, { ClaseDirecto } from './pages/Directo';
 import { cx } from './components/ui';
 
 export interface Global { equipos: string[]; nivel: number; duracion: number; pats: string[]; trimestre: number; altura: number; peso: number; fref: number; exFicha: string; simEx: string;
   atlasSel: string; rutaSel: string; etapaSel: number; progreso: Record<string, number[]>; notas: Record<string, number>; testSel: string; evalTab: string;
   tipoClase: string; modoGen: string; diasSemana: Record<string, string>; extraPrior: string[]; extraEvitar: string[]; valoracionNombre: string;
-  valoraciones: { nombre: string; fecha: string; res: Record<string, string> }[]; cadenaSel: string; atlasModo: string; casoResSel: string; directo: ClaseDirecto | null }
+  valoraciones: { nombre: string; fecha: string; res: Record<string, string> }[]; cadenaSel: string; atlasModo: string; casoResSel: string; directo: ClaseDirecto | null; fundSel: string; fundHechos: string[] }
 const INICIAL: Global = { equipos: ['mat', 'reformer', 'cadillac', 'silla', 'barrel'], nivel: 2, duracion: 45, pats: [], trimestre: 2, altura: 170, peso: 68, fref: FREF_DEFAULT, exFicha: 'mat_hundred', simEx: 'ref_footwork',
   atlasSel: 'gluteo_medio', rutaSel: '', etapaSel: 0, progreso: {}, notas: {}, testSel: '', evalTab: 'tests',
-  tipoClase: 'general', modoGen: 'sesion', diasSemana: { Lunes: 'general', 'Miércoles': 'core', Viernes: 'movilidad' }, extraPrior: [], extraEvitar: [], valoracionNombre: '', valoraciones: [], cadenaSel: 'lps', atlasModo: 'estructuras', casoResSel: '', directo: null };
+  tipoClase: 'general', modoGen: 'sesion', diasSemana: { Lunes: 'general', 'Miércoles': 'core', Viernes: 'movilidad' }, extraPrior: [], extraEvitar: [], valoracionNombre: '', valoraciones: [], cadenaSel: 'lps', atlasModo: 'estructuras', casoResSel: '', directo: null, fundSel: 'respiracion', fundHechos: [] };
 const CLAVE = 'pilatesbio-studio-v5';
 
 const VISTAS = [
   { id: 'laboratorio', l: 'Laboratorio', largo: 'Laboratorio de rutas', icon: Map },
   { id: 'generador', l: 'Generador', largo: 'Generador de clases', icon: ClipboardList },
+  { id: 'ensenar', l: 'Enseñar', largo: 'Enseñar: fundamentos', icon: GraduationCap },
   { id: 'casos', l: 'Casos', largo: 'Casos resueltos', icon: BookOpenCheck },
   { id: 'valoracion', l: 'Valoración', largo: 'Sesión de valoración', icon: ClipboardCheck },
   { id: 'simulador', l: 'Simulador', largo: 'Simulador de fuerzas', icon: Activity },
@@ -78,6 +80,7 @@ export default function App() {
           {vista === 'manos' && <Manos g={g} setG={setG} />}
           {vista === 'generador' && <Generador g={g} setG={setG} />}
           {vista === 'casos' && <CasosResueltos g={g} setG={setG} />}
+          {vista === 'ensenar' && <Ensenar g={g} setG={setG} />}
           {vista === 'directo' && <Directo g={g} setG={setG} />}
           {vista === 'simulador' && <Simulador g={g} setG={setG} />}
           {vista === 'anatomia' && <Anatomia g={g} setG={setG} />}
