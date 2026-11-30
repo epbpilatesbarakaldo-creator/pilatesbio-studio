@@ -1,11 +1,13 @@
 import React, { useMemo, useState } from 'react';
-import { Users, Plus, X, Shuffle, Play, RefreshCw, Check, AlertTriangle, ArrowRightLeft, Ban, Sliders, Activity } from 'lucide-react';
+import { Users, Plus, X, Shuffle, Play, RefreshCw, Check, AlertTriangle, ArrowRightLeft, Ban, Sliders, Activity, ClipboardList, Printer, ArrowLeft } from 'lucide-react';
 import { EQUIPOS, NIVELES, PATS } from '../data';
 import { generar, ordenar, type Config } from '../engine/session';
-import { ajusteDe, alternativaGrupo, reconstruir, textoMaquina, type Alumno, type Estado } from '../engine/grupo';
+import { ajusteDe, alternativaGrupo, camaDe, hojaCama, reconstruir, textoMaquina, type Alumno, type Estado } from '../engine/grupo';
+import type { Resuelto } from '../engine/rules';
 import { txtMuelles, muellesDe } from '../engine/comparar';
 import { claseDesde } from './Directo';
 import { Badge, BotonCopiar, Card, Titulo, cx } from '../components/ui';
+import { COLORES } from '../data';
 import type { Global } from '../App';
 
 const ESTILO: Record<Estado, { c: string; t: string; I: any }> = {
@@ -17,9 +19,87 @@ const ESTILO: Record<Estado, { c: string; t: string; I: any }> = {
 };
 const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
 
+const HEX: Record<string, string> = Object.fromEntries(COLORES.map((c) => [c.nombre.toLowerCase(), c.hex]));
+/** «2 rojo + 1 azul» con los colores reales de los muelles */
+function Muelles({ t, fuerte }: { t?: string; fuerte?: boolean }) {
+  if (!t) return <span className="text-slate-400">—</span>;
+  return <span className={cx('inline-flex flex-wrap items-center gap-x-2 gap-y-0.5', fuerte && 'font-semibold')}>{t.split(' + ').map((p) => {
+    const [n, c] = p.split(' ');
+    return <span key={p} className="inline-flex items-center gap-1 whitespace-nowrap"><span className="h-3 w-3 rounded-full ring-1 ring-black/10 print:border print:border-black" style={{ background: HEX[c] || '#999' }} />{n} {c}</span>;
+  })}</span>;
+}
+
+function HojaMontaje({ items, alumnos, cfg, duracion, onVolver }: { items: Resuelto[]; alumnos: Alumno[]; cfg: Config; duracion: number; onVolver: () => void }) {
+  const orden = [...alumnos].sort((a, b) => camaDe(alumnos, a) - camaDe(alumnos, b));
+  const hojas = orden.map((a) => ({ a, cama: camaDe(alumnos, a), filas: hojaCama(items, a, cfg) }));
+  const conMuelles = items.map((r, i) => ({ r, i })).filter(({ r, i }) => r.base.muelles?.length || hojas.some((h) => h.filas[i].muelles));
+  const f0 = new Date().toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+  const fecha = f0.charAt(0).toUpperCase() + f0.slice(1);
+  const texto = () => [`HOJA DE MONTAJE · ${fecha} · ${duracion} min`, '',
+    ...hojas.flatMap(({ a, cama, filas }) => [`CAMA ${cama} · ${a.nombre}${a.pats.length ? ` (${a.pats.map((id) => PATS.find((p) => p.id === id)?.nombre).join(', ')})` : ''}`,
+      ...filas.map((f) => `  ${f.n}. ${f.ejercicio}${f.muelles ? ` · ${f.muelles}${f.muellesCambian ? ' (CAMBIA)' : ''}` : ''}${f.ajustes.length ? ` · ${f.ajustes.join(' · ')}` : ''}${f.nota ? ` · ${f.nota}` : ''}`), ''])].join('\n');
+  return (
+    <div className="space-y-4">
+      <div className="flex flex-wrap items-center gap-2 print:hidden">
+        <button onClick={onVolver} className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-slate-200 px-3 font-medium hover:border-cobalt-500"><ArrowLeft className="h-4 w-4" />Volver a la clase</button>
+        <button onClick={() => window.print()} className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-cobalt-600 px-4 font-medium text-white hover:bg-cobalt-700"><Printer className="h-4 w-4" />Imprimir</button>
+        <BotonCopiar texto={texto} label="Copiar" />
+      </div>
+      <div><h2 className="font-display text-2xl font-bold">Hoja de montaje</h2><p className="text-sm text-slate-600">{fecha} · {duracion} min · {alumnos.length} alumnos</p></div>
+
+      {conMuelles.length > 0 && <Card className="break-inside-avoid">
+        <h3 className="mb-2 font-display text-lg font-semibold">Muelles por cama</h3>
+        <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+          <table className="w-full min-w-[480px] border-collapse text-sm">
+            <thead><tr className="border-b border-slate-200 text-left text-xs text-slate-500">
+              <th className="py-2 pr-3 font-medium">Ejercicio</th><th className="py-2 pr-3 font-medium">Grupo</th>
+              {hojas.map(({ a, cama }) => <th key={a.id} className="py-2 pr-3 font-medium">Cama {cama}<span className="block font-normal text-slate-700">{a.nombre}</span></th>)}
+            </tr></thead>
+            <tbody>{conMuelles.map(({ r, i }) => (
+              <tr key={r.key} className="border-b border-slate-100 align-top">
+                <td className="py-2 pr-3"><span className="text-slate-400">{i + 1}.</span> {r.nombre}<span className="block text-xs text-slate-500">{EQUIPOS[r.base.equipo]}</span></td>
+                <td className="py-2 pr-3"><Muelles t={r.base.muelles?.length ? txtMuelles(muellesDe(r.base)) : undefined} /></td>
+                {hojas.map(({ a, filas }) => { const f = filas[i]; return (
+                  <td key={a.id} className={cx('py-2 pr-3', f.muellesCambian && 'bg-emerald-50 print:bg-transparent')}>
+                    {f.estado === 'no' ? <span className="text-red-700">No lo hace</span> : <>
+                      {f.estado === 'cambia' && <span className="block text-xs font-medium text-violet-800">{f.ejercicio}</span>}
+                      <Muelles t={f.muelles} fuerte={f.muellesCambian} />
+                      {f.ajustes.filter((x) => !x.startsWith('muelles')).map((x) => <span key={x} className="mt-0.5 block text-xs text-emerald-800">{x}</span>)}
+                    </>}
+                  </td>); })}
+              </tr>))}</tbody>
+          </table>
+        </div>
+        <p className="mt-2 text-xs text-slate-500">En verde, las camas que cambian respecto al grupo.</p>
+      </Card>}
+
+      <div className="grid gap-4 md:grid-cols-2 print:grid-cols-2">
+        {hojas.map(({ a, cama, filas }) => (
+          <Card key={a.id} className="break-inside-avoid">
+            <div className="mb-2 flex items-baseline justify-between gap-2"><h3 className="font-display text-lg font-semibold">Cama {cama} · {a.nombre}</h3>
+              <span className="text-xs text-slate-500">{filas.filter((f) => f.estado !== 'igual').length} cambios</span></div>
+            {a.pats.length > 0 && <p className="mb-2 text-xs text-slate-600">{a.pats.map((id) => PATS.find((p) => p.id === id)?.nombre).join(' · ')}</p>}
+            <ol className="divide-y divide-slate-100 text-sm">{filas.map((f) => (
+              <li key={f.n} className="flex gap-2 py-1.5">
+                <span className="w-5 shrink-0 text-right text-slate-400">{f.n}.</span>
+                <div className="min-w-0 flex-1">
+                  <div className={cx(f.estado === 'cambia' && 'font-semibold text-violet-800', f.estado === 'no' && 'text-red-700 line-through')}>{f.ejercicio}</div>
+                  {f.estado === 'no' && <div className="text-xs text-red-700">{f.nota}</div>}
+                  {f.muelles && <div className="mt-0.5 text-xs"><Muelles t={f.muelles} fuerte={f.muellesCambian} /></div>}
+                  {f.ajustes.map((x) => <div key={x} className="text-xs text-emerald-800">{x}</div>)}
+                  {f.nota && f.estado === 'cuidado' && <div className="text-xs text-amber-800">{f.nota}</div>}
+                </div>
+              </li>))}</ol>
+          </Card>))}
+      </div>
+    </div>
+  );
+}
+
 export default function Grupo({ g, setG }: { g: Global; setG: (p: Partial<Global>) => void }) {
   const alumnos: Alumno[] = g.grupoAlumnos || [];
   const [nuevoPat, setNuevoPat] = useState<Record<string, string>>({});
+  const [hoja, setHoja] = useState(false);
   const cfg: Config = { equipos: g.equipos, nivel: g.nivel, duracion: g.duracion, pats: [], ctx: { trimestre: 2 }, tipo: g.tipoClase || undefined };
   const items = useMemo(() => ordenar(reconstruir(g.grupoClase || [])), [g.grupoClase]);
   const tabla = useMemo(() => items.map((r) => ({ r, aj: alumnos.map((a) => ajusteDe(r, a, cfg, items)) })), [items, alumnos, g.equipos, g.nivel]);
@@ -40,6 +120,7 @@ export default function Grupo({ g, setG }: { g: Global; setG: (p: Partial<Global
 
   const cambiosPor = (a: Alumno) => tabla.filter(({ aj }) => aj.find((x) => x.alumno.id === a.id)?.estado !== 'igual').length;
 
+  if (hoja && items.length && alumnos.length) return <HojaMontaje items={items} alumnos={alumnos} cfg={cfg} duracion={g.duracion} onVolver={() => setHoja(false)} />;
   return (
     <div>
       <Titulo icon={Users} sub="Una sola clase para todo el grupo y, en cada ejercicio, qué hace distinto cada alumno, con frases sencillas para decírselo en clase. Usa iniciales o un alias: los datos se guardan solo en este dispositivo.">Clase en grupo</Titulo>
@@ -53,6 +134,8 @@ export default function Grupo({ g, setG }: { g: Global; setG: (p: Partial<Global
             <div className="flex items-center gap-2">
               <label className="sr-only" htmlFor={`n-${a.id}`}>Nombre o iniciales</label>
               <input id={`n-${a.id}`} value={a.nombre} onChange={(e) => cambiar(a.id, { nombre: e.target.value.slice(0, 24) })} className="min-h-[44px] min-w-0 flex-1 rounded-lg border border-slate-200 px-3 text-base font-medium sm:max-w-[220px]" />
+              <select aria-label={`Cama de ${a.nombre}`} value={camaDe(alumnos, a)} onChange={(e) => cambiar(a.id, { cama: Number(e.target.value) })} className="min-h-[44px] rounded-lg border border-slate-200 bg-white px-2 text-base">
+                {Array.from({ length: 12 }, (_, k) => k + 1).map((k) => <option key={k} value={k}>Cama {k}</option>)}</select>
               {a.pats.includes('embarazo') && <select aria-label="Trimestre" value={a.trimestre ?? 2} onChange={(e) => cambiar(a.id, { trimestre: Number(e.target.value) })} className="min-h-[44px] rounded-lg border border-slate-200 bg-white px-2 text-base">
                 {[1, 2, 3].map((t) => <option key={t} value={t}>{t}.º trim.</option>)}</select>}
               <button onClick={() => setAlumnos(alumnos.filter((x) => x.id !== a.id))} aria-label={`Quitar a ${a.nombre}`} className="ml-auto grid h-11 w-11 shrink-0 place-items-center rounded-lg text-slate-500 hover:bg-red-50 hover:text-red-700"><X className="h-5 w-5" /></button>
@@ -78,6 +161,7 @@ export default function Grupo({ g, setG }: { g: Global; setG: (p: Partial<Global
             <button onClick={crear} className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-cobalt-600 px-4 font-medium text-white hover:bg-cobalt-700">{items.length ? <RefreshCw className="h-4 w-4" /> : <Plus className="h-4 w-4" />}{items.length ? 'Nueva clase' : 'Crear clase'}</button>
             {items.length > 0 && <>
               <BotonCopiar texto={texto} label="Copiar" />
+              {alumnos.length > 0 && <button onClick={() => setHoja(true)} className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-slate-200 px-4 font-medium hover:border-cobalt-500"><ClipboardList className="h-4 w-4" />Hoja de montaje</button>}
               <a href="#directo" onClick={() => setG({ directo: { ...claseDesde('Clase en grupo', 'grupo', g.duracion, []), items: tabla.map(({ r, aj }) => ({ id: r.id, variante: r.variante, nombre: r.nombre, prec: notas(aj) })) } })}
                 className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-emerald-600 px-4 font-medium text-white hover:bg-emerald-700"><Play className="h-4 w-4" />Dar en directo</a></>}
           </div>

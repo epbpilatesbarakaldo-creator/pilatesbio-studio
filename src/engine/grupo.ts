@@ -3,19 +3,20 @@
 import { EX, PATS, exById } from '../data';
 import { resolver, type Resuelto } from './rules';
 import { alternativas, type Config } from './session';
-import { ajusteClase, txtMuelles, type AjusteClase } from './comparar';
+import { ajusteClase, muellesDe, txtMuelles, type AjusteClase } from './comparar';
 
-export interface Alumno { id: string; nombre: string; pats: string[]; trimestre?: number }
+export interface Alumno { id: string; nombre: string; pats: string[]; trimestre?: number; cama?: number }
 export type Estado = 'igual' | 'cuidado' | 'variante' | 'cambia' | 'no';
 /** Ajuste de la máquina para este alumno según el comparador A/B (muelles, rango, apoyo) */
-export interface Maquina { extra: string[]; muelles?: string; delta: number; zona: string }
+export interface Maquina { extra: string[]; finales: string[]; muelles?: string; delta: number; zona: string }
 export interface Ajuste { alumno: Alumno; estado: Estado; frase: string; tecnico: string[]; ejercicio?: string; maquina?: Maquina }
 
 function maquinaDe(exId: string, pats: any[], ctx: { trimestre: number }, frase: string): Maquina | undefined {
   const aj: AjusteClase | null = ajusteClase(exById(exId), pats, ctx);
   if (!aj) return undefined;
   const extra = aj.partes.filter((x) => x.toLowerCase() !== frase.toLowerCase() && !x.startsWith('muelles '));
-  return { extra, muelles: aj.muelles ? txtMuelles(aj.muelles) : undefined, delta: aj.delta, zona: aj.zona };
+  const finales = aj.finales.filter((x) => x.toLowerCase() !== frase.toLowerCase());
+  return { extra, finales, muelles: aj.muelles ? txtMuelles(aj.muelles) : undefined, delta: aj.delta, zona: aj.zona };
 }
 /** Texto corto del ajuste de máquina, para notas y para la clase en directo */
 export const textoMaquina = (m?: Maquina) => !m ? '' : [...m.extra, m.muelles ? `muelles ${m.muelles}` : '', `−${Math.abs(m.delta)} % en ${m.zona}`].filter(Boolean).join(' · ');
@@ -94,3 +95,23 @@ export const reconstruir = (lista: { id: string; variante?: string }[]): Resuelt
   lista.map((x) => { const ex = exById(x.id); return ex ? resolver(ex, [], { trimestre: 2 }, x.variante).ok! : null; }).filter(Boolean) as Resuelto[];
 
 export const TODOS = EX;
+
+/** Hoja de montaje: para un alumno, qué hace en cada ejercicio y cómo se prepara su máquina */
+export interface FilaHoja { n: number; ejercicio: string; equipo: string; muelles?: string; muellesCambian: boolean; ajustes: string[]; estado: Estado; nota?: string }
+export function hojaCama(items: Resuelto[], a: Alumno, cfg?: Config): FilaHoja[] {
+  return items.map((r, i) => {
+    const x = ajusteDe(r, a, cfg, items);
+    const grupo = r.base.muelles?.length ? txtMuelles(muellesDe(r.base)) : undefined;
+    if (x.estado === 'no') return { n: i + 1, ejercicio: r.nombre, equipo: r.base.equipo, muellesCambian: false, ajustes: [], estado: x.estado, nota: x.frase };
+    const hace = x.ejercicio ? exById(x.ejercicio) : r.base;
+    const propios = hace.muelles?.length ? txtMuelles(muellesDe(hace)) : undefined;
+    const muelles = x.maquina?.muelles ?? propios;
+    const ajustes = [...(x.estado === 'variante' ? [x.frase] : []), ...(x.maquina?.finales ?? [])];
+    return {
+      n: i + 1, ejercicio: x.ejercicio ? hace.nombre : r.nombre, equipo: hace.equipo, muelles, muellesCambian: !!muelles && muelles !== grupo,
+      ajustes: unico(ajustes), estado: x.estado, nota: x.estado === 'cuidado' ? x.frase : undefined,
+    };
+  });
+}
+/** Cama de cada alumno: la asignada o, si falta, el orden de la lista */
+export const camaDe = (alumnos: Alumno[], a: Alumno) => a.cama ?? alumnos.indexOf(a) + 1;

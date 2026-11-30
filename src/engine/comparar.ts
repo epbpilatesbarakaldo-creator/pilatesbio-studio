@@ -255,7 +255,7 @@ export function zonaDe(label: string) {
   return 'el pedal';
 }
 
-export interface AjusteClase { pat: string; patNombre: string; delta: number; zona: string; texto: string; partes: string[]; muelles?: Counts }
+export interface AjusteClase { pat: string; patNombre: string; delta: number; zona: string; texto: string; partes: string[]; finales: string[]; muelles?: Counts }
 
 /** Ajuste concreto para dar un ejercicio en clase a alumnos con estas patologías.
  *  Solo se propone si baja la carga del modelo y si la versión adaptada es válida para TODAS las patologías. */
@@ -272,9 +272,10 @@ export function ajusteClase(ex: any, pats: any[], ctx: Ctx): AjusteClase | null 
     if (!c || c.delta > -5) continue;
     const partes = [ad.variante, ...cs.map((x) => `${x.variable.toLowerCase()} ${x.de} → ${x.a}`)].filter(Boolean) as string[];
     const texto = partes.join(' · ');
+    const finales = [ad.variante, ...cs.filter((x) => x.k !== 'muelles').map((x) => `${x.variable}: ${x.a.toLowerCase()}`)].filter(Boolean) as string[];
     const peso = (ad.vA.excl.length ? 1000 : 0) - c.delta;
     const muelles = txtMuelles(ad.a.muelles) !== txtMuelles(ad.b.muelles) ? ad.b.muelles : undefined;
-    if (!mejor || peso > mejor.peso) mejor = { pat: p.id, patNombre: p.nombre, delta: c.delta, zona: zonaDe(c.rA.principal.label), texto, partes, muelles, peso };
+    if (!mejor || peso > mejor.peso) mejor = { pat: p.id, patNombre: p.nombre, delta: c.delta, zona: zonaDe(c.rA.principal.label), texto, partes, finales, muelles, peso };
   }
   if (!mejor) return null;
   const { peso, ...aj } = mejor;

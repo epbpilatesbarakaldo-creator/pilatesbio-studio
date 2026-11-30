@@ -61,7 +61,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen lg:flex">
-      <aside className="hidden w-64 shrink-0 flex-col bg-slate-900 p-5 text-slate-200 lg:flex lg:sticky lg:top-0 lg:h-screen">
+      <aside className="hidden w-64 shrink-0 flex-col bg-slate-900 p-5 text-slate-200 lg:flex lg:sticky lg:top-0 lg:h-screen print:!hidden">
         <div className="mb-8 flex items-center gap-2 font-display text-lg font-bold text-white"><Dumbbell className="h-6 w-6 text-cobalt-500" />PilatesBio Studio</div>
         <nav className="space-y-1">
           {VISTAS.map((v) => (
@@ -74,8 +74,8 @@ export default function App() {
       </aside>
 
       <div className="min-w-0 flex-1">
-        <header className="flex items-center gap-2 bg-slate-900 px-4 py-3 font-display font-bold text-white lg:hidden"><Dumbbell className="h-5 w-5 text-cobalt-500" />PilatesBio Studio</header>
-        {nueva && <div role="status" className="sticky top-0 z-20 flex items-center justify-center gap-3 bg-emerald-600 px-4 py-2 text-sm font-medium text-white">Hay una versión nueva de la app
+        <header className="flex items-center gap-2 bg-slate-900 px-4 py-3 font-display font-bold text-white lg:hidden print:hidden"><Dumbbell className="h-5 w-5 text-cobalt-500" />PilatesBio Studio</header>
+        {nueva && <div role="status" className="sticky top-0 z-20 flex items-center justify-center gap-3 bg-emerald-600 print:hidden px-4 py-2 text-sm font-medium text-white">Hay una versión nueva de la app
           <button onClick={() => location.reload()} className="min-h-[36px] rounded-lg bg-white/20 px-3 hover:bg-white/30">Recargar</button></div>}
         <main className="mx-auto max-w-7xl px-4 pb-28 pt-6 sm:px-6 lg:pb-10">
           {vista === 'laboratorio' && <Laboratorio g={g} setG={setG} />}
@@ -92,14 +92,14 @@ export default function App() {
           {vista === 'anatomia' && <Anatomia g={g} setG={setG} />}
           {vista === 'biomecanica' && <Biomecanica g={g} setG={setG} />}
           {vista === 'tutor' && <Tutor g={g} setG={setG} />}
-          <footer className="mt-10 border-t border-slate-200 pt-4 text-xs text-slate-500">
+          <footer className="mt-10 border-t border-slate-200 pt-4 text-xs text-slate-500 print:hidden">
             <b>Aviso legal:</b> PilatesBio Studio es una herramienta de apoyo profesional para instructores. No sustituye el diagnóstico ni la prescripción de un médico o fisioterapeuta. Los cálculos biomecánicos son modelos simplificados con fines formativos.
             <span className="mt-1 block">Versión {__VERSION__}</span>
           </footer>
         </main>
       </div>
 
-      <nav className="fixed inset-x-0 bottom-0 z-10 flex overflow-x-auto border-t border-slate-200 bg-white lg:hidden">
+      <nav className="fixed inset-x-0 bottom-0 z-10 flex overflow-x-auto border-t border-slate-200 bg-white lg:hidden print:hidden">
         {VISTAS.map((v) => (
           <a key={v.id} href={`#${v.id}`} aria-current={vista === v.id ? 'page' : undefined}
             className={cx('flex min-h-[60px] min-w-[76px] flex-1 flex-col items-center justify-center gap-0.5 text-xs font-medium', vista === v.id ? 'text-cobalt-600' : 'text-slate-500')}>

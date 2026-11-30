@@ -2,7 +2,7 @@
 import { PATS } from '../src/data';
 import { generar } from '../src/engine/session';
 import { ajusteDe, alternativaGrupo, textoMaquina } from '../src/engine/grupo';
-import { reconstruir } from '../src/engine/grupo';
+import { reconstruir, hojaCama, camaDe } from '../src/engine/grupo';
 import { infracciones } from '../src/engine/rules';
 import { adaptar, bioDe } from '../src/engine/comparar';
 import { exById } from '../src/data';
@@ -49,3 +49,20 @@ for (const r of items) {
   } }
 console.log('ejercicios', items.length, '· problemas', mal);
 if (mal) process.exit(1);
+
+// Hoja de montaje: una fila por ejercicio y muelles coherentes con el ajuste de máquina
+{
+  const clase = reconstruir([{ id: 'ref_footwork' }, { id: 'mat_hundred' }, { id: 'ref_long_stretch' }]);
+  const al = [{ id: 'l', nombre: 'Lucía', pats: ['femoropatelar'], cama: 3 }, { id: 'm', nombre: 'Marta', pats: ['hernia_lumbar'] }, { id: 'i', nombre: 'Iker', pats: [] }];
+  let malH = 0;
+  for (const a of al) {
+    const filas = hojaCama(clase, a);
+    if (filas.length !== clase.length) { console.log('HOJA filas', a.nombre); malH++; }
+    if (!a.pats.length && filas.some((f: any) => f.muellesCambian || f.ajustes.length)) { console.log('HOJA: alumno sin patología con cambios', filas); malH++; }
+  }
+  const lu = hojaCama(clase, al[0]);
+  if (lu[0].muelles !== '2 rojo + 1 azul' || !lu[0].muellesCambian || !lu[0].ajustes.some((x: string) => x.includes('60'))) { console.log('HOJA Footwork Lucía', lu[0]); malH++; }
+  if (camaDe(al, al[0]) !== 3 || camaDe(al, al[1]) !== 2) { console.log('CAMA'); malH++; }
+  console.log('hoja de montaje · Lucía, Footwork:', lu[0].muelles, '|', lu[0].ajustes.join(' · '), '· problemas', malH);
+  if (malH) process.exit(1);
+}
