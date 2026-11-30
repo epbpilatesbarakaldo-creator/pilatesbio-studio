@@ -5,6 +5,8 @@ import { ESTRUCTURAS, VISTAS, LABS, Capa } from '../data/anatomy';
 import { ZA_EXTRA } from '../data/anatomiaAmpliada';
 import { estadoDe } from '../engine/rules';
 import { CADENAS } from '../data/cadenas';
+import { Evidencia } from '../components/Evidencia';
+import { EVIDENCIA_ART } from '../data/evidencia';
 import { Badge, Card, Titulo, cx } from '../components/ui';
 import type { Fase } from '../components/Atlas3D';
 import type { Global } from '../App';
@@ -227,6 +229,7 @@ export default function Anatomia({ g, setG }: { g: Global; setG: (p: Partial<Glo
               ))}</dl>
             )}
             {tab === 3 && <ul className="list-disc space-y-2 pl-5 text-sm">{e.test.map((x) => <li key={x}>{x}</li>)}</ul>}
+            {tab === 2 && <Evidencia ids={EVIDENCIA_ART[e.id]} className="mt-3" />}
             {tab === 4 && (
               <>
                 <p className="mb-2 text-xs text-slate-500">{pats.length ? `Estado para: ${pats.map((p) => p.nombre).join(', ')}` : 'Marca patologías en el generador para ver qué es seguro.'}</p>

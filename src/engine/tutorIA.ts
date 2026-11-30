@@ -1,6 +1,7 @@
 import { EX, PATS, TAGS, EQUIPOS, NIVELES, COLORES, FREF_DEFAULT } from '../data';
 import { ESTRUCTURAS } from '../data/anatomy';
 import { CADENAS } from '../data/cadenas';
+import { EVIDENCIA_ART, EVIDENCIA_PAT, refsDe } from '../data/evidencia';
 import { resolver } from './rules';
 import type { Respuesta } from './tutor';
 
@@ -69,6 +70,8 @@ function fichaEj(e: any): string {
   return l.join('\n');
 }
 
+const citar = (r: ReturnType<typeof refsDe>[number]) => `${r.autor} ${r.ano}, ${r.revista} (${r.tipo}), PMID ${r.pmid}: ${r.titulo}`;
+
 function fichaPat(p: any): string {
   const tr = (ts: string[]) => ts.map(tag).join(', ');
   const l = [`PATOLOGÍA ${p.id} · ${p.nombre} · región ${p.region}`, `Perfil: ${p.perfil}`];
@@ -79,13 +82,16 @@ function fichaPat(p: any): string {
   if (p.sustituciones) l.push(`Sustituciones: ${Object.entries(p.sustituciones).map(([k, v]: any) => `${k} → ${v.por || v.texto || JSON.stringify(v)}`).join('; ')}`);
   if (p.priorizar?.length) l.push(`Priorizar: ${tr(p.priorizar)}`);
   if (p.progresion) l.push(`Progresión: ${p.progresion}`);
+  const ev = refsDe(EVIDENCIA_PAT[p.id]);
+  if (ev.length) l.push(`Evidencia (verificada en PubMed): ${ev.map(citar).join(' | ')}`);
   return l.join('\n');
 }
 
 const pares = (ps: [string, string][]) => ps.map(([a, b]) => `${a}: ${b}`).join(' | ');
 const fichaEst = (x: (typeof ESTRUCTURAS)[number]) =>
   [`ESTRUCTURA ${x.id} · ${x.nombre} · ${x.tipo} · ${x.region}`, `Anatomía: ${pares(x.anatomia)}`, `Biomecánica: ${pares(x.biomecanica)}`,
-    `Patología: ${pares(x.patologia)}`, `Tests: ${x.test.join(' | ')}`].join('\n');
+    `Patología: ${pares(x.patologia)}`, `Tests: ${x.test.join(' | ')}`,
+    ...(refsDe(EVIDENCIA_ART[x.id]).length ? [`Evidencia (verificada en PubMed): ${refsDe(EVIDENCIA_ART[x.id]).map(citar).join(' | ')}`] : [])].join('\n');
 const fichaCad = (c: (typeof CADENAS)[number]) =>
   [`CADENA ${c.id} · ${c.nombre} · evidencia ${c.evidencia} (${c.evidenciaTexto})`, `Recorrido: ${c.recorrido.join(' → ')}`, `Función: ${c.funcion}`, `En Pilates: ${c.pilates}`].join('\n');
 
@@ -134,6 +140,7 @@ Reglas:
 - Básate en las FICHAS y el VEREDICTO DEL MOTOR que te paso. Son la referencia de la app: si el motor excluye un ejercicio para una patología, no lo recomiendes y explica el motivo.
 - Si necesitas otra ficha del CATÁLOGO, pídela con la herramienta consultar_fichas antes de responder (si está disponible). No escribas nada antes de consultar.
 - Puedes completar con conocimiento general de anatomía y biomecánica, pero no inventes datos numéricos, estudios ni ejercicios que no existan. Si algo no está en la base, dilo.
+- Si citas un estudio, usa solo las referencias de la línea «Evidencia» de las fichas (autor, año y PMID). Nunca cites estudios que no aparezcan ahí.
 - Si la pregunta sugiere una bandera roja (pérdida de fuerza progresiva, alteración de esfínteres, dolor nocturno que no cede, sangrado en embarazo…), indica que hay que parar y derivar al médico o fisioterapeuta.
 - No diagnosticas ni sustituyes la prescripción sanitaria.
 - Sé breve: cada apartado de 2 a 5 frases o una lista corta. Nada de introducciones.

@@ -5,6 +5,8 @@ import { ESTRUCTURAS } from '../data/anatomy';
 import { CASOS_RESUELTOS, CasoResuelto } from '../data/casosResueltos';
 import { resolver } from '../engine/rules';
 import { claseDesde } from './Directo';
+import { Evidencia } from '../components/Evidencia';
+import { EVIDENCIA_PAT } from '../data/evidencia';
 import { Badge, BotonCopiar, Card, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
 
@@ -64,6 +66,7 @@ function Detalle({ c, g, setG }: { c: CasoResuelto; g: Global; setG: (p: Partial
         </div>
         {!!pat?.banderas_rojas?.length && <div className="mt-3 flex gap-2 rounded-xl bg-red-50 p-3 text-sm text-red-800"><AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
           <div><b>Derivar al médico si aparece:</b> {pat.banderas_rojas.join(' · ')}</div></div>}
+        <Evidencia ids={EVIDENCIA_PAT[c.pat]} className="mt-3" />
       </Card>
 
       {c.fases.map((f, i) => (
