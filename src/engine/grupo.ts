@@ -3,10 +3,22 @@
 import { EX, PATS, exById } from '../data';
 import { resolver, type Resuelto } from './rules';
 import { alternativas, type Config } from './session';
+import { ajusteClase, txtMuelles, type AjusteClase } from './comparar';
 
 export interface Alumno { id: string; nombre: string; pats: string[]; trimestre?: number }
 export type Estado = 'igual' | 'cuidado' | 'variante' | 'cambia' | 'no';
-export interface Ajuste { alumno: Alumno; estado: Estado; frase: string; tecnico: string[]; ejercicio?: string }
+/** Ajuste de la máquina para este alumno según el comparador A/B (muelles, rango, apoyo) */
+export interface Maquina { extra: string[]; muelles?: string; delta: number; zona: string }
+export interface Ajuste { alumno: Alumno; estado: Estado; frase: string; tecnico: string[]; ejercicio?: string; maquina?: Maquina }
+
+function maquinaDe(exId: string, pats: any[], ctx: { trimestre: number }, frase: string): Maquina | undefined {
+  const aj: AjusteClase | null = ajusteClase(exById(exId), pats, ctx);
+  if (!aj) return undefined;
+  const extra = aj.partes.filter((x) => x.toLowerCase() !== frase.toLowerCase() && !x.startsWith('muelles '));
+  return { extra, muelles: aj.muelles ? txtMuelles(aj.muelles) : undefined, delta: aj.delta, zona: aj.zona };
+}
+/** Texto corto del ajuste de máquina, para notas y para la clase en directo */
+export const textoMaquina = (m?: Maquina) => !m ? '' : [...m.extra, m.muelles ? `muelles ${m.muelles}` : '', `−${Math.abs(m.delta)} % en ${m.zona}`].filter(Boolean).join(' · ');
 
 // Frases para el alumno, por característica del ejercicio
 const SENCILLO: Record<string, string> = {
@@ -51,19 +63,21 @@ export function ajusteDe(r: Resuelto, a: Alumno, cfg?: Config, items: Resuelto[]
     // Busca una alternativa segura para este alumno en el mismo aparato y posición
     const c: Config = { ...(cfg || { equipos: [r.base.equipo], nivel: r.base.nivel, duracion: 45, pats: [] }), pats, ctx };
     const alt = alternativas(r, items, c).find((o) => o.base.equipo === r.base.equipo) || alternativas(r, items, c)[0];
-    if (alt) return { alumno: a, estado: 'cambia', frase: `Hace ${alt.nombre}`, tecnico: [...x.excl.motivos, ...alt.precauciones.map((p) => p.txt)], ejercicio: alt.id };
+    if (alt) { const frase = `Hace ${alt.nombre}`; return { alumno: a, estado: 'cambia', frase, tecnico: [...x.excl.motivos, ...alt.precauciones.map((p) => p.txt)], ejercicio: alt.id, maquina: maquinaDe(alt.id, pats, ctx, frase) }; }
     return { alumno: a, estado: 'no', frase: x.excl.sugerencia ? `En su lugar: ${x.excl.sugerencia}` : 'Descansa con respiración costal', tecnico: x.excl.motivos };
   }
   const ok = x.ok!;
-  if (ok.id !== r.id) return { alumno: a, estado: 'cambia', frase: `Hace ${ok.nombre}`, tecnico: ok.precauciones.map((p) => p.txt), ejercicio: ok.id };
+  if (ok.id !== r.id) { const frase = `Hace ${ok.nombre}`; return { alumno: a, estado: 'cambia', frase, tecnico: ok.precauciones.map((p) => p.txt), ejercicio: ok.id, maquina: maquinaDe(ok.id, pats, ctx, frase) }; }
   if (ok.variante && ok.variante !== r.variante) {
     const v = (r.base.variantes || []).find((y: any) => y.id === ok.variante);
-    return { alumno: a, estado: 'variante', frase: v ? v.descripcion : ok.nombre, tecnico: ok.precauciones.map((p) => p.txt) };
+    const frase = v ? v.descripcion : ok.nombre;
+    return { alumno: a, estado: 'variante', frase, tecnico: ok.precauciones.map((p) => p.txt), maquina: maquinaDe(r.id, pats, ctx, frase) };
   }
   if (ok.precauciones.length) {
     const tags = unico(pats.flatMap((p: any) => (p.precaucion || []).filter((pr: any) => pr.tags.some((t: string) => ok.tags.includes(t))).flatMap((pr: any) => pr.tags.filter((t: string) => ok.tags.includes(t)))));
     const frases = unico(tags.map((t) => SENCILLO[t]).filter(Boolean)).slice(0, 2);
-    return { alumno: a, estado: 'cuidado', frase: frases.length ? frases.join('; ') : 'con cuidado, recorrido pequeño', tecnico: ok.precauciones.map((p) => p.txt) };
+    const frase = frases.length ? frases.join('; ') : 'con cuidado, recorrido pequeño';
+    return { alumno: a, estado: 'cuidado', frase, tecnico: ok.precauciones.map((p) => p.txt), maquina: maquinaDe(r.id, pats, ctx, frase) };
   }
   return { alumno: a, estado: 'igual', frase: 'Igual que el grupo', tecnico: [] };
 }

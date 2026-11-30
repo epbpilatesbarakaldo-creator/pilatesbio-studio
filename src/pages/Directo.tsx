@@ -148,6 +148,7 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
             <p className="mt-1 text-xl">{it.ajuste.texto.charAt(0).toUpperCase() + it.ajuste.texto.slice(1)}</p>
           </div>}
 
+          {it.prec.map((p) => <p key={p} className="mt-3 flex gap-2 rounded-xl bg-amber-400/15 p-3 text-lg text-amber-200"><AlertTriangle className="mt-1 h-5 w-5 shrink-0" />{p}</p>)}
           <div className="mt-6 space-y-3">
             {ex.respiracion?.map((r: any, k: number) => (
               <div key={k} className={cx('flex items-start gap-4 rounded-2xl p-4', r.fase === 'inhala' ? 'bg-sky-500/15' : 'bg-emerald-500/15')}>
@@ -165,7 +166,6 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
           {ex.claves?.length > 0 && <ul className="mt-6 space-y-2 text-lg text-slate-200">
             {ex.claves.slice(0, 3).map((c: string) => <li key={c} className="flex gap-3"><span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-cobalt-500" />{c}</li>)}
           </ul>}
-          {it.prec.map((p) => <p key={p} className="mt-3 flex gap-2 rounded-xl bg-amber-400/15 p-3 text-amber-200"><AlertTriangle className="mt-0.5 h-5 w-5 shrink-0" />{p}</p>)}
           {ex.errores?.length > 0 && <p className="mt-4 text-sm text-slate-400"><b className="text-slate-300">Vigila:</b> {ex.errores.slice(0, 2).join(' · ')}</p>}
         </section>
 

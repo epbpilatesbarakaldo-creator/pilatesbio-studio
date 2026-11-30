@@ -1,8 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { Users, Plus, X, Shuffle, Play, RefreshCw, Check, AlertTriangle, ArrowRightLeft, Ban, Sliders } from 'lucide-react';
+import { Users, Plus, X, Shuffle, Play, RefreshCw, Check, AlertTriangle, ArrowRightLeft, Ban, Sliders, Activity } from 'lucide-react';
 import { EQUIPOS, NIVELES, PATS } from '../data';
 import { generar, ordenar, type Config } from '../engine/session';
-import { ajusteDe, alternativaGrupo, reconstruir, type Alumno, type Estado } from '../engine/grupo';
+import { ajusteDe, alternativaGrupo, reconstruir, textoMaquina, type Alumno, type Estado } from '../engine/grupo';
+import { txtMuelles, muellesDe } from '../engine/comparar';
 import { claseDesde } from './Directo';
 import { Badge, BotonCopiar, Card, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
@@ -32,7 +33,7 @@ export default function Grupo({ g, setG }: { g: Global; setG: (p: Partial<Global
     const o = alternativaGrupo(r, items, cfg, alumnos); if (!o) return;
     setG({ grupoClase: items.map((x) => (x.key === key ? { id: o.id, variante: o.variante } : { id: x.id, variante: x.variante })) });
   };
-  const notas = (aj: ReturnType<typeof ajusteDe>[]) => aj.filter((x) => x.estado !== 'igual').map((x) => `${x.alumno.nombre}: ${x.frase}`);
+  const notas = (aj: ReturnType<typeof ajusteDe>[]) => aj.filter((x) => x.estado !== 'igual').map((x) => `${x.alumno.nombre}: ${x.frase}${x.maquina ? ` (${textoMaquina(x.maquina)})` : ''}`);
 
   const texto = () => [`CLASE EN GRUPO · ${g.duracion} min · ${NIVELES[g.nivel]}`, `Alumnos: ${alumnos.map((a) => a.nombre).join(', ')}`, '',
     ...tabla.flatMap(({ r, aj }, i) => [`${i + 1}. ${r.nombre} [${EQUIPOS[r.base.equipo]}] — ${r.base.dosis}`, ...notas(aj).map((n) => `   → ${n}`)])].join('\n');
@@ -90,13 +91,14 @@ export default function Grupo({ g, setG }: { g: Global; setG: (p: Partial<Global
         return (
           <li key={r.key}><Card>
             <div className="flex flex-wrap items-start justify-between gap-2">
-              <div><div className="text-xs text-slate-500">{i + 1} · {EQUIPOS[r.base.equipo]} · {r.base.dosis}</div><div className="font-display text-lg font-semibold">{r.nombre}</div></div>
+              <div><div className="text-xs text-slate-500">{i + 1} · {EQUIPOS[r.base.equipo]} · {r.base.dosis}{r.base.muelles?.length ? ` · muelles ${txtMuelles(muellesDe(r.base))}` : ''}</div><div className="font-display text-lg font-semibold">{r.nombre}</div></div>
               {muchos && <button onClick={() => sustituir(r.key)} className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-slate-200 px-3 text-sm font-medium hover:border-cobalt-500"><Shuffle className="h-4 w-4" />Cambiar por uno que sirva a todos</button>}
             </div>
             {!alumnos.length ? null : dist.length === 0 ? <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-emerald-700"><Check className="h-4 w-4" />Todo el grupo lo hace igual</p> :
               <ul className="mt-2 space-y-1.5">{dist.map((x) => { const { c, I } = ESTILO[x.estado]; return (
                 <li key={x.alumno.id} className={cx('flex flex-wrap items-start gap-x-2 gap-y-0.5 rounded-lg px-3 py-2 text-sm', c)}>
                   <I className="mt-0.5 h-4 w-4 shrink-0" /><b>{x.alumno.nombre}:</b><span className="min-w-0 flex-1">{x.frase}</span>
+                  {x.maquina && <span className="flex w-full items-start gap-1.5 pl-6 text-xs font-medium"><Activity className="mt-0.5 h-3.5 w-3.5 shrink-0" /><span>{[...x.maquina.extra, x.maquina.muelles ? `Muelles: ${x.maquina.muelles}` : ''].filter(Boolean).join(' · ')}{(x.maquina.extra.length || x.maquina.muelles) ? ' → ' : ''}<b>−{Math.abs(x.maquina.delta)} %</b> en {x.maquina.zona}</span></span>}
                   {x.tecnico.length > 0 && <details className="w-full pl-6 text-xs opacity-80"><summary className="cursor-pointer">Detalle para el instructor</summary>{x.tecnico.map((t) => <p key={t}>{t}</p>)}</details>}
                 </li>); })}
                 {dist.length < alumnos.length && <li className="pl-3 text-xs text-slate-500">El resto: igual que el grupo.</li>}
