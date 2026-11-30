@@ -1,12 +1,13 @@
 import React, { useMemo, useState } from 'react';
-import { AlertTriangle, BookOpenCheck, ClipboardList, GraduationCap, Search, Stethoscope, Target, Bone, Play } from 'lucide-react';
-import { EQUIPOS, NIVELES, PATS, exById } from '../data';
+import { Activity, AlertTriangle, BookOpenCheck, ClipboardList, GraduationCap, Search, Stethoscope, Target, Bone, Play } from 'lucide-react';
+import { EQUIPOS, EX, NIVELES, PATS, exById } from '../data';
 import { ESTRUCTURAS } from '../data/anatomy';
 import { CASOS_RESUELTOS, CasoResuelto } from '../data/casosResueltos';
 import { resolver } from '../engine/rules';
 import { claseDesde } from './Directo';
 import { Evidencia } from '../components/Evidencia';
 import { EVIDENCIA_PAT } from '../data/evidencia';
+import { mejorEjemplo } from '../engine/comparar';
 import { Badge, BotonCopiar, Card, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
 
@@ -16,6 +17,20 @@ const COLOR_MUELLE: Record<string, string> = { verde: 'bg-[#2f8f4e]', rojo: 'bg-
 const COLOR_FASE = ['border-sky-400', 'border-cobalt-500', 'border-emerald-500'];
 
 const patDe = (c: CasoResuelto) => PATS.find((p) => p.id === c.pat);
+const SIMS = EX.filter((e: any) => e.biomecanica?.simulador);
+
+function EjemploAB({ c, setG }: { c: CasoResuelto; setG: (p: Partial<Global>) => void }) {
+  const m = useMemo(() => mejorEjemplo(SIMS, patDe(c), { trimestre: c.trimestre ?? 2 }), [c.id]);
+  if (!m) return null;
+  return (
+    <a href="#simulador" onClick={() => setG({ simEx: m.ex.id, simPat: c.pat, simModo: 'ab', ...(c.trimestre ? { trimestre: c.trimestre } : {}) })}
+      className="mt-3 flex min-h-[48px] items-center gap-3 rounded-xl border border-cobalt-100 bg-cobalt-50/60 p-3 text-sm hover:border-cobalt-300">
+      <Activity className="h-5 w-5 shrink-0 text-cobalt-600" />
+      <span className="min-w-0 flex-1"><b>Compáralo en el simulador:</b> {m.ex.nombre} estándar frente a adaptado{m.rescata ? ' (pasa de excluido a permitido)' : ''}</span>
+      {m.delta !== 0 && <span className={cx('shrink-0 font-display text-lg font-bold tabular-nums', m.delta < 0 ? 'text-emerald-600' : 'text-slate-600')}>{m.delta > 0 ? '+' : '−'}{Math.abs(m.delta)} %</span>}
+    </a>
+  );
+}
 const estDe = (id: string) => ESTRUCTURAS.find((e) => e.id === id);
 
 function filas(c: CasoResuelto, ids: string[]) {
@@ -66,6 +81,7 @@ function Detalle({ c, g, setG }: { c: CasoResuelto; g: Global; setG: (p: Partial
         </div>
         {!!pat?.banderas_rojas?.length && <div className="mt-3 flex gap-2 rounded-xl bg-red-50 p-3 text-sm text-red-800"><AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
           <div><b>Derivar al médico si aparece:</b> {pat.banderas_rojas.join(' · ')}</div></div>}
+        <EjemploAB c={c} setG={setG} />
         <Evidencia ids={EVIDENCIA_PAT[c.pat]} className="mt-3" />
       </Card>
 

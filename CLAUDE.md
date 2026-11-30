@@ -7,7 +7,7 @@ App de Andoni (Estudio Pilates Barakaldo). Responde siempre en español; Andoni 
 - `src/data/casosResueltos.ts`: 42 casos resueltos (uno por patología, 3 fases). `src/data/casos.ts` deriva de ellos los casos interactivos.
 - `src/engine/rules.ts`: motor de reglas (excluir → sustituir → precauciones). Toda recomendación debe pasar por él.
 - `src/data/anatomy.ts` + `src/data/anatomiaAmpliada.ts` (generado con `scripts/atlas_build.py` desde `scripts/atlas/*.txt`): 108 músculos y 15 articulaciones mapeados al modelo Z-Anatomy.
-- Páginas en `src/pages/` (Generador, Plan mensual, Grupo, Enseñar, Casos resueltos, Directo, Tutor con IA, Atlas, etc.). Motores: `engine/plan.ts`, `engine/grupo.ts`, `engine/ensenar.ts`, `engine/modificar.ts`.
+- Páginas en `src/pages/` (Generador, Plan mensual, Grupo, Enseñar, Casos resueltos, Directo, Tutor con IA, Atlas, etc.). Motores: `engine/plan.ts`, `engine/grupo.ts`, `engine/ensenar.ts`, `engine/modificar.ts`, `engine/comparar.ts` (comparador A/B por lesión: variante del motor → variante que quita el riesgo → límites y muelles; equivalencias en `SIM_VARIANTE`). Evidencia PubMed en `src/data/evidencia.ts`.
 
 ## Comprobaciones obligatorias antes de publicar
 1. `npm ci` (si no hay node_modules) · `npx tsc --noEmit -p .` · `npm test` (incluye validar que ningún ejercicio de los casos resueltos esté excluido por el motor) · `npm run build`.

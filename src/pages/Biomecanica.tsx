@@ -72,7 +72,8 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
             <button type="button" onClick={() => setEditVid(false)} className="min-h-[44px] rounded-xl px-3 text-slate-600">Cancelar</button>
           </form>}
           {ex.biomecanica?.simulador && (
-            <a href="#simulador" onClick={() => setG({ simEx: ex.id })} className="mt-2 inline-flex min-h-[40px] items-center gap-1.5 text-sm font-medium text-cobalt-600"><Activity className="h-4 w-4" />Abrir en el simulador de fuerzas</a>
+            <span className="flex flex-wrap gap-x-4"><a href="#simulador" onClick={() => setG({ simEx: ex.id, simModo: 'uno' })} className="mt-2 inline-flex min-h-[40px] items-center gap-1.5 text-sm font-medium text-cobalt-600"><Activity className="h-4 w-4" />Abrir en el simulador de fuerzas</a>
+              <a href="#simulador" onClick={() => setG({ simEx: ex.id, simModo: 'ab' })} className="mt-2 inline-flex min-h-[40px] items-center gap-1.5 text-sm font-medium text-cobalt-600"><Activity className="h-4 w-4" />Comparar A/B por lesión</a></span>
           )}
           <div role="tablist" className="my-4 flex gap-1 overflow-x-auto rounded-xl bg-slate-100 p-1">
             {PEST.map((t, i) => <button key={t} role="tab" aria-selected={tab === i} onClick={() => setTab(i)} className={cx('min-h-[38px] flex-none rounded-lg px-3 text-sm font-medium', tab === i ? 'bg-white shadow' : 'text-slate-600')}>{t}</button>)}

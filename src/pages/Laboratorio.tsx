@@ -68,7 +68,7 @@ export default function Laboratorio({ g, setG }: { g: Global; setG: (p: Partial<
           {ruta.biomecanica.lab && <p className="mt-4 rounded-xl bg-cobalt-50 p-3 text-sm">En el atlas 3D, abre el laboratorio <b>{LABS.find((l) => l.id === ruta.biomecanica.lab)?.l}</b> para ver el mecanismo animado.</p>}
           <div className="mt-4 flex flex-wrap gap-2">
             {ruta.biomecanica.lab && <Enlace href="#anatomia" icon={Bone} onClick={() => setG({ atlasSel: ruta.anatomia.estructuras[0] })}>Abrir el atlas</Enlace>}
-            {ruta.biomecanica.simEx && <Enlace href="#simulador" icon={Activity} onClick={() => setG({ simEx: ruta.biomecanica.simEx! })}>Simular {exById(ruta.biomecanica.simEx).nombre}</Enlace>}
+            {ruta.biomecanica.simEx && <Enlace href="#simulador" icon={Activity} onClick={() => setG({ simEx: ruta.biomecanica.simEx!, simModo: 'uno' })}>Simular {exById(ruta.biomecanica.simEx).nombre}</Enlace>}
             {ruta.biomecanica.ejercicios.map((id) => <Enlace key={id} href="#biomecanica" icon={Microscope} onClick={() => setG({ exFicha: id })}>Ficha: {exById(id).nombre}</Enlace>)}
           </div>
         </>)}

@@ -4,7 +4,8 @@ import { COLORES, EQUIPOS, EX, PATS } from '../data';
 import { fuerzaMuelles, segmentos, simular, relativos, paramsIniciales, PARAMS, Counts, G } from '../engine/biomech';
 import { estadoDe } from '../engine/rules';
 import Diagram from '../components/Diagram';
-import { Badge, Card, Deslizador, Etiqueta, Titulo, cx } from '../components/ui';
+import Comparador from './Comparador';
+import { Badge, Card, Deslizador, Etiqueta, Segmentado, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
 
 const SIMULABLES = EX.filter((e) => e.biomecanica?.simulador);
@@ -42,7 +43,9 @@ export default function Simulador({ g, setG }: { g: Global; setG: (p: Partial<Gl
 
   return (
     <div>
-      <Titulo icon={Activity} sub="Cambia muelles, palancas y medidas del alumno y mira cómo cambian el momento articular y la demanda de cada grupo muscular respecto a una configuración de referencia.">Simulador biomecánico</Titulo>
+      <Titulo icon={Activity} sub={g.simModo === 'ab' ? 'Elige un ejercicio y una lesión: la app compara la versión estándar (A) con la adaptada (B) y te dice cuánto cambia la carga y qué opina el motor de reglas.' : 'Cambia muelles, palancas y medidas del alumno y mira cómo cambian el momento articular y la demanda de cada grupo muscular respecto a una configuración de referencia.'}>Simulador biomecánico</Titulo>
+      <div className="mb-4 max-w-md"><Segmentado label="Modo del simulador" valor={g.simModo || 'uno'} onChange={(v) => setG({ simModo: v })} opciones={[{ v: 'uno', l: 'Un ejercicio' }, { v: 'ab', l: 'Comparar A/B por lesión' }]} /></div>
+      {g.simModo === 'ab' ? <Comparador g={g} setG={setG} /> : (
       <div className="grid gap-5 lg:grid-cols-[340px_minmax(0,1fr)]">
         <Card className="h-fit">
           <label htmlFor="ej" className="mb-2 block text-sm font-medium text-slate-500">Ejercicio</label>
@@ -128,6 +131,7 @@ export default function Simulador({ g, setG }: { g: Global; setG: (p: Partial<Gl
           </div>
         )}
       </div>
+      )}
     </div>
   );
 }

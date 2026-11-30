@@ -68,13 +68,14 @@ export default function Diagram({ geom, colores, color, grosor }: { geom: any; c
       <rect x="20" y="252" width="560" height="10" rx="4" fill={FRAME} />
       {ln([80, 238], hip, INK, 14)}<Cabeza p={[60, 232]} />
       {geom.straps && <g><circle cx="560" cy="40" r="7" fill="none" stroke={MUTE} strokeWidth="3" /><Flecha a={foot} b={[foot[0] + (560 - foot[0]) * 0.45, foot[1] + (40 - foot[1]) * 0.45]} color={color} w={grosor} />{ln(foot, [560, 40], MUTE, 1.5, { strokeDasharray: '5 4' })}<Muelles desde={430} hasta={560} colores={colores} /></g>}
-      {ln(hip, knee, INK, 10)}{ln(knee, foot, INK, 9)}
-      <circle cx={com[0]} cy={com[1]} r="7" fill="#1f47d6" />
-      <Flecha a={com} b={[com[0], com[1] + 55]} color="#1f47d6" w={3} />
-      {ln([hip[0], 272], [com[0], 272], ROJO, 2.5)}
-      <Nodo p={hip} c={ROJO} /><Nodo p={knee} />
+      {geom.n === 0 ? <g>{ln(hip, [hip[0] + 90, hip[1] - 70], INK, 10)}{ln([hip[0] + 90, hip[1] - 70], [hip[0] + 150, 246], INK, 9)}</g> : <g>{ln(hip, knee, INK, 10)}{ln(knee, foot, INK, 9)}</g>}
+      {geom.n === 1 && <g>{ln(hip, [hip[0] + 90, hip[1] - 70], MUTE, 8)}{ln([hip[0] + 90, hip[1] - 70], [hip[0] + 150, 246], MUTE, 7)}</g>}
+      {geom.n !== 0 && <circle cx={com[0]} cy={com[1]} r="7" fill="#1f47d6" />}
+      {geom.n !== 0 && <Flecha a={com} b={[com[0], com[1] + 55]} color="#1f47d6" w={3} />}
+      {geom.n !== 0 && ln([hip[0], 272], [com[0], 272], ROJO, 2.5)}
+      <Nodo p={hip} c={ROJO} />{geom.n !== 0 && <Nodo p={knee} />}
     </g>;
-    leyenda = geom.straps ? 'Tensión de las correas y peso de las piernas (azul)' : 'Peso de las piernas (azul) y brazo horizontal (rojo)';
+    leyenda = geom.n === 0 ? 'Pies apoyados: el suelo sostiene el peso de las piernas' : geom.straps ? 'Tensión de las correas y peso de las piernas (azul)' : 'Peso de las piernas (azul) y brazo horizontal (rojo)';
   } else if (geom.tipo === 'tronco') {
     const hip: P = [330, 240], sh: P = [hip[0] - 170 * Math.cos(geom.ang * R), hip[1] - 170 * Math.sin(geom.ang * R)];
     const com: P = [hip[0] - 95 * Math.cos(geom.ang * R), hip[1] - 95 * Math.sin(geom.ang * R)];
@@ -92,13 +93,14 @@ export default function Diagram({ geom, colores, color, grosor }: { geom: any; c
     const sh: P = [520, 108], feet: P = [feetX, 210];
     body = <g>
       <Reformer carroX={feetX - 30} carroW={120} colores={colores} />
-      {ln(feet, [feetX, 232], MUTE, 8)}
-      {ln(sh, feet, INK, 13)}{ln(sh, hands, INK, 8)}<Cabeza p={[548, 96]} />
+      {geom.rodillas ? <g>{ln(sh, [feetX + 110, 222], INK, 13)}{ln([feetX + 110, 222], [feetX + 10, 224], INK, 9)}<Nodo p={[feetX + 110, 222]} /></g>
+        : <g>{ln(feet, [feetX, 232], MUTE, 8)}{ln(sh, feet, INK, 13)}</g>}
+      {ln(sh, hands, INK, 8)}<Cabeza p={[548, 96]} />
       <Flecha a={[feetX + 40, 241]} b={[feetX + 40 + 90, 241]} color={color} w={grosor} />
       <Flecha a={[hands[0] - 40, hands[1] - 30]} b={[hands[0] - 40, hands[1] + 20]} color="#1f47d6" w={3} />
       <Nodo p={sh} c={ROJO} />
     </g>;
-    leyenda = 'Muelles tirando del carro (color de carga) y apoyo en manos (azul)';
+    leyenda = geom.rodillas ? 'Rodillas en el carro: menos peso en las manos (azul)' : 'Muelles tirando del carro (color de carga) y apoyo en manos (azul)';
   } else if (geom.tipo === 'straps') {
     const sh: P = [300, 176], L = 72, a = (180 - geom.hom) * R;
     const hand: P = [sh[0] - L * Math.cos(a), sh[1] + L * Math.sin(a)];

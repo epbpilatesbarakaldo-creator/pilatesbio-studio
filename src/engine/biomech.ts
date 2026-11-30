@@ -24,9 +24,11 @@ export const PARAMS: Record<string, Param[]> = {
   rodilla_reformer: [{ k: 'flex', label: 'Flexión de rodilla', min: 0, max: 120, unidad: '°' },
     { k: 'pie', label: 'Apoyo en la barra', opciones: [{ v: 'talones', l: 'Talones' }, { v: 'dedos', l: 'Dedos (metatarsos)' }] }],
   palanca_piernas: [{ k: 'cad', label: 'Elevación de las piernas desde el suelo', min: 10, max: 90, unidad: '°' },
-    { k: 'rod', label: 'Flexión de rodilla', min: 0, max: 120, unidad: '°' }],
+    { k: 'rod', label: 'Flexión de rodilla', min: 0, max: 120, unidad: '°' },
+    { k: 'n', label: 'Piernas en el aire', opciones: [{ v: 2, l: 'Las dos' }, { v: 1, l: 'Una' }, { v: 0, l: 'Pies apoyados' }] }],
   flexion_tronco: [{ k: 'tronco', label: 'Ángulo del tronco con el suelo', min: 0, max: 90, unidad: '°' }],
-  hombro_cadena_cerrada: [{ k: 'desp', label: 'Recorrido del carro', min: 0, max: 40, unidad: ' cm' }],
+  hombro_cadena_cerrada: [{ k: 'desp', label: 'Recorrido del carro', min: 0, max: 40, unidad: ' cm' },
+    { k: 'apoyo', label: 'Apoyo', opciones: [{ v: 'pies', l: 'Plancha (pies)' }, { v: 'rodillas', l: 'Rodillas' }] }],
   hombro_straps: [{ k: 'hom', label: 'Ángulo de flexión del hombro', min: 0, max: 180, unidad: '°' }],
   pedal_silla: [{ k: 'anc', label: 'Anclaje del muelle en la Silla', opciones: ANCLAJE }],
   rodilla_sentadilla: [{ k: 'flex', label: 'Flexión de la rodilla de apoyo', min: 0, max: 120, unidad: '°' },
@@ -37,9 +39,9 @@ export function paramsIniciales(ex: any): Record<string, any> {
   const b = ex.biomecanica || {};
   switch (b.simulador) {
     case 'rodilla_reformer': return { flex: b.flexion_rodilla_inicial_deg ?? 90, pie: 'talones' };
-    case 'palanca_piernas': return { cad: b.angulo_cadera_deg ?? 45, rod: b.flexion_rodilla_deg ?? 0 };
+    case 'palanca_piernas': return { cad: b.angulo_cadera_deg ?? 45, rod: b.flexion_rodilla_deg ?? 0, n: 2 };
     case 'flexion_tronco': return { tronco: 30 };
-    case 'hombro_cadena_cerrada': return { desp: 20 };
+    case 'hombro_cadena_cerrada': return { desp: 20, apoyo: 'pies' };
     case 'hombro_straps': return { hom: b.angulo_hombro_deg ?? 90 };
     case 'pedal_silla': return { anc: 0.18 };
     case 'rodilla_sentadilla': return { flex: b.flexion_rodilla_deg ?? 90, anc: 0.18 };
@@ -84,7 +86,7 @@ export function simular(ex: any, s: Seg, F: number, p: Record<string, any>): Res
       };
     }
     case 'palanca_piernas': {
-      const n = 2, mT = 0.1 * s.M, mS = 0.061 * s.M, th = p.cad * R, sd = (p.cad - p.rod) * R;
+      const n = p.n ?? 2, mT = 0.1 * s.M, mS = 0.061 * s.M, th = p.cad * R, sd = (p.cad - p.rod) * R;
       const xT = 0.433 * s.Lt * Math.cos(th), xS = s.Lt * Math.cos(th) + 0.606 * s.Ls * Math.cos(sd);
       const Mg = G * n * (mT * xT + mS * xS);
       const Ms = F > 0 ? F * (s.Lt + s.Ls) * Math.sin(70 * R) : 0;
@@ -99,7 +101,7 @@ export function simular(ex: any, s: Seg, F: number, p: Record<string, any>): Res
         principal: { label: F > 0 ? 'Momento neto en la cadera' : 'Momento de las piernas en la cadera', valor: Math.abs(net), unidad: 'N·m' },
         extras: [{ label: 'Peso de las piernas', valor: `${(n * (mT + mS)).toLocaleString('es-ES', { maximumFractionDigits: 1 })} kg` }, { label: 'Momento por gravedad', valor: `${Mg.toFixed(0)} N·m` }, ...(F > 0 ? [{ label: 'Momento de los muelles', valor: `${Ms.toFixed(0)} N·m` }] : [])],
         grupos: g,
-        geom: { tipo: 'piernas', Lt: s.Lt, Ls: s.Ls, cad: p.cad, rod: p.rod, H: s.H, straps: F > 0 },
+        geom: { tipo: 'piernas', Lt: s.Lt, Ls: s.Ls, cad: p.cad, rod: p.rod, H: s.H, straps: F > 0, n },
         formula: 'M = g · Σ mᵢ · xᵢ  (muslo 10 % del peso, pierna y pie 6,1 %)' + (F > 0 ? ';  M neto = M gravedad − F · L pierna · sen 70°' : ''),
         idea: F > 0 ? 'Los muelles tiran de las piernas hacia arriba: compensan la gravedad y el trabajo pasa a los extensores de cadera. Con más muelle, más glúteo e isquios.' : 'Cuanto más bajan las piernas, más palanca. El psoas tira de la lumbar y el core debe frenar la anteversión. Doblar rodillas o subir piernas es la regresión natural.',
       };
@@ -120,17 +122,18 @@ export function simular(ex: any, s: Seg, F: number, p: Record<string, any>): Res
       };
     }
     case 'hombro_cadena_cerrada': {
-      const manos = 0.65 * W, ref = 2 * 7 * G, inv = Math.sqrt(ref / Math.max(F, 0.25 * 7 * G));
+      // % del peso en las manos medido con plataforma de fuerzas: 64 % en plancha, 49 % con rodillas (Suprak 2011, PMID 20179649)
+      const coef = p.apoyo === 'rodillas' ? 0.49 : 0.64, manos = coef * W, ref = 2 * 7 * G, inv = Math.sqrt(ref / Math.max(F, 0.25 * 7 * G));
       return {
         principal: { label: 'Carga sobre las manos', valor: manos / G, unidad: 'kg' },
         extras: [{ label: 'Resistencia de muelles', valor: kg(F) }, { label: 'Índice de inestabilidad del carro', valor: inv.toFixed(2) }],
         grupos: [
           { nombre: 'Serrato anterior y escápula', valor: manos * 0.25 * inv, rol: 'estabilizador' },
-          { nombre: 'Core antiextensión', valor: W * 0.2 * inv, rol: 'estabilizador' },
+          { nombre: 'Core antiextensión', valor: W * 0.2 * inv * (coef / 0.64), rol: 'estabilizador' },
           { nombre: 'Tríceps y dorsal (mover el carro)', valor: F * 0.8, rol: 'motor' },
         ],
-        geom: { tipo: 'plancha', desp: p.desp },
-        formula: 'Carga en manos ≈ 0,65·m·g;  demanda de estabilización ∝ √(F referencia / F muelles)',
+        geom: { tipo: 'plancha', desp: p.desp, rodillas: p.apoyo === 'rodillas' },
+        formula: 'Carga en manos = 0,64·m·g en plancha y 0,49·m·g con rodillas (Suprak 2011);  demanda de estabilización ∝ √(F referencia / F muelles)',
         idea: 'Menos muelle es más difícil: el carro se desliza con menos resistencia y el serrato y el core tienen que frenarlo. Más muelle hace el ejercicio más fuerte para los brazos pero más estable.',
       };
     }
