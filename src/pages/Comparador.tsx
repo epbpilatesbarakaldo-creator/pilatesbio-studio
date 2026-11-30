@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, CheckCircle2, ChevronDown, Info, Minus, Plus, RotateCcw, ShieldAlert, TriangleAlert } from 'lucide-react';
 import { COLORES, EQUIPOS, EX, PATS } from '../data';
-import { PARAMS, segmentos } from '../engine/biomech';
+import { muellesCuentan, paramsDe, segmentos } from '../engine/biomech';
 import { Adaptacion, ConfigAB, adaptar, bioDe, cambios, cargaAB, txtMuelles } from '../engine/comparar';
 import { infracciones, precauciones } from '../engine/rules';
 import { EVIDENCIA_PAT } from '../data/evidencia';
@@ -44,7 +44,7 @@ export default function Comparador({ g, setG }: { g: Global; setG: (p: Partial<G
   const lista = cambios(ex, adv);
   const vB = bMano ? { excl: infracciones(b.tags, bioDe(ex, b), [pat]), prec: precauciones(b.tags, [pat], ctx) } : ad.vB;
   const sinCambios = !lista.length && !ad.razones.length;
-  const conMuelles = !!ex.muelles?.length;
+  const conMuelles = muellesCuentan(ex);
   const setB = (patch: Partial<ConfigAB>) => setBMano({ ...b, ...patch, params: { ...b.params, ...(patch.params || {}) } });
   const setC = (id: string, d: number) => setB({ muelles: { ...b.muelles, [id]: Math.max(0, Math.min(4, (b.muelles[id] || 0) + d)) } });
 
@@ -102,7 +102,7 @@ export default function Comparador({ g, setG }: { g: Global; setG: (p: Partial<G
                 <span className="font-display text-xl font-bold tabular-nums" style={{ color: col }}>{fmt(r.principal.valor, r.principal.unidad === 'N·m' ? 0 : 1)} <span className="text-sm font-medium text-slate-500">{r.principal.unidad}</span></span></div>
               <Diagram geom={r.geom} colores={colorMuelles(cfg.muelles)} color={col} grosor={Math.max(2.5, Math.min(12, 2.5 + r.principal.valor / 12))} />
               <dl className="mt-1 grid grid-cols-2 gap-2 text-sm">
-                {(PARAMS[ex.biomecanica.simulador] || []).map((q) => {
+                {paramsDe(ex).map((q) => {
                   const v = cfg.params[q.k];
                   return <div key={q.k}><dt className="text-xs text-slate-500">{q.label}</dt><dd className="font-medium">{q.opciones ? q.opciones.find((o) => o.v === v)?.l : `${v}${q.unidad ?? ''}`}</dd></div>;
                 })}
@@ -157,7 +157,7 @@ export default function Comparador({ g, setG }: { g: Global; setG: (p: Partial<G
         <details className="group rounded-2xl border border-slate-200 bg-white shadow-sm">
           <summary className="flex min-h-[48px] cursor-pointer list-none items-center justify-between px-4 font-medium">Ajustar B a mano<ChevronDown className="h-4 w-4 transition group-open:rotate-180" /></summary>
           <div className="border-t border-slate-100 p-4">
-            {(PARAMS[ex.biomecanica.simulador] || []).map((q) => q.opciones ? (
+            {paramsDe(ex).map((q) => q.opciones ? (
               <div key={q.k} className="mb-4"><Etiqueta>{q.label}</Etiqueta>
                 <div className="flex rounded-xl bg-slate-100 p-1">{q.opciones.map((o) => (
                   <button key={String(o.v)} onClick={() => setB({ params: { [q.k]: o.v } })} aria-pressed={b.params[q.k] === o.v}

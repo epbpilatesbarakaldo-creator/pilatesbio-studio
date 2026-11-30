@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Activity, Info, Minus, Plus, Sigma } from 'lucide-react';
 import { COLORES, EQUIPOS, EX, PATS } from '../data';
-import { fuerzaMuelles, segmentos, simular, relativos, paramsIniciales, PARAMS, Counts, G } from '../engine/biomech';
+import { fuerzaMuelles, segmentos, simular, relativos, paramsIniciales, paramsDe, muellesCuentan, Counts, G } from '../engine/biomech';
 import { estadoDe } from '../engine/rules';
 import Diagram from '../components/Diagram';
 import Comparador from './Comparador';
@@ -22,7 +22,7 @@ export default function Simulador({ g, setG }: { g: Global; setG: (p: Partial<Gl
   const exId = g.simEx;
   const setExId = (id: string) => setG({ simEx: id });
   const ex = SIMULABLES.find((e) => e.id === exId) || SIMULABLES[0];
-  const conMuelles = !!ex.muelles?.length;
+  const conMuelles = muellesCuentan(ex);
   const [counts, setCounts] = useState<Counts>(inicialesMuelles(ex));
   const [p, setP] = useState<Record<string, any>>(paramsIniciales(ex));
   useEffect(() => { setCounts(inicialesMuelles(ex)); setP(paramsIniciales(ex)); }, [ex]);
@@ -56,7 +56,7 @@ export default function Simulador({ g, setG }: { g: Global; setG: (p: Partial<Gl
           </select>
           <Deslizador id="alt" label="Altura" valor={g.altura} min={150} max={200} unidad=" cm" onChange={(v) => setG({ altura: v })} />
           <Deslizador id="peso" label="Peso" valor={g.peso} min={45} max={110} unidad=" kg" onChange={(v) => setG({ peso: v })} />
-          {(PARAMS[ex.biomecanica.simulador] || []).map((q) => q.opciones ? (
+          {paramsDe(ex).map((q) => q.opciones ? (
             <div key={q.k} className="mb-4"><Etiqueta>{q.label}</Etiqueta>
               <div className="flex rounded-xl bg-slate-100 p-1">{q.opciones.map((o) => (
                 <button key={String(o.v)} onClick={() => setP({ ...pp, [q.k]: o.v })} aria-pressed={pp[q.k] === o.v}
@@ -82,7 +82,7 @@ export default function Simulador({ g, setG }: { g: Global; setG: (p: Partial<Gl
                 <input id="fref" type="number" min={1} max={30} step={0.5} value={g.fref} onChange={(e) => setG({ fref: Math.max(1, +e.target.value || 7) })} className="min-h-[40px] w-24 rounded-lg border border-slate-200 px-2 text-right text-base" /></label>
               <p className="text-xs text-slate-500">Calíbrala con un dinamómetro: cada fabricante usa tensiones distintas.</p>
             </div>
-          ) : <p className="text-sm text-slate-600">Sin muelles: la carga es la gravedad.</p>}
+          ) : <p className="text-sm text-slate-600">{ex.muelles?.length ? 'El muelle va en los brazos: no cambia la carga de las piernas que mide el modelo.' : 'Sin muelles: la carga es la gravedad.'}</p>}
         </Card>
 
         {r && (

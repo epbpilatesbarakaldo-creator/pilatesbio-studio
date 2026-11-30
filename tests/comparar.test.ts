@@ -1,7 +1,7 @@
 // Comparador A/B por lesión: B nunca es menos seguro que A según el motor, los números son
 // finitos y dentro de los rangos del simulador, y los casos clave dan el resultado esperado.
 import { EX, PATS } from '../src/data';
-import { PARAMS, segmentos, simular, G } from '../src/engine/biomech';
+import { paramsDe, segmentos, simular, G } from '../src/engine/biomech';
 import { SIM_VARIANTE, adaptar, cambios, cargaAB, mejorEjemplo } from '../src/engine/comparar';
 
 let mal = 0;
@@ -21,7 +21,7 @@ for (const e of SIMS) for (const p of PATS) for (const trimestre of p.id === 'em
   const c = cargaAB(e, ad, S, 7);
   if (!c || !Number.isFinite(c.delta) || c.grupos.some((g) => !Number.isFinite(g.a) || !Number.isFinite(g.b))) { fallo('NÚMEROS', e.id, p.id); continue; }
   if (ad.vB.excl.length > ad.vA.excl.length) fallo('B MENOS SEGURO', e.id, p.id, ad.vB.excl);
-  for (const q of PARAMS[e.biomecanica.simulador] || []) {
+  for (const q of paramsDe(e)) {
     const v = ad.b.params[q.k];
     if (q.opciones ? !q.opciones.some((o) => o.v === v) : v < q.min! || v > q.max!) fallo('FUERA DE RANGO', e.id, p.id, q.k, v);
   }
@@ -52,6 +52,12 @@ const caso = (eid: string, pid: string) => { const ad = adaptar(ex(eid), pat(pid
 { const ls = ex('ref_long_stretch');
   const pl = simular(ls, S, 2 * 7 * G, { desp: 20, apoyo: 'pies' })!, ro = simular(ls, S, 2 * 7 * G, { desp: 20, apoyo: 'rodillas' })!;
   if (Math.abs(ro.principal.valor / pl.principal.valor - 0.49 / 0.64) > 0.001) fallo('Coeficiente rodillas'); }
+// Plancha en el suelo: sin carro, mismos coeficientes; Hundred en Reformer: el muelle va en los brazos
+{ const pu = ex('mat_push_up'); const a = simular(pu, S, 0, { apoyo: 'pies' })!, r = simular(pu, S, 0, { apoyo: 'rodillas' })!;
+  if (Math.abs(a.principal.valor - 0.64 * 68) > 0.01 || Math.abs(r.principal.valor - 0.49 * 68) > 0.01) fallo('Push Up en el suelo', a.principal.valor, r.principal.valor);
+  const { ad } = caso('mat_push_up', 'inestabilidad_escapular');
+  if (ad.b.params.apoyo !== 'rodillas' || ad.vB.excl.length || ad.b.muelles.azul) fallo('Push Up inestabilidad: rodillas, sin muelles'); }
+{ const h = ex('ref_hundred'); if (simular(h, S, 4 * 7 * G, { cad: 45, rod: 0, n: 2 })!.principal.valor !== simular(h, S, 0, { cad: 45, rod: 0, n: 2 })!.principal.valor) fallo('Hundred Reformer: el muelle no debe sostener las piernas'); }
 // Pies apoyados: sin momento de las piernas
 { const h = ex('mat_hundred'); if (simular(h, S, 0, { cad: 45, rod: 0, n: 0 })!.principal.valor !== 0) fallo('n = 0'); }
 

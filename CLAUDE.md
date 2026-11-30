@@ -3,7 +3,7 @@
 App de Andoni (Estudio Pilates Barakaldo). Responde siempre en español; Andoni prefiere recomendaciones directas.
 
 ## Estructura
-- `src/data/pilatesbio-data.json`: ejercicios (159), patologías (42), vocabulario de tags, muelles. Ampliaciones con `scripts/ampliar*.py`.
+- `src/data/pilatesbio-data.json`: ejercicios (159), patologías (42), vocabulario de tags, muelles. Ampliaciones con `scripts/ampliar*.py`. Ejercicios del simulador (55) en `biomecanica.simulador`; ampliación con `scripts/simulador_ampliar.py` (solo si el modelo describe bien la carga; nada de repartos de peso inventados).
 - `src/data/casosResueltos.ts`: 42 casos resueltos (uno por patología, 3 fases). `src/data/casos.ts` deriva de ellos los casos interactivos.
 - `src/engine/rules.ts`: motor de reglas (excluir → sustituir → precauciones). Toda recomendación debe pasar por él.
 - `src/data/anatomy.ts` + `src/data/anatomiaAmpliada.ts` (generado con `scripts/atlas_build.py` desde `scripts/atlas/*.txt`): 108 músculos y 15 articulaciones mapeados al modelo Z-Anatomy.

@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "meta": {
     "app": "PilatesBio Studio",
     "nota": "Contenido orientativo para instructores. Las reglas no sustituyen la valoración de fisioterapeuta o médico.",
@@ -1518,7 +1518,10 @@
         "aduccion_cadera"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "palanca_piernas",
+        "angulo_cadera_deg": 70,
+        "flexion_rodilla_deg": 0,
+        "piernas": 1
       },
       "variantes": [
         {
@@ -1702,7 +1705,7 @@
         "flexion_rotacion"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "flexion_tronco"
       },
       "variantes": [],
       "claves": [
@@ -2528,7 +2531,7 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "hombro_cadena_cerrada"
       },
       "variantes": [
         {
@@ -2653,7 +2656,7 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "hombro_cadena_cerrada"
       },
       "variantes": [
         {
@@ -2717,7 +2720,10 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "palanca_piernas",
+        "angulo_cadera_deg": 45,
+        "flexion_rodilla_deg": 0,
+        "piernas": 1
       },
       "variantes": [],
       "claves": [
@@ -2777,9 +2783,19 @@
         "cadena_cerrada_mmii"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_rodilla_final_deg": 0
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "bridging_rango_corto",
+          "descripcion": "Tope alto o pies más arriba en la barra: flexión inicial ≤60°",
+          "parametros": {
+            "flexion_rodilla_inicial_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Peso en los talones",
         "Pelvis nivelada"
@@ -2834,7 +2850,10 @@
         "presion_intraabdominal_alta"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "palanca_piernas",
+        "angulo_cadera_deg": 45,
+        "flexion_rodilla_deg": 0,
+        "muelles_en": "brazos"
       },
       "variantes": [],
       "claves": [
@@ -3956,7 +3975,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "pedal_silla",
+        "pedal_con": "manos"
       },
       "variantes": [],
       "claves": [
@@ -4688,7 +4708,10 @@
         "carga_tobillo"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_rodilla_final_deg": 0,
+        "pie": "dedos"
       },
       "variantes": [
         {
@@ -7029,7 +7052,7 @@
         "cabeza_elevada"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "flexion_tronco"
       },
       "variantes": [],
       "claves": [
@@ -7080,7 +7103,9 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "palanca_piernas",
+        "angulo_cadera_deg": 60,
+        "flexion_rodilla_deg": 30
       },
       "variantes": [],
       "claves": [
@@ -7301,7 +7326,10 @@
         "carga_tobillo"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 30,
+        "flexion_rodilla_final_deg": 0,
+        "pie": "dedos"
       },
       "variantes": [],
       "claves": [
@@ -7358,9 +7386,19 @@
         "cadena_cerrada_mmii"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_rodilla_final_deg": 0
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "side_footwork_rango_corto",
+          "descripcion": "Tope alto: flexión inicial ≤60°",
+          "parametros": {
+            "flexion_rodilla_inicial_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Pelvis apilada",
         "Talón en la barra a la altura de la cadera"
@@ -7678,7 +7716,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "hombro_straps",
+        "angulo_hombro_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8971,7 +9010,7 @@
         "flexion_espinal_cargada"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": "flexion_tronco"
       },
       "variantes": [],
       "claves": [
@@ -10335,6 +10374,14 @@
         "chair_mountain_climb": {
           "por": "fund_sentadilla_pared",
           "tipo": "ejercicio"
+        },
+        "ref_side_footwork": {
+          "por": "side_footwork_rango_corto",
+          "tipo": "variante"
+        },
+        "ref_bridging": {
+          "por": "bridging_rango_corto",
+          "tipo": "variante"
         }
       },
       "priorizar": [

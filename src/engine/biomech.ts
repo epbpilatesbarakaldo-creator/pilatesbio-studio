@@ -38,8 +38,8 @@ export const PARAMS: Record<string, Param[]> = {
 export function paramsIniciales(ex: any): Record<string, any> {
   const b = ex.biomecanica || {};
   switch (b.simulador) {
-    case 'rodilla_reformer': return { flex: b.flexion_rodilla_inicial_deg ?? 90, pie: 'talones' };
-    case 'palanca_piernas': return { cad: b.angulo_cadera_deg ?? 45, rod: b.flexion_rodilla_deg ?? 0, n: 2 };
+    case 'rodilla_reformer': return { flex: b.flexion_rodilla_inicial_deg ?? 90, pie: b.pie ?? 'talones' };
+    case 'palanca_piernas': return { cad: b.angulo_cadera_deg ?? 45, rod: b.flexion_rodilla_deg ?? 0, n: b.piernas ?? 2 };
     case 'flexion_tronco': return { tronco: 30 };
     case 'hombro_cadena_cerrada': return { desp: 20, apoyo: 'pies' };
     case 'hombro_straps': return { hom: b.angulo_hombro_deg ?? 90 };
@@ -48,6 +48,11 @@ export function paramsIniciales(ex: any): Record<string, any> {
   }
   return {};
 }
+
+/** El muelle cambia la carga que mide el modelo (no, si va en los brazos de un ejercicio de piernas) */
+export const muellesCuentan = (ex: any) => !!ex.muelles?.length && ex.biomecanica?.muelles_en !== 'brazos';
+/** Parámetros del simulador que tienen sentido para este ejercicio */
+export const paramsDe = (ex: any): Param[] => (PARAMS[ex.biomecanica?.simulador] || []).filter((q) => !(q.k === 'desp' && !ex.muelles?.length));
 
 export interface Grupo { nombre: string; valor: number; rol: 'motor' | 'estabilizador' }
 export interface Resultado {
@@ -86,6 +91,7 @@ export function simular(ex: any, s: Seg, F: number, p: Record<string, any>): Res
       };
     }
     case 'palanca_piernas': {
+      if (ex.biomecanica?.muelles_en === 'brazos') F = 0;
       const n = p.n ?? 2, mT = 0.1 * s.M, mS = 0.061 * s.M, th = p.cad * R, sd = (p.cad - p.rod) * R;
       const xT = 0.433 * s.Lt * Math.cos(th), xS = s.Lt * Math.cos(th) + 0.606 * s.Ls * Math.cos(sd);
       const Mg = G * n * (mT * xT + mS * xS);
@@ -123,7 +129,20 @@ export function simular(ex: any, s: Seg, F: number, p: Record<string, any>): Res
     }
     case 'hombro_cadena_cerrada': {
       // % del peso en las manos medido con plataforma de fuerzas: 64 % en plancha, 49 % con rodillas (Suprak 2011, PMID 20179649)
-      const coef = p.apoyo === 'rodillas' ? 0.49 : 0.64, manos = coef * W, ref = 2 * 7 * G, inv = Math.sqrt(ref / Math.max(F, 0.25 * 7 * G));
+      const suelo = !ex.muelles?.length;
+      const coef = p.apoyo === 'rodillas' ? 0.49 : 0.64, manos = coef * W, ref = 2 * 7 * G, inv = suelo ? 1 : Math.sqrt(ref / Math.max(F, 0.25 * 7 * G));
+      if (suelo) return {
+        principal: { label: 'Carga sobre las manos', valor: manos / G, unidad: 'kg' },
+        extras: [{ label: '% del peso corporal', valor: `${Math.round(coef * 100)} %` }, { label: 'Base', valor: 'Suelo estable' }],
+        grupos: [
+          { nombre: 'Serrato anterior y escápula', valor: manos * 0.25, rol: 'estabilizador' },
+          { nombre: 'Core antiextensión', valor: W * 0.2 * (coef / 0.64), rol: 'estabilizador' },
+          { nombre: 'Pectoral y tríceps (sostener el cuerpo)', valor: manos, rol: 'motor' },
+        ],
+        geom: { tipo: 'plancha', desp: 0, rodillas: p.apoyo === 'rodillas', suelo: true },
+        formula: 'Carga en manos = 0,64·m·g en plancha y 0,49·m·g con rodillas (Suprak 2011)',
+        idea: 'En el suelo la base no se mueve: la carga depende de cuánto peso va a las manos. Con las rodillas apoyadas baja del 64 % al 49 % del peso corporal; las manos en un banco o en la pared la reducen todavía más.',
+      };
       return {
         principal: { label: 'Carga sobre las manos', valor: manos / G, unidad: 'kg' },
         extras: [{ label: 'Resistencia de muelles', valor: kg(F) }, { label: 'Índice de inestabilidad del carro', valor: inv.toFixed(2) }],
@@ -154,6 +173,18 @@ export function simular(ex: any, s: Seg, F: number, p: Record<string, any>): Res
     }
     case 'pedal_silla': {
       const rc = 0.45, Fc = (F * p.anc) / rc;
+      if (ex.biomecanica?.pedal_con === 'manos') return {
+        principal: { label: 'Fuerza en el pedal', valor: Fc / G, unidad: 'kgf' },
+        extras: [{ label: 'Muelles en el anclaje', valor: kg(F) }, { label: 'Relación de palanca', valor: (p.anc / rc).toFixed(2) }],
+        grupos: [
+          { nombre: 'Tríceps', valor: Fc * 0.9, rol: 'motor' },
+          { nombre: 'Dorsal y depresores de la escápula', valor: Fc * 0.5, rol: 'estabilizador' },
+          { nombre: 'Core (tronco vertical)', valor: W * 0.05, rol: 'estabilizador' },
+        ],
+        geom: { tipo: 'silla', anc: p.anc, pose: 'triceps' },
+        formula: 'F contacto = F muelle · r anclaje / r contacto  (r contacto ≈ 45 cm)',
+        idea: 'Empujar el pedal hacia abajo con las manos es trabajar contra el muelle: anclaje más alto o muelle más fuerte, más carga para el tríceps y para el hombro.',
+      };
       if (ex.id === 'chair_swan_front') {
         const Mt = G * 0.45 * s.M * 0.12 * s.H, Msp = Fc * 0.25 * s.H, ext = Math.max(0, Mt - Msp);
         return {

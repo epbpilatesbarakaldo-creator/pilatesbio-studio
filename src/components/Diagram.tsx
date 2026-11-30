@@ -92,15 +92,15 @@ export default function Diagram({ geom, colores, color, grosor }: { geom: any; c
     const off = geom.desp * 3, hands: P = [520, 150], feetX = 520 - 300 - off;
     const sh: P = [520, 108], feet: P = [feetX, 210];
     body = <g>
-      <Reformer carroX={feetX - 30} carroW={120} colores={colores} />
+      {geom.suelo ? <rect x="20" y="232" width="560" height="10" rx="4" fill={FRAME} /> : <Reformer carroX={feetX - 30} carroW={120} colores={colores} />}
       {geom.rodillas ? <g>{ln(sh, [feetX + 110, 222], INK, 13)}{ln([feetX + 110, 222], [feetX + 10, 224], INK, 9)}<Nodo p={[feetX + 110, 222]} /></g>
         : <g>{ln(feet, [feetX, 232], MUTE, 8)}{ln(sh, feet, INK, 13)}</g>}
-      {ln(sh, hands, INK, 8)}<Cabeza p={[548, 96]} />
-      <Flecha a={[feetX + 40, 241]} b={[feetX + 40 + 90, 241]} color={color} w={grosor} />
+      {geom.suelo ? ln(sh, [520, 232], INK, 8) : ln(sh, hands, INK, 8)}<Cabeza p={[548, 96]} />
+      {!geom.suelo && <Flecha a={[feetX + 40, 241]} b={[feetX + 40 + 90, 241]} color={color} w={grosor} />}
       <Flecha a={[hands[0] - 40, hands[1] - 30]} b={[hands[0] - 40, hands[1] + 20]} color="#1f47d6" w={3} />
       <Nodo p={sh} c={ROJO} />
     </g>;
-    leyenda = geom.rodillas ? 'Rodillas en el carro: menos peso en las manos (azul)' : 'Muelles tirando del carro (color de carga) y apoyo en manos (azul)';
+    leyenda = geom.suelo ? (geom.rodillas ? 'Rodillas apoyadas: menos peso en las manos (azul)' : 'Plancha en el suelo: peso en las manos (azul)') : geom.rodillas ? 'Rodillas en el carro: menos peso en las manos (azul)' : 'Muelles tirando del carro (color de carga) y apoyo en manos (azul)';
   } else if (geom.tipo === 'straps') {
     const sh: P = [300, 176], L = 72, a = (180 - geom.hom) * R;
     const hand: P = [sh[0] - L * Math.cos(a), sh[1] + L * Math.sin(a)];
@@ -122,6 +122,10 @@ export default function Diagram({ geom, colores, color, grosor }: { geom: any; c
     if (geom.tipo === 'silla' && geom.pose === 'pumping') {
       const hip: P = [300, 150], knee: P = [230, 165];
       fig = <g>{ln(hip, [300, 50], INK, 14)}<Cabeza p={[300, 32]} />{ln(hip, knee, INK, 10)}{ln(knee, [pedEnd[0] + 40, pedEnd[1] - 10], INK, 9)}<Nodo p={knee} c={ROJO} /></g>;
+    } else if (geom.tipo === 'silla' && geom.pose === 'triceps') {
+      const hip: P = [330, 150], sh: P = [330, 62], elbow: P = [262, 92];
+      fig = <g>{ln(hip, sh, INK, 14)}<Cabeza p={[336, 42]} />{ln(hip, [420, 160], INK, 10)}{ln([420, 160], [430, 286], INK, 9)}
+        {ln(sh, elbow, INK, 7)}{ln(elbow, [pedEnd[0] + 40, pedEnd[1] - 10], INK, 7)}<Nodo p={elbow} c={ROJO} /></g>;
     } else if (geom.tipo === 'silla') {
       fig = <g>{ln([330, 160], [470, 170], INK, 9)}{ln([330, 160], [230, 140], INK, 14)}<Cabeza p={[206, 132]} />{ln([240, 144], [pedEnd[0] + 30, pedEnd[1] - 8], INK, 7)}</g>;
     } else {

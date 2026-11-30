@@ -5,7 +5,7 @@
 //   2. si no hay, la variante del propio ejercicio que elimina un tag de riesgo;
 //   3. los límites de la patología y ajustes de parámetros y muelles del simulador.
 import { COLORES, TAGS } from '../data';
-import { Counts, G, PARAMS, Resultado, Seg, fuerzaMuelles, paramsIniciales, segmentos, simular } from './biomech';
+import { Counts, G, Resultado, Seg, fuerzaMuelles, muellesCuentan, paramsDe, paramsIniciales, segmentos, simular } from './biomech';
 import { Ctx, Precaucion, efectivo, infracciones, precauciones, resolver } from './rules';
 
 export interface ConfigAB { params: Record<string, any>; muelles: Counts; tags: string[] }
@@ -25,6 +25,8 @@ export const SIM_VARIANTE: Record<string, Record<string, any>> = {
   roll_down_asistido: { tronco: 45 },
   half_roll_back: { tronco: 30 },
   footwork_rango_corto: { flex: 60 },
+  side_footwork_rango_corto: { flex: 60 },
+  bridging_rango_corto: { flex: 60 },
   long_stretch_rodillas: { apoyo: 'rodillas' },
   going_up_asiento_bajo: { flex: 60 },
   dls_vertical: { cad: 90 },
@@ -35,6 +37,10 @@ export const SIM_VARIANTE: Record<string, Record<string, any>> = {
   teaser_rodillas: { rod: 90, n: 0 },
   hip_twist_rodillas: { cad: 90, rod: 90 },
   dead_bug_talon: { n: 1, cad: 90, rod: 90 },
+  circle_rodilla_flex: { cad: 90, rod: 90 },
+  push_up_rodillas: { apoyo: 'rodillas' },
+  leg_pull_rodillas: { apoyo: 'rodillas' },
+  stomach_flat: {},                 // misma posición de piernas: cambia la espalda (plana)
 };
 
 const REF = segmentos(165, 62);
@@ -67,7 +73,7 @@ function riesgo(pat: any, ctx: Ctx) {
 export function configA(ex: any, pat: any, ctx: Ctx): ConfigAB {
   const params = { ...paramsIniciales(ex) };
   const sim = ex.biomecanica?.simulador;
-  if (sim === 'flexion_tronco') params.tronco = ex.id === 'ref_short_box_round' ? 45 : 0;
+  if (sim === 'flexion_tronco') params.tronco = ['ref_short_box_round', 'bar_short_box'].includes(ex.id) ? 45 : 0;
   if (sim === 'rodilla_reformer' && ex.tags.includes('carga_tobillo') && riesgo(pat, ctx).has('carga_tobillo')) params.pie = 'dedos';
   return { params, muelles: muellesDe(ex), tags: [...ex.tags] };
 }
@@ -114,7 +120,7 @@ export function adaptar(ex: any, pat: any, ctx: Ctx): Adaptacion {
   // 3. Parámetros, límites y muelles
   if (sim === 'palanca_piernas') {
     if (hit('palanca_larga_piernas') && p.n !== 0) {
-      const correas = ['correas', 'muelles_colgados'].includes(ex.fisica);
+      const correas = ['correas', 'muelles_colgados'].includes(ex.fisica) && muellesCuentan(ex);
       const mesa = { ...p, cad: 90, rod: 90 }, alto = { ...p, cad: Math.min(90, p.cad + 30) };
       const m0 = palanca(ex, p), mMesa = palanca(ex, mesa), mAlto = palanca(ex, alto);
       if (Math.min(mMesa, mAlto) < m0 * 0.95) {
@@ -149,6 +155,8 @@ export function adaptar(ex: any, pat: any, ctx: Ctx): Adaptacion {
   if (sim === 'pedal_silla') {
     if (ex.id === 'chair_swan_front' && (hit('extension_espinal') || hit('prono') || hit('apoyo_manos_carga_parcial'))) {
       muelle(masMuelle(b.muelles), 'Un muelle más: el pedal ayuda a subir el tronco, baja el trabajo extensor y la carga en las manos. Reduce el rango: solo hasta el esternón.');
+    } else if (ex.biomecanica?.pedal_con === 'manos') {
+      if ((hit('apoyo_manos_carga_parcial') || pat.region === 'Hombro') && p.anc > 0.12) { p.anc = 0.12; razones.push('Muelle en el anclaje bajo: menos resistencia para el tríceps y menos carga en el hombro.'); }
     } else if (ex.id !== 'chair_swan_front' && (hit('cadena_cerrada_mmii') || hit('carga_tobillo') || hit('monopodal_carga')) && p.anc > 0.12) {
       p.anc = 0.12; razones.push('Muelle en el anclaje bajo: menos resistencia en el pie con el mismo muelle.');
     }
@@ -159,7 +167,11 @@ export function adaptar(ex: any, pat: any, ctx: Ctx): Adaptacion {
     if (hit('overhead')) { p.hom = Math.min(p.hom, 90); quitar('overhead'); razones.push('Brazos sin pasar por encima de la cabeza (máximo 90°).'); }
     if (pat.region === 'Hombro') muelle(menosMuelle(b.muelles), 'Muelle más suave: menos carga para el manguito y más control escapular.');
   }
-  if (sim === 'hombro_cadena_cerrada' && (hit('apoyo_manos_carga_alta') || hit('apoyo_manos_carga_parcial'))) {
+  if (sim === 'hombro_cadena_cerrada' && !ex.muelles?.length && hit('apoyo_manos_carga_alta') && p.apoyo !== 'rodillas') {
+    p.apoyo = 'rodillas'; quitar('apoyo_manos_carga_alta'); for (const t of ['apoyo_manos_carga_parcial', 'rodillas_apoyo']) if (!b.tags.includes(t)) b.tags.push(t);
+    razones.push('Rodillas apoyadas: las manos pasan de soportar el 64 % al 49 % del peso corporal (Suprak 2011).');
+  }
+  if (sim === 'hombro_cadena_cerrada' && ex.muelles?.length && (hit('apoyo_manos_carga_alta') || hit('apoyo_manos_carga_parcial'))) {
     p.desp = Math.min(p.desp, 10);
     muelle(masMuelle(b.muelles), 'Un muelle más y recorrido corto: el carro se escapa menos y el hombro estabiliza menos.');
   }
@@ -182,7 +194,7 @@ export function adaptar(ex: any, pat: any, ctx: Ctx): Adaptacion {
 /** Diferencias legibles entre A y B (parámetros, muelles y elementos de riesgo) */
 export function cambios(ex: any, ad: Adaptacion): Cambio[] {
   const out: Cambio[] = [];
-  for (const q of PARAMS[ex.biomecanica?.simulador] || []) {
+  for (const q of paramsDe(ex)) {
     const va = ad.a.params[q.k], vb = ad.b.params[q.k];
     if (va === vb || vb === undefined) continue;
     const t = (v: any) => q.opciones ? q.opciones.find((o) => o.v === v)?.l ?? String(v) : `${v}${q.unidad ?? ''}`;
@@ -201,7 +213,7 @@ export interface CargaAB { rA: Resultado; rB: Resultado; delta: number; grupos: 
 
 /** Simula A y B con el mismo alumno y alinea los grupos musculares por nombre */
 export function cargaAB(ex: any, ad: Adaptacion, s: Seg, fref: number): CargaAB | null {
-  const F = (c: Counts) => (ex.muelles?.length ? fuerzaMuelles(c, fref).N : 0);
+  const F = (c: Counts) => (muellesCuentan(ex) ? fuerzaMuelles(c, fref).N : 0);
   const rA = simular({ ...ex, tags: ad.a.tags }, s, F(ad.a.muelles), ad.a.params);
   const rB = simular({ ...ex, tags: ad.b.tags }, s, F(ad.b.muelles), ad.b.params);
   if (!rA || !rB) return null;
