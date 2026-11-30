@@ -2,6 +2,7 @@ import React, { Suspense, lazy, useMemo, useState } from 'react';
 import { Bone, Box, ExternalLink, Layers, Pause, Play, Search } from 'lucide-react';
 import { EQUIPOS, EX, PATS } from '../data';
 import { ESTRUCTURAS, VISTAS, LABS, Capa } from '../data/anatomy';
+import { ZA_EXTRA } from '../data/anatomiaAmpliada';
 import { estadoDe } from '../engine/rules';
 import { CADENAS } from '../data/cadenas';
 import { Badge, Card, Titulo, cx } from '../components/ui';
@@ -12,19 +13,29 @@ const Atlas3D = lazy(() => import('../components/Atlas3D'));
 const AtlasReal = lazy(() => import('../components/AtlasReal'));
 
 /** Correspondencia entre las fichas de la app y los nombres del modelo Z-Anatomy */
-const ZA: Record<string, RegExp> = {
+const ZA_BASE: Record<string, RegExp> = {
   transverso: /transversus abdominis/i, multifidos: /multifidus/i, diafragma: /^diaphragm$/i, suelo_pelvico: /coccygeus|pubococcygeus|iliococcygeus|puborectalis/i,
   psoas: /psoas|iliacus/i, cuadrado_lumbar: /quadratus lumborum/i, gluteo_mayor: /gluteus maximus/i, gluteo_medio: /gluteus medius/i, gluteo_menor: /gluteus minimus/i,
   piramidal: /piriformis/i, recto_femoral: /rectus femoris/i, isquiosurales: /biceps femoris|semitendinosus|semimembranosus/i, vasto_medial: /vastus medialis/i,
   recto_abdominal: /rectus abdominis/i, oblicuos: /abdominal oblique/i, dorsal_ancho: /latissimus dorsi/i, serrato: /serratus anterior/i, trapecio_inferior: /ascending part of trapezius/i,
   supraespinoso: /supraspinatus/i, infraespinoso: /infraspinatus/i, flexores_cervicales: /longus colli|longus capitis/i, triceps_sural: /gastrocnemius|soleus/i,
-  columna_lumbar: /vertebra l\d/i, columna_cervical: /vertebra c\d|^atlas|^axis/i, caja_toracica: /rib\b|sternum|vertebra t\d/i, pelvis_si: /hip bone|sacrum|coccyx/i,
-  escapula_gh: /scapula|humerus|clavicle/i, femur_cadera: /femur/i, femoropatelar: /patella/i, tobillo_pie: /talus|calcaneus|navicular|cuboid|cuneiform|metatarsal|tibia$|fibula$/i,
+  columna_lumbar: /vertebra l\d/i, columna_cervical: /vertebra c\d|^atlas|^axis/i, caja_toracica: /\brib\b|body of sternum|xiphoid/i, pelvis_si: /hip bone|sacrum|coccyx/i,
+  escapula_gh: /scapula|humerus/i, femur_cadera: /femur/i, femoropatelar: /patella/i, tobillo_pie: /talus|calcaneus/i,
 };
+// Las fichas individuales van primero: al tocar un músculo se abre su ficha propia antes que la del grupo
+const ZA: Record<string, RegExp> = { ...Object.fromEntries(Object.entries(ZA_EXTRA).map(([k, v]) => [k, new RegExp(v, 'i')])), ...ZA_BASE };
 const escRe = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const ESTADO: Record<string, { t: string; l: string }> = { seguro: { t: 'verde', l: 'Seguro' }, precaucion: { t: 'ambar', l: 'Precaución' }, sustituido: { t: 'azul', l: 'Usar variante' }, excluido: { t: 'rojo', l: 'Excluido' } };
 const CAPAS: { id: Capa; l: string }[] = [{ id: 'superficial', l: 'Musculatura superficial' }, { id: 'profunda', l: 'Musculatura profunda (core)' }, { id: 'osea', l: 'Huesos y articulaciones' }];
+const ZONAS: [string, string[]][] = [
+  ['Tronco y core', ['Core', 'Columna', 'Columna lumbar', 'Cadera y columna lumbar', 'Espalda', 'Tórax', 'Pelvis']],
+  ['Cuello y cabeza', ['Columna cervical', 'Cabeza']],
+  ['Hombro', ['Cintura escapular', 'Hombro']],
+  ['Brazo y mano', ['Brazo', 'Antebrazo', 'Mano']],
+  ['Cadera y muslo', ['Cadera', 'Muslo']],
+  ['Rodilla, pierna y pie', ['Rodilla', 'Pierna', 'Pie', 'Tobillo y pie']],
+];
 const PESTANAS = ['Anatomía', 'Biomecánica', 'Patología', 'Test', 'Ejercicios'];
 
 function barras(f: Fase | null, modo: number): { titulo: string; filas: [string, number][] } | null {
@@ -49,6 +60,8 @@ export default function Anatomia({ g, setG }: { g: Global; setG: (p: Partial<Glo
   const [zaNombre, setZaNombre] = useState('');
   const [nZa, setNZa] = useState(0);
   const [q, setQ] = useState('');
+  const [zona, setZona] = useState('');
+  const [soloTipo, setSoloTipo] = useState('');
   const sel = ESTRUCTURAS.some((x) => x.id === g.atlasSel) ? g.atlasSel : 'gluteo_medio';
   const setSel = (id: string) => setG({ atlasSel: id });
   const [tab, setTab] = useState(0);
@@ -65,7 +78,10 @@ export default function Anatomia({ g, setG }: { g: Global; setG: (p: Partial<Glo
   const exCadena = useMemo(() => EX.filter((x) => cad.implica(x)), [cad]);
   const TONO_EV: Record<string, string> = { Fuerte: 'verde', Moderada: 'ambar', Limitada: 'ambar', 'Sin evidencia': 'rojo', 'No evaluada': 'gris' };
   const e = ESTRUCTURAS.find((x) => x.id === sel)!;
-  const lista = ESTRUCTURAS.filter((x) => !q || norm(x.nombre + ' ' + x.region + ' ' + x.tipo).includes(norm(q)));
+  const zonaRegs = ZONAS.find(([z]) => z === zona)?.[1];
+  const lista = ESTRUCTURAS.filter((x) => (!q || norm(x.nombre + ' ' + x.region + ' ' + x.tipo + ' ' + x.claves.join(' ')).includes(norm(q)))
+    && (!zonaRegs || zonaRegs.includes(x.region)) && (!soloTipo || x.tipo === soloTipo))
+    .sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
   const pats = useMemo(() => PATS.filter((p) => g.pats.includes(p.id)), [g.pats]);
   const ejercicios = useMemo(() => EX.filter((x) =>
     x.enfoque.some((f: string) => e.claves.some((k) => norm(f).includes(norm(k)))) || x.tags.some((t: string) => e.tags.includes(t)))
@@ -239,14 +255,21 @@ export default function Anatomia({ g, setG }: { g: Global; setG: (p: Partial<Glo
               <Search className="pointer-events-none absolute left-3 top-3 h-5 w-5 text-slate-400" />
               <input value={q} onChange={(ev) => setQ(ev.target.value)} placeholder="Buscar músculo, hueso o región" className="min-h-[44px] w-full rounded-xl border border-slate-200 pl-10 pr-3 text-base" />
             </label>
-            <div className="grid max-h-[320px] grid-cols-2 gap-1.5 overflow-y-auto">
+            <div className="mb-2 flex gap-1.5 overflow-x-auto pb-1">
+              {[['', 'Todo'], ...ZONAS.map(([z]) => [z, z])].map(([k, l]) => <button key={k} onClick={() => setZona(k)} aria-pressed={zona === k} className={cx('min-h-[36px] shrink-0 rounded-full px-3 text-sm', zona === k ? 'bg-cobalt-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200')}>{l}</button>)}
+            </div>
+            <div className="mb-3 flex gap-1.5">
+              {[['', 'Todas'], ['Músculo', 'Músculos'], ['Hueso y articulación', 'Articulaciones']].map(([k, l]) => <button key={k} onClick={() => setSoloTipo(k)} aria-pressed={soloTipo === k} className={cx('min-h-[32px] rounded-lg px-2.5 text-xs font-medium', soloTipo === k ? 'bg-slate-800 text-white' : 'border border-slate-200 text-slate-600')}>{l}</button>)}
+              <span className="ml-auto self-center text-xs text-slate-500">{lista.length}</span>
+            </div>
+            <div className="grid max-h-[360px] grid-cols-2 gap-1.5 overflow-y-auto">
               {lista.map((x) => (
                 <button key={x.id} onClick={() => elegir(x.id)} aria-pressed={sel === x.id}
                   className={cx('min-h-[48px] rounded-lg border px-2 py-1.5 text-left text-sm leading-tight', sel === x.id ? 'border-cobalt-600 bg-cobalt-50' : 'border-slate-200 hover:bg-slate-50')}>
                   {x.nombre}<span className="block text-xs text-slate-500">{x.region}</span></button>
               ))}
             </div>
-            <p className="mt-2 text-xs text-slate-500">{ESTRUCTURAS.length} estructuras · modelo esquemático, no a escala anatómica real</p>
+            <p className="mt-2 text-xs text-slate-500">{ESTRUCTURAS.filter((x) => x.tipo === 'Músculo').length} músculos y {ESTRUCTURAS.filter((x) => x.tipo !== 'Músculo').length} articulaciones con ficha · toca un músculo en el modelo 3D para abrir la suya</p>
             </div>
           </Card>
         </div>

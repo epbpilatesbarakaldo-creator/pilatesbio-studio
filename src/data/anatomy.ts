@@ -1,3 +1,4 @@
+import { ESTRUCTURAS_EXTRA } from './anatomiaAmpliada';
 export type Capa = 'superficial' | 'profunda' | 'osea';
 export type Par = [string, string];
 
@@ -24,7 +25,7 @@ const h = (id: string, nombre: string, region: string, vista: string,
   id, nombre, tipo: 'Hueso y articulación', capa: 'osea', region, vista, anatomia, biomecanica, patologia, test, claves, tags,
 });
 
-export const ESTRUCTURAS: Estructura[] = [
+const BASE: Estructura[] = [
   // ---------------- Core profundo ----------------
   m('transverso', 'Transverso del abdomen', 'profunda', 'Core', 'lumbopelvico',
     'Cara interna de los cartílagos costales 7–12, fascia toracolumbar, labio interno de la cresta ilíaca y tercio lateral del ligamento inguinal',
@@ -230,7 +231,7 @@ export const ESTRUCTURAS: Estructura[] = [
     ['movilidad torácica', 'extensores torácicos'], ['rotacion_espinal', 'extension_espinal']),
 ];
 
-ESTRUCTURAS.push(
+BASE.push(
   m('flexores_cervicales', 'Flexores cervicales profundos', 'profunda', 'Columna cervical', 'anterior',
     'Largo del cuello: cuerpos vertebrales de C3–T3 y apófisis transversas de C3–C6. Largo de la cabeza: apófisis transversas de C3–C6',
     'Largo del cuello: tubérculo anterior del atlas, cuerpos de C2–C4 y transversas de C5–C6. Largo de la cabeza: porción basilar del occipital',
@@ -263,6 +264,9 @@ ESTRUCTURAS.push(
     ['Equilibrio monopodal comparando lados', 'De puntillas: el arco debe elevarse y el talón ir a varo'],
     ['tobillo', 'tríceps sural'], ['carga_tobillo']),
 );
+
+/** Fichas base (22 músculos y 8 articulaciones) más la ampliación generada (86 músculos y 7 articulaciones) */
+export const ESTRUCTURAS: Estructura[] = [...BASE, ...ESTRUCTURAS_EXTRA];
 
 export const VISTAS = [
   { id: 'anterior', l: 'Anterior' }, { id: 'posterior', l: 'Posterior' }, { id: 'lateral', l: 'Lateral' },
