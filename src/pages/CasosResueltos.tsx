@@ -110,7 +110,7 @@ function Detalle({ c, g, setG }: { c: CasoResuelto; g: Global; setG: (p: Partial
           </ul>
           <p className="mt-2 rounded-lg bg-emerald-50 px-3 py-2 text-sm text-emerald-900"><b>Criterio para avanzar:</b> {f.criterio}</p>
           <a href="#directo" onClick={() => { const pat = patDe(c); setG({ directo: claseDesde(`${pat?.nombre} · ${f.nombre}`, 'casos', 20,
-              f.ejercicios.map((id) => resolver(exById(id), [pat], { trimestre: c.trimestre ?? 2 }).ok!).filter(Boolean)) }); }}
+              f.ejercicios.map((id) => resolver(exById(id), [pat], { trimestre: c.trimestre ?? 2 }).ok!).filter(Boolean), [pat], c.trimestre ?? 2) }); }}
             className="mt-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-emerald-600 px-3 text-sm font-medium text-white hover:bg-emerald-700"><Play className="h-4 w-4" />Dar esta fase en directo</a>
         </Card>
       ))}

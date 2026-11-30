@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { AlertTriangle, BookOpen, Microscope, Search, ArrowLeftRight, Ban, ChevronDown, Repeat, ShieldCheck, Sparkles, Wind, ClipboardList, Play } from 'lucide-react';
+import { Activity, AlertTriangle, BookOpen, Microscope, Search, ArrowLeftRight, Ban, ChevronDown, Repeat, ShieldCheck, Sparkles, Wind, ClipboardList, Play } from 'lucide-react';
 import { BLOQUES, COLORES, EQUIPOS, NIVELES, PATS } from '../data';
 import MapaCarga from '../components/MapaCarga';
 import { TIPOS, DIAS } from '../data/clase';
@@ -7,6 +7,7 @@ import { TAGS } from '../data';
 import { generar, planSemanal, alternativas, esRecomendado, ordenar, posDe, POS_LABEL, Sesion, Config } from '../engine/session';
 import { Resuelto } from '../engine/rules';
 import { claseDesde } from './Directo';
+import { AjusteClase, ajusteClase } from '../engine/comparar';
 import { Badge, BotonCopiar, Card, Etiqueta, Segmentado, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
 
@@ -14,22 +15,24 @@ const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Po
 const normP = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const hexDe = (id: string) => COLORES.find((c) => c.id === id)?.hex || '#999';
 
-function ficha(r: Resuelto) {
+function ficha(r: Resuelto, aj?: AjusteClase | null) {
   const b = r.base;
   return [
     `${r.nombre} · ${EQUIPOS[b.equipo]} · ${NIVELES[b.nivel]}`,
     `Dosis: ${b.dosis}`,
-    b.muelles ? `Muelles: ${b.muelles.map((m: any) => `${m.n} ${m.color}`).join(' + ')}` : '',
+    b.muelles ? `Muelles: ${aj?.muelles ? Object.entries(aj.muelles).filter(([, k]) => k > 0).map(([c, k]) => `${k} ${c}`).join(' + ') + ' (ajustado)' : b.muelles.map((m: any) => `${m.n} ${m.color}`).join(' + ')}` : '',
     `Respiración: ${b.respiracion.map((f: any) => `${f.fase} → ${f.accion}`).join('; ')}`,
     `Enfoque: ${b.enfoque.join(', ')}`,
     r.sustituidoDe ? `Sustituye a: ${r.sustituidoDe}` : '',
     ...r.precauciones.map((p) => `Precaución (${p.pat}): ${p.txt}`),
+    aj ? `Ajuste (${aj.patNombre}): ${aj.texto} → −${Math.abs(aj.delta)} % de carga en ${aj.zona}` : '',
     `Claves: ${b.claves.join('; ')}`,
   ].filter(Boolean).join('\n');
 }
 
-function Tarjeta({ r, n, cfg, sesion, onCambiar, onFicha }: { r: Resuelto; n: number; cfg: Config; sesion: Resuelto[]; onCambiar: (nuevo: Resuelto) => void; onFicha: (id: string) => void }) {
+function Tarjeta({ r, n, cfg, sesion, onCambiar, onFicha, onAB }: { r: Resuelto; n: number; cfg: Config; sesion: Resuelto[]; onCambiar: (nuevo: Resuelto) => void; onFicha: (id: string) => void; onAB: (exId: string, patId: string) => void }) {
   const [abierto, setAbierto] = useState(false);
+  const aj = useMemo(() => ajusteClase(r.base, cfg.pats, cfg.ctx), [r, cfg.pats, cfg.ctx]);
   const alts = useMemo(() => (abierto ? alternativas(r, sesion, cfg) : []), [abierto, r, sesion, cfg]);
   const b = r.base;
   return (
@@ -48,7 +51,8 @@ function Tarjeta({ r, n, cfg, sesion, onCambiar, onFicha }: { r: Resuelto; n: nu
       </div>
       <dl className="mt-3 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1.5 text-sm">
         <dt className="text-slate-500">Dosis</dt><dd>{b.dosis}</dd>
-        {b.muelles && <><dt className="text-slate-500">Muelles</dt><dd className="flex flex-wrap gap-2">{b.muelles.map((m: any, i: number) => <span key={i} className="inline-flex items-center gap-1.5"><span className="h-3 w-3 rounded-full" style={{ background: hexDe(m.color) }} />{m.n} {m.color}</span>)}</dd></>}
+        {b.muelles && <><dt className="text-slate-500">Muelles</dt><dd className="flex flex-wrap items-center gap-2">{(aj?.muelles ? Object.entries(aj.muelles).filter(([, k]) => k > 0).map(([color, k]) => ({ color, n: k })) : b.muelles).map((m: any, i: number) => <span key={i} className="inline-flex items-center gap-1.5"><span className="h-3 w-3 rounded-full" style={{ background: hexDe(m.color) }} />{m.n} {m.color}</span>)}
+          {aj?.muelles && <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-medium text-emerald-700">ajustado</span>}</dd></>}
         <dt className="text-slate-500">Enfoque</dt><dd>{b.enfoque.join(', ')}</dd>
         <dt className="text-slate-500"><Wind className="inline h-4 w-4" /> Respiración</dt>
         <dd><ol className="space-y-0.5">{b.respiracion.map((f: any, i: number) => <li key={i}><span className={cx('font-medium', f.fase === 'inhala' ? 'text-cobalt-600' : 'text-emerald-700')}>{f.fase === 'inhala' ? 'Inhala' : 'Exhala'}</span> · {f.accion}</li>)}</ol></dd>
@@ -57,11 +61,18 @@ function Tarjeta({ r, n, cfg, sesion, onCambiar, onFicha }: { r: Resuelto; n: nu
       {r.precauciones.map((p, i) => (
         <div key={i} className="mt-3 flex gap-2 rounded-xl bg-amber-50 p-3 text-sm text-amber-900"><AlertTriangle className="h-4 w-4 shrink-0" /><span><b>{p.pat}:</b> {p.txt}</span></div>
       ))}
+      {aj && (
+        <a href="#simulador" onClick={() => onAB(r.base.id, aj.pat)} className="mt-3 flex items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-950 hover:border-emerald-400">
+          <Activity className="h-5 w-5 shrink-0 text-emerald-700" />
+          <span className="min-w-0 flex-1"><b>Ajuste{cfg.pats.length > 1 ? ` por ${aj.patNombre.split(' y ')[0].toLowerCase()}` : ''}:</b> {aj.texto} <span className="whitespace-nowrap font-medium text-emerald-700 underline-offset-2 hover:underline">Ver A/B</span></span>
+          <span className="shrink-0 text-right font-display text-lg font-bold leading-tight tabular-nums text-emerald-700">−{Math.abs(aj.delta)} %<span className="block text-[11px] font-medium">en {aj.zona}</span></span>
+        </a>
+      )}
       <div className="mt-4 flex flex-wrap gap-2">
         <button onClick={() => setAbierto(!abierto)} aria-expanded={abierto} className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-cobalt-600 px-3 text-sm font-medium text-white hover:bg-cobalt-700">
           <ArrowLeftRight className="h-4 w-4" />Sustituir ejercicio<ChevronDown className={cx('h-4 w-4 transition', abierto && 'rotate-180')} />
         </button>
-        <BotonCopiar texto={() => ficha(r)} />
+        <BotonCopiar texto={() => ficha(r, aj)} />
         <a href="#biomecanica" onClick={() => onFicha(r.id)} className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-slate-200 px-3 text-sm font-medium text-slate-700 hover:bg-slate-50"><Microscope className="h-4 w-4" />Ficha biomecánica</a>
       </div>
       {abierto && (
@@ -189,7 +200,7 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
             <div className="grid gap-4 xl:grid-cols-2">{plan.map((d) => (
               <Card key={d.dia}>
                 <div className="mb-2 flex flex-wrap items-baseline justify-between gap-2"><h2 className="font-display text-lg font-semibold">{d.dia}</h2><span className="flex items-center gap-2"><Badge tono="azul">{TIPOS.find((t) => t.id === d.tipo)?.nombre}</Badge>
-                  <a href="#directo" aria-label={`Dar la clase del ${d.dia} en directo`} onClick={() => setG({ directo: claseDesde(`${d.dia} · ${TIPOS.find((t) => t.id === d.tipo)?.nombre}`, 'generador', g.duracion, d.sesion.items) })} className="inline-flex min-h-[36px] items-center gap-1 rounded-lg bg-emerald-600 px-2.5 text-xs font-medium text-white hover:bg-emerald-700"><Play className="h-3.5 w-3.5" />Directo</a></span></div>
+                  <a href="#directo" aria-label={`Dar la clase del ${d.dia} en directo`} onClick={() => setG({ directo: claseDesde(`${d.dia} · ${TIPOS.find((t) => t.id === d.tipo)?.nombre}`, 'generador', g.duracion, d.sesion.items, pats, g.trimestre) })} className="inline-flex min-h-[36px] items-center gap-1 rounded-lg bg-emerald-600 px-2.5 text-xs font-medium text-white hover:bg-emerald-700"><Play className="h-3.5 w-3.5" />Directo</a></span></div>
                 <ol className="space-y-1">{d.sesion.items.map((r, i) => (
                   <li key={r.key} className="flex items-center justify-between gap-2 text-sm"><span className="min-w-0"><span className="mr-1 text-slate-400">{i + 1}.</span>{r.nombre}{r.precauciones.length > 0 && <span className="ml-1 text-amber-600">⚠</span>}</span>
                     <a href="#biomecanica" onClick={() => setG({ exFicha: r.id })} className="shrink-0 text-xs text-cobalt-600">{EQUIPOS[r.base.equipo]}</a></li>
@@ -205,7 +216,7 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
                 <p className="text-sm text-slate-600"><b className="text-slate-900">{sesion.items.length} ejercicios</b> de {sesion.disponibles} compatibles · {sesion.excluidos.length} excluidos</p>
                 <div className="flex flex-wrap gap-2">
                   <BotonCopiar texto={texto} label="Copiar clase completa" />
-                  <a href="#directo" onClick={() => setG({ directo: claseDesde(`Clase ${g.duracion} min · ${NIVELES[g.nivel]}${pats.length ? ' · ' + pats.map((p) => p.nombre).join(', ') : ''}`, 'generador', g.duracion, grupos.flatMap(([, it]) => it)) })}
+                  <a href="#directo" onClick={() => setG({ directo: claseDesde(`Clase ${g.duracion} min · ${NIVELES[g.nivel]}${pats.length ? ' · ' + pats.map((p) => p.nombre).join(', ') : ''}`, 'generador', g.duracion, grupos.flatMap(([, it]) => it), pats, g.trimestre) })}
                     className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-emerald-600 px-3 text-sm font-medium text-white hover:bg-emerald-700"><Play className="h-4 w-4" />Dar en directo</a>
                 </div>
               </div>
@@ -214,7 +225,7 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
                   <h2 className="border-b-2 border-slate-900 pb-1 font-display text-lg font-semibold">{POS_LABEL[pos] || 'Otras'}</h2>
                   {items.map((r) => { n++; const idx = n; return (
                     <Tarjeta key={r.key} r={r} n={idx} cfg={cfg} sesion={sesion.items}
-                      onCambiar={(nuevo) => setSesion({ ...sesion, items: ordenar(sesion.items.map((x) => (x.key === r.key ? nuevo : x))) })} onFicha={(id) => setG({ exFicha: id })} />
+                      onCambiar={(nuevo) => setSesion({ ...sesion, items: ordenar(sesion.items.map((x) => (x.key === r.key ? nuevo : x))) })} onFicha={(id) => setG({ exFicha: id })} onAB={(exId, patId) => setG({ simEx: exId, simPat: patId, simModo: 'ab' })} />
                   ); })}
                 </section>
               ))}

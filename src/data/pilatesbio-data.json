@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "meta": {
     "app": "PilatesBio Studio",
     "nota": "Contenido orientativo para instructores. Las reglas no sustituyen la valoración de fisioterapeuta o médico.",
@@ -739,7 +739,8 @@
             "apoyo_manos_carga_alta"
           ],
           "anade_tags": [
-            "apoyo_manos_carga_parcial"
+            "apoyo_manos_carga_parcial",
+            "rodillas_apoyo"
           ]
         }
       ],
@@ -5956,7 +5957,8 @@
             "apoyo_manos_carga_alta"
           ],
           "anade_tags": [
-            "apoyo_manos_carga_parcial"
+            "apoyo_manos_carga_parcial",
+            "rodillas_apoyo"
           ]
         }
       ],

@@ -2,7 +2,8 @@
 // finitos y dentro de los rangos del simulador, y los casos clave dan el resultado esperado.
 import { EX, PATS } from '../src/data';
 import { paramsDe, segmentos, simular, G } from '../src/engine/biomech';
-import { SIM_VARIANTE, adaptar, cambios, cargaAB, mejorEjemplo } from '../src/engine/comparar';
+import { SIM_VARIANTE, adaptar, ajusteClase, bioDe, cambios, cargaAB, mejorEjemplo } from '../src/engine/comparar';
+import { infracciones } from '../src/engine/rules';
 
 let mal = 0;
 const fallo = (...m: unknown[]) => { console.log(...m); mal++; };
@@ -60,6 +61,21 @@ const caso = (eid: string, pid: string) => { const ad = adaptar(ex(eid), pat(pid
 { const h = ex('ref_hundred'); if (simular(h, S, 4 * 7 * G, { cad: 45, rod: 0, n: 2 })!.principal.valor !== simular(h, S, 0, { cad: 45, rod: 0, n: 2 })!.principal.valor) fallo('Hundred Reformer: el muelle no debe sostener las piernas'); }
 // Pies apoyados: sin momento de las piernas
 { const h = ex('mat_hundred'); if (simular(h, S, 0, { cad: 45, rod: 0, n: 0 })!.principal.valor !== 0) fallo('n = 0'); }
+
+// Ajuste para clase (Generador y Directo): nunca propone algo excluido por otra patología del grupo
+{ const a1 = ajusteClase(ex('ref_footwork'), [pat('femoropatelar')], { trimestre: 2 });
+  if (!a1 || a1.delta > -30 || !a1.texto.includes('Tope alto') || !a1.muelles) fallo('Ajuste Footwork femoropatelar', a1);
+  if (ajusteClase(ex('ref_long_stretch'), [pat('inestabilidad_escapular'), pat('protesis_rodilla')], { trimestre: 2 })) fallo('Long Stretch en rodillas no vale con prótesis de rodilla');
+  const muestra = ['hernia_lumbar', 'hernia_cervical', 'osteoporosis', 'embarazo', 'suelo_pelvico', 'manguito_subacromial', 'inestabilidad_escapular', 'choque_femoroacetabular', 'protesis_cadera', 'femoropatelar', 'protesis_rodilla', 'tendinopatia_aquilea'].map(pat);
+  let ajustes = 0;
+  for (const e of SIMS) for (let i = 0; i < muestra.length; i++) for (let j = i + 1; j < muestra.length; j++) {
+    const ps = [muestra[i], muestra[j]], aj = ajusteClase(e, ps, { trimestre: 2 });
+    if (!aj) continue; ajustes++;
+    const ad = adaptar(e, pat(aj.pat), { trimestre: 2 });
+    if (infracciones(ad.b.tags, bioDe(e, ad.b, ad.varId), ps).length) fallo('AJUSTE INVÁLIDO para el grupo', e.id, ps.map((p: any) => p.id));
+    if (aj.delta > -5) fallo('AJUSTE sin bajar la carga', e.id, aj.delta);
+  }
+  console.log('ajustes en parejas de patologías', ajustes); }
 
 const conEjemplo = PATS.filter((p: any) => mejorEjemplo(SIMS, p, { trimestre: 2 })).length;
 if (conEjemplo < 35) fallo('Pocas patologías con ejemplo A/B', conEjemplo);

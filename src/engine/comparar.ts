@@ -9,12 +9,13 @@ import { Counts, G, Resultado, Seg, fuerzaMuelles, muellesCuentan, paramsDe, par
 import { Ctx, Precaucion, efectivo, infracciones, precauciones, resolver } from './rules';
 
 export interface ConfigAB { params: Record<string, any>; muelles: Counts; tags: string[] }
-export interface Cambio { variable: string; de: string; a: string }
+export interface Cambio { variable: string; de: string; a: string; k?: string }
 export interface Veredicto { excl: string[]; prec: Precaucion[] }
 export interface Adaptacion {
   a: ConfigAB; b: ConfigAB;
   razones: string[];        // por qué cambia cada cosa
   variante?: string;        // descripción de la variante usada
+  varId?: string;
   vA: Veredicto; vB: Veredicto;
   sustituto?: string;       // lo que propone el motor si B sigue excluido
 }
@@ -188,7 +189,7 @@ export function adaptar(ex: any, pat: any, ctx: Ctx): Adaptacion {
   const vB = veredicto(b, varId);
   let sustituto: string | undefined;
   if (vB.excl.length) sustituto = res.ok && res.ok.base.id !== ex.id ? res.ok.nombre : res.excl?.sugerencia;
-  return { a, b, razones: [...new Set(razones)], variante, vA: veredicto(a), vB, sustituto };
+  return { a, b, razones: [...new Set(razones)], variante, varId, vA: veredicto(a), vB, sustituto };
 }
 
 /** Diferencias legibles entre A y B (parámetros, muelles y elementos de riesgo) */
@@ -198,10 +199,10 @@ export function cambios(ex: any, ad: Adaptacion): Cambio[] {
     const va = ad.a.params[q.k], vb = ad.b.params[q.k];
     if (va === vb || vb === undefined) continue;
     const t = (v: any) => q.opciones ? q.opciones.find((o) => o.v === v)?.l ?? String(v) : `${v}${q.unidad ?? ''}`;
-    out.push({ variable: q.label, de: t(va), a: t(vb) });
+    out.push({ variable: q.label, de: t(va), a: t(vb), k: q.k });
   }
   const ma = txtMuelles(ad.a.muelles), mb = txtMuelles(ad.b.muelles);
-  if (ma !== mb) out.push({ variable: 'Muelles', de: ma, a: mb });
+  if (ma !== mb) out.push({ variable: 'Muelles', de: ma, a: mb, k: 'muelles' });
   const fuera = ad.a.tags.filter((t) => !ad.b.tags.includes(t)), dentro = ad.b.tags.filter((t) => !ad.a.tags.includes(t));
   for (const t of fuera) out.push({ variable: 'Elimina', de: TAGS[t] || t, a: '—' });
   for (const t of dentro) out.push({ variable: 'Añade', de: '—', a: TAGS[t] || t });
@@ -240,4 +241,41 @@ export function mejorEjemplo(sims: any[], pat: any, ctx: Ctx) {
     if (!mejor || puntos > mejor.puntos) mejor = { ex, delta: c.delta, rescata, puntos };
   }
   return mejor;
+}
+
+/** Zona corporal a la que se refiere la carga principal de cada modelo */
+export function zonaDe(label: string) {
+  const l = label.toLowerCase();
+  if (l.includes('rodilla')) return 'la rodilla';
+  if (l.includes('cadera')) return 'la cadera';
+  if (l.includes('l5-s1')) return 'la lumbar (L5-S1)';
+  if (l.includes('manos')) return 'las manos';
+  if (l.includes('hombro')) return 'el hombro';
+  if (l.includes('tronco')) return 'la espalda';
+  return 'el pedal';
+}
+
+export interface AjusteClase { pat: string; patNombre: string; delta: number; zona: string; texto: string; muelles?: Counts }
+
+/** Ajuste concreto para dar un ejercicio en clase a alumnos con estas patologías.
+ *  Solo se propone si baja la carga del modelo y si la versión adaptada es válida para TODAS las patologías. */
+export function ajusteClase(ex: any, pats: any[], ctx: Ctx): AjusteClase | null {
+  if (!ex?.biomecanica?.simulador || !pats.length) return null;
+  let mejor: (AjusteClase & { peso: number }) | null = null;
+  for (const p of pats) {
+    const ad = adaptar(ex, p, ctx);
+    if (infracciones(ad.b.tags, bioDe(ex, ad.b, ad.varId), pats).length) continue;
+    const cubiertos = new Set(Object.keys((ad.varId && SIM_VARIANTE[ad.varId]) || {}));
+    const cs = cambios(ex, ad).filter((c) => c.k && !cubiertos.has(c.k));
+    if (!cs.length && !ad.variante) continue;
+    const c = cargaAB(ex, ad, REF, 7);
+    if (!c || c.delta > -5) continue;
+    const texto = [ad.variante, ...cs.map((x) => `${x.variable.toLowerCase()} ${x.de} → ${x.a}`)].filter(Boolean).join(' · ');
+    const peso = (ad.vA.excl.length ? 1000 : 0) - c.delta;
+    const muelles = txtMuelles(ad.a.muelles) !== txtMuelles(ad.b.muelles) ? ad.b.muelles : undefined;
+    if (!mejor || peso > mejor.peso) mejor = { pat: p.id, patNombre: p.nombre, delta: c.delta, zona: zonaDe(c.rA.principal.label), texto, muelles, peso };
+  }
+  if (!mejor) return null;
+  const { peso, ...aj } = mejor;
+  return aj;
 }

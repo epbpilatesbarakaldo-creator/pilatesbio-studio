@@ -3,14 +3,17 @@ import { ChevronLeft, ChevronRight, Maximize, Minus, Pause, Play, Plus, RotateCc
 import { COLORES, EQUIPOS, exById } from '../data';
 import { cx } from '../components/ui';
 import { ensenarDe } from '../engine/ensenar';
+import { AjusteClase, ajusteClase } from '../engine/comparar';
 import type { Global } from '../App';
 
-export interface ItemDirecto { id: string; variante?: string; nombre: string; prec: string[] }
+export interface ItemDirecto { id: string; variante?: string; nombre: string; prec: string[]; ajuste?: AjusteClase | null }
 export interface ClaseDirecto { titulo: string; volver: string; minutos: number; items: ItemDirecto[] }
 
-/** Prepara una clase para el modo directo a partir de ejercicios ya resueltos por el motor. */
-export function claseDesde(titulo: string, volver: string, minutos: number, rs: { id: string; variante?: string; nombre: string; precauciones: { txt: string }[] }[]): ClaseDirecto {
-  return { titulo, volver, minutos, items: rs.map((r) => ({ id: r.id, variante: r.variante, nombre: r.nombre, prec: r.precauciones.map((p) => p.txt) })) };
+/** Prepara una clase para el modo directo a partir de ejercicios ya resueltos por el motor.
+ *  Con patologías, añade el ajuste del comparador A/B (muelles, rango, apoyo) y cuánto baja la carga. */
+export function claseDesde(titulo: string, volver: string, minutos: number, rs: { id: string; variante?: string; nombre: string; precauciones: { txt: string }[] }[], pats: any[] = [], trimestre = 2): ClaseDirecto {
+  return { titulo, volver, minutos, items: rs.map((r) => ({ id: r.id, variante: r.variante, nombre: r.nombre, prec: r.precauciones.map((p) => p.txt),
+    ajuste: pats.length ? ajusteClase(exById(r.id), pats, { trimestre }) : null })) };
 }
 
 const hexDe = (id: string) => COLORES.find((c) => c.id === id)?.hex || '#999';
@@ -136,7 +139,13 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
           </div>
           <h1 className="font-display text-3xl font-bold leading-tight sm:text-5xl">{it.nombre}</h1>
           {ex.muelles?.length > 0 && <div className="mt-4 flex flex-wrap items-center gap-4 text-lg">
-            {ex.muelles.map((m: any, k: number) => <span key={k} className="inline-flex items-center gap-2">{Array.from({ length: m.n }).map((_, j) => <span key={j} className="h-6 w-6 rounded-full ring-2 ring-white/30" style={{ background: hexDe(m.color) }} />)}<span>{m.n} {m.color}</span></span>)}
+            {(it.ajuste?.muelles ? Object.entries(it.ajuste.muelles).filter(([, n]) => n > 0).map(([color, n]) => ({ color, n })) : ex.muelles).map((m: any, k: number) => <span key={k} className="inline-flex items-center gap-2">{Array.from({ length: m.n }).map((_, j) => <span key={j} className="h-6 w-6 rounded-full ring-2 ring-white/30" style={{ background: hexDe(m.color) }} />)}<span>{m.n} {m.color}</span></span>)}
+            {it.ajuste?.muelles && <span className="rounded-full bg-emerald-500/20 px-3 py-1 text-sm text-emerald-200">ajustado</span>}
+          </div>}
+          {it.ajuste && <div className="mt-4 rounded-2xl border border-emerald-400/40 bg-emerald-500/10 p-4">
+            <div className="flex flex-wrap items-baseline justify-between gap-2"><span className="text-xs font-semibold uppercase tracking-wide text-emerald-300">Ajuste por {it.ajuste.patNombre.split(' y ')[0].toLowerCase()}</span>
+              <span className="font-display text-2xl font-bold tabular-nums text-emerald-300">−{Math.abs(it.ajuste.delta)} % <span className="text-base font-medium">en {it.ajuste.zona}</span></span></div>
+            <p className="mt-1 text-xl">{it.ajuste.texto.charAt(0).toUpperCase() + it.ajuste.texto.slice(1)}</p>
           </div>}
 
           <div className="mt-6 space-y-3">
