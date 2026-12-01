@@ -31446,7 +31446,7 @@
     "orden": [
       "1. Si hay banderas rojas → bloquear y recomendar derivación",
       "2. Excluir: si los tags del ejercicio intersectan excluir.tags o se supera un límite",
-      "3. Sustituir: si existe sustitución y la alternativa supera también todas las reglas, usarla; si no, eliminar el ejercicio",
+      "3. Sustituir: primero la sustitución propia de la patología; si no, una variante del mismo ejercicio que quite el riesgo; si no, un sustituto del mismo patrón. Solo se usa la alternativa que supera todas las reglas; si ninguna lo hace, se elimina el ejercicio",
       "4. Precaución: mantener el ejercicio y mostrar la modificación",
       "5. Puntuar: +1 por cada tag de priorizar; elegir los de mayor puntuación por bloque"
     ],

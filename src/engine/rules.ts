@@ -68,6 +68,12 @@ export function resolver(ex: any, pats: any[], ctx: Ctx, varId?: string): { ok?:
       if (otro && !infracciones(efectivo(otro).tags, efectivo(otro).params, pats).length) return { ok: hacer(otro, undefined, pats, ctx, ex.nombre) };
     }
   }
+  // Antes de cambiar de ejercicio, probar sus propias variantes: si una quita el riesgo, se adapta el mismo ejercicio
+  for (const v of ex.variantes || []) {
+    if (v.id === varId) continue;
+    const c = efectivo(ex, v.id);
+    if (!infracciones(c.tags, c.params, pats).length) return { ok: hacer(ex, v.id, pats, ctx, ex.nombre) };
+  }
   for (const sid of ex.sustitutos || []) {
     const otro = exById(sid);
     if (otro && !infracciones(efectivo(otro).tags, efectivo(otro).params, pats).length) return { ok: hacer(otro, undefined, pats, ctx, ex.nombre) };
