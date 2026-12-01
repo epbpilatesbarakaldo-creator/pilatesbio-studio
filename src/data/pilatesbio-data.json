@@ -1864,7 +1864,8 @@
         "supino",
         "palanca_larga_piernas",
         "control_neutro",
-        "aduccion_cadera"
+        "aduccion_cadera",
+        "rotacion_espinal"
       ],
       "biomecanica": {
         "simulador": "palanca_piernas",
@@ -3194,9 +3195,19 @@
         "carga_tobillo"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_rodilla_deg": 90
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "scooter_rango_corto",
+          "descripcion": "Rodilla de apoyo poco flexionada (≤60°) y recorrido corto del carro",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Rodilla de apoyo sobre el segundo dedo"
       ],
@@ -3752,7 +3763,8 @@
       "tags": [
         "inversion",
         "flexion_espinal_cargada",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "supino"
       ],
       "biomecanica": {
         "simulador": null
@@ -3807,7 +3819,8 @@
       "tags": [
         "inversion",
         "flexion_espinal_cargada",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "supino"
       ],
       "biomecanica": {
         "simulador": null
@@ -5944,7 +5957,8 @@
         "apoyo_manos_carga_alta",
         "inclinacion_lateral",
         "asimetrico",
-        "escapula_estabilidad"
+        "escapula_estabilidad",
+        "decubito_lateral"
       ],
       "biomecanica": {
         "simulador": null
@@ -7051,7 +7065,8 @@
       ],
       "tags": [
         "flexion_espinal_cargada",
-        "cabeza_elevada"
+        "cabeza_elevada",
+        "supino"
       ],
       "biomecanica": {
         "simulador": "flexion_tronco"
@@ -7597,7 +7612,8 @@
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
         "presion_intraabdominal_alta",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "supino"
       ],
       "biomecanica": {
         "simulador": "palanca_piernas",
@@ -8234,7 +8250,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_rodilla_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8290,7 +8307,8 @@
         "gluteo_medio"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_rodilla_deg": 30
       },
       "variantes": [],
       "claves": [
@@ -8349,7 +8367,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_rodilla_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8435,7 +8454,7 @@
       "equipo": "reformer",
       "nivel": 3,
       "bloque": "fuerza",
-      "posicion": "decubito_lateral",
+      "posicion": "plancha",
       "dosis": "3 por lado",
       "muelles": [
         {
@@ -8737,7 +8756,8 @@
         "cadena_cerrada_mmii"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_rodilla_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8962,7 +8982,8 @@
       "tags": [
         "gluteo_medio",
         "asimetrico",
-        "monopodal_carga"
+        "monopodal_carga",
+        "cadena_cerrada_mmii"
       ],
       "biomecanica": {
         "simulador": null
@@ -10366,8 +10387,8 @@
           "tipo": "variante"
         },
         "ref_scooter": {
-          "por": "mat_side_up_down",
-          "tipo": "ejercicio"
+          "por": "scooter_rango_corto",
+          "tipo": "variante"
         },
         "ref_front_splits": {
           "por": "ref_side_footwork",

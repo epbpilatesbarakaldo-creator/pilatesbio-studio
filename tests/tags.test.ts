@@ -1,0 +1,29 @@
+// Auditoría de etiquetas de riesgo: la posición, los movimientos y el nombre de cada ejercicio
+// implican ciertos tags. Si falta uno, el motor de reglas dejaría pasar algo peligroso.
+import { EX } from '../src/data';
+
+const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const INVERSION = /rollover|roll over|jackknife|jack knife|corkscrew|boomerang|control balance|tower|short spine|long spine|overhead|rocker con|teaser.*over|bicycle|scissors \(invert|candle|vela|pike.*inver|airplane|hip circles invert/;
+let mal = 0;
+const reglas: [string, (e: any, t: Set<string>, m: Set<string>, n: string) => boolean, string][] = [
+  ['supino', (e, t) => e.posicion === 'supino' && !t.has('supino'), 'posición supina sin tag supino'],
+  ['prono', (e, t) => /^prono/.test(e.posicion) && !t.has('prono'), 'posición prona sin tag prono'],
+  ['lateral', (e, t) => e.posicion === 'decubito_lateral' && !t.has('decubito_lateral'), 'decúbito lateral sin tag'],
+  ['rodillas', (e, t) => ['arrodillado', 'cuadrupedia'].includes(e.posicion) && !t.has('rodillas_apoyo') && !t.has('cuadrupedia'), 'de rodillas sin rodillas_apoyo/cuadrupedia'],
+  ['plancha', (e, t) => e.posicion === 'plancha' && !t.has('apoyo_manos_carga_alta') && !t.has('apoyo_manos_carga_parcial'), 'plancha sin apoyo de manos'],
+  ['unipodal', (e, t) => e.posicion === 'de_pie_unipodal' && !t.has('monopodal_carga'), 'unipodal sin monopodal_carga'],
+  ['flexion supino', (e, t, m) => e.posicion === 'supino' && m.has('flex_tronco') && !t.has('flexion_espinal_cargada') && !t.has('inversion') && !t.has('flexion_espinal'), 'flexión de tronco en supino sin flexión cargada'],
+  ['extension', (e, t, m) => m.has('ext_tronco') && /^prono/.test(e.posicion) && !t.has('extension_espinal'), 'extensión en prono sin extension_espinal'],
+  ['rotacion', (e, t, m) => m.has('rot_tronco') && !t.has('rotacion_espinal') && !t.has('flexion_rotacion'), 'rotación sin tag de rotación'],
+  ['lateral incl', (e, t, m) => m.has('incl_tronco') && !t.has('inclinacion_lateral'), 'inclinación sin tag'],
+  ['inversion', (e, t, m, n) => INVERSION.test(n) && !t.has('inversion') && !/prep|pendulo|pequeno/.test(n) && e.equipo !== 'silla', 'nombre de inversión sin tag inversion'],
+  ['cadena cerrada', (e, t, m) => e.fisica === 'carro_empuje' && m.has('ext_rodilla') && m.has('ext_cadera') && !t.has('cadena_cerrada_mmii') && !t.has('apoyo_manos_carga_alta'), 'empuje del carro con piernas sin cadena_cerrada_mmii'],
+  ['rodilla en carga', (e, t, m) => t.has('cadena_cerrada_mmii') && (m.has('ext_rodilla') || (m.has('flex_rodilla') && /^de_pie/.test(e.posicion))) && e.biomecanica?.flexion_rodilla_deg == null && e.biomecanica?.flexion_rodilla_inicial_deg == null, 'rodilla en carga sin ángulo: el motor no aplicaría el límite de flexión'],
+  ['tobillo', (e, t, m) => m.has('flex_plantar') && e.fisica !== 'gravedad' && !t.has('carga_tobillo') && e.posicion !== 'supino', 'flexión plantar con resistencia sin carga_tobillo'],
+];
+for (const e of EX as any[]) {
+  const t = new Set<string>(e.tags), m = new Set<string>(e.movimientos), n = norm(e.nombre + ' ' + e.id.replace(/_/g, ' '));
+  for (const [id, f, txt] of reglas) if (f(e, t, m, n)) { console.log(`TAG ${e.id}: ${txt}`); mal++; }
+}
+console.log('ejercicios auditados', EX.length, '· problemas', mal);
+if (mal) process.exit(1);
