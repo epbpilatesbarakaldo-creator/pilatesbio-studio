@@ -62,6 +62,5 @@ for a in ex:
         print(f"{a['id']:28} {patron(a):10} {a.get('sustitutos')} -> {nuevo}")
     a['sustitutos'] = nuevo
 
-d['version'] = '1.4.1'
 json.dump(d, open(RUTA, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 print('cambiados:', cambios, '· sin sustitutos:', [e['id'] for e in ex if not e['sustitutos']])

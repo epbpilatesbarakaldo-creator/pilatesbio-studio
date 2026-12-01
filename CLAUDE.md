@@ -3,7 +3,7 @@
 App de Andoni (Estudio Pilates Barakaldo). Responde siempre en español; Andoni prefiere recomendaciones directas.
 
 ## Estructura
-- `src/data/pilatesbio-data.json`: ejercicios (159), patologías (42), vocabulario de tags, muelles. Ampliaciones con `scripts/ampliar*.py`. Ejercicios del simulador (55) en `biomecanica.simulador`; ampliación con `scripts/simulador_ampliar.py` (solo si el modelo describe bien la carga; nada de repartos de peso inventados).
+- `src/data/pilatesbio-data.json`: ejercicios (239, hacia ~500: repertorio en `scripts/repertorio/*.txt` con `scripts/repertorio_build.py`, luego `scripts/ensenar_build.py` y `scripts/sustitutos_patron.py`), patologías (42), vocabulario de tags, muelles. Ampliaciones con `scripts/ampliar*.py`. Ejercicios del simulador (55) en `biomecanica.simulador`; ampliación con `scripts/simulador_ampliar.py` (solo si el modelo describe bien la carga; nada de repartos de peso inventados).
 - `src/data/casosResueltos.ts`: 42 casos resueltos (uno por patología, 3 fases). `src/data/casos.ts` deriva de ellos los casos interactivos.
 - `src/engine/rules.ts`: motor de reglas (excluir → sustituir → precauciones). Toda recomendación debe pasar por él.
 - `src/data/anatomy.ts` + `src/data/anatomiaAmpliada.ts` (generado con `scripts/atlas_build.py` desde `scripts/atlas/*.txt`): 108 músculos y 15 articulaciones mapeados al modelo Z-Anatomy.
@@ -11,7 +11,7 @@ App de Andoni (Estudio Pilates Barakaldo). Responde siempre en español; Andoni 
 
 ## Comprobaciones obligatorias antes de publicar
 1. `npm ci` (si no hay node_modules) · `npx tsc --noEmit -p .` · `npm test` (incluye validar que ningún ejercicio de los casos resueltos esté excluido por el motor) · `npm run build`.
-2. Nada de datos clínicos inventados: cada ejercicio nuevo con tags correctos del vocabulario; si un tag de riesgo falta, el motor dejará pasar algo peligroso.
+2. Nada de datos clínicos inventados: cada ejercicio nuevo con tags correctos del vocabulario; si un tag de riesgo falta, el motor dejará pasar algo peligroso. `tests/tags.test.ts` audita posición/movimientos/nombre → tags, y exige ángulo de rodilla en todo ejercicio de rodilla en carga (si no, no se aplican los límites de flexión).
 
 ## Publicar
 - Código en `main`. `./scripts/publicar.sh` construye y actualiza la rama `deploy`; luego `git push origin main deploy`.

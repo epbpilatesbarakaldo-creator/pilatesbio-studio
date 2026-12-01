@@ -5,7 +5,7 @@ const REGION: Record<string, string> = {
   flex_cadera: 'Cadera', ext_cadera: 'Cadera', abd_cadera: 'Cadera', add_cadera: 'Cadera', rot_ext_cadera: 'Cadera', circ_cadera: 'Cadera',
   ext_rodilla: 'Rodilla', flex_rodilla: 'Rodilla', flex_plantar: 'Tobillo y pie',
   flex_hombro: 'Hombro', flex_hombro_ext: 'Hombro', ext_hombro: 'Hombro', abd_hombro: 'Hombro', abd_hombro_h: 'Hombro', add_hombro: 'Hombro',
-  protr_escapula: 'Hombro', retr_escapula: 'Hombro', depr_escapula: 'Hombro', ext_codo: 'Hombro',
+  protr_escapula: 'Hombro', retr_escapula: 'Hombro', depr_escapula: 'Hombro', ext_codo: 'Hombro', flex_codo: 'Hombro', add_hombro_h: 'Hombro', rot_int_hombro: 'Hombro', rot_ext_hombro: 'Hombro', flex_cervical: 'Cervical',
   estab_lumbar: 'Core', estab_lateral: 'Core', estab_pelvis: 'Core',
 };
 export const REGIONES = ['Cervical', 'Columna', 'Core', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie'];

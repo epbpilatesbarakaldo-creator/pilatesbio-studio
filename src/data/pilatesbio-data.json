@@ -247,9 +247,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "cad_roll_down",
         "mat_open_leg_rocker_prep",
-        "mat_rest_position"
+        "mat_rest_position",
+        "cad_roll_down"
       ],
       "movimientos": [
         "flex_tronco",
@@ -362,8 +362,8 @@
       ],
       "sustitutos": [
         "fund_arcos_femur",
-        "fund_liberar_cadera",
-        "fund_respiracion"
+        "fund_respiracion",
+        "fund_liberar_cadera"
       ],
       "movimientos": [
         "flex_cadera",
@@ -488,8 +488,8 @@
         "Hombros a las orejas"
       ],
       "sustitutos": [
-        "mat_swan_neck_roll",
         "ref_down_stretch",
+        "mat_swan_neck_roll",
         "sc_swan"
       ],
       "movimientos": [
@@ -614,9 +614,9 @@
         "Rodillas hacia dentro"
       ],
       "sustitutos": [
+        "ref_running",
         "ref_bridging",
-        "fund_liberar_cadera",
-        "ref_running"
+        "fund_liberar_cadera"
       ],
       "movimientos": [
         "ext_rodilla",
@@ -753,9 +753,9 @@
         "Hundir la lumbar"
       ],
       "sustitutos": [
-        "fund_superman",
         "fund_hover",
-        "ref_short_box_flat"
+        "ref_short_box_flat",
+        "fund_superman"
       ],
       "movimientos": [
         "flex_hombro_ext",
@@ -816,8 +816,8 @@
       ],
       "sustitutos": [
         "chair_hamstring3",
-        "mat_spine_stretch",
-        "chair_spine_stretch"
+        "chair_spine_stretch",
+        "mat_spine_stretch"
       ],
       "movimientos": [
         "ext_cadera",
@@ -1317,8 +1317,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "fund_liberar_cadera",
-        "mat_toe_taps",
-        "fund_respiracion"
+        "fund_respiracion",
+        "mat_toe_taps"
       ],
       "movimientos": [
         "flex_cadera",
@@ -1367,8 +1367,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "fund_arcos_femur",
-        "mat_toe_taps",
-        "fund_respiracion"
+        "fund_respiracion",
+        "mat_toe_taps"
       ],
       "movimientos": [
         "ext_rodilla",
@@ -1479,9 +1479,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "fund_arcos_femur",
-        "fund_liberar_cadera",
-        "fund_respiracion"
+        "chair_seated_cat",
+        "chair_standing_cat",
+        "fund_arcos_femur"
       ],
       "movimientos": [
         "flex_tronco",
@@ -1666,8 +1666,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_teaser_prep",
-        "mat_roll_up",
-        "mat_rolling_ball"
+        "mat_rolling_ball",
+        "mat_roll_up"
       ],
       "movimientos": [
         "flex_tronco",
@@ -1889,9 +1889,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_toe_taps",
-        "fund_arcos_femur",
-        "fund_liberar_cadera"
+        "fund_costal_oposicion",
+        "fund_rotacion_lateral",
+        "mat_spine_twist"
       ],
       "movimientos": [
         "circ_cadera",
@@ -3500,8 +3500,8 @@
       ],
       "sustitutos": [
         "mat_swan_neck_roll",
-        "fund_porteria",
-        "sc_swan"
+        "sc_swan",
+        "fund_porteria"
       ],
       "movimientos": [
         "ext_tronco",
@@ -3555,9 +3555,9 @@
         "Hundir las escápulas"
       ],
       "sustitutos": [
-        "fund_superman",
-        "fund_hover",
-        "fund_dead_bug"
+        "chair_standing_cat",
+        "chair_seated_cat",
+        "fund_superman"
       ],
       "movimientos": [
         "flex_tronco",
@@ -3777,9 +3777,9 @@
         "Perder la elongación"
       ],
       "sustitutos": [
+        "mat_open_leg_rocker_prep",
         "ref_short_box_round",
-        "ref_stomach_massage",
-        "mat_open_leg_rocker_prep"
+        "ref_stomach_massage"
       ],
       "movimientos": [
         "flex_cadera",
@@ -4103,9 +4103,9 @@
         "Bisagra lumbar"
       ],
       "sustitutos": [
+        "sc_swan",
         "mat_swan_neck_roll",
-        "chair_swan_front",
-        "sc_swan"
+        "chair_swan_front"
       ],
       "movimientos": [
         "ext_tronco",
@@ -4151,9 +4151,9 @@
         "Tirar del cuello"
       ],
       "sustitutos": [
-        "ref_mermaid",
         "ref_short_box_side",
-        "mat_mermaid"
+        "mat_mermaid",
+        "ref_mermaid"
       ],
       "movimientos": [
         "incl_tronco"
@@ -4803,9 +4803,9 @@
         "Hundir los hombros"
       ],
       "sustitutos": [
+        "ref_short_spine",
         "ref_elephant",
-        "chair_hamstring3",
-        "ref_short_spine"
+        "chair_hamstring3"
       ],
       "movimientos": [
         "flex_cadera",
@@ -5089,8 +5089,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "mat_roll_up",
-        "mat_open_leg_rocker_prep",
-        "mat_rolling_ball"
+        "mat_rolling_ball",
+        "mat_open_leg_rocker_prep"
       ]
     },
     {
@@ -5276,9 +5276,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
+        "mat_rollover",
         "mat_spine_stretch",
-        "cad_roll_back",
-        "mat_rollover"
+        "cad_roll_back"
       ]
     },
     {
@@ -5338,9 +5338,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
+        "mat_control_balance",
         "mat_spine_stretch",
-        "cad_roll_back",
-        "mat_control_balance"
+        "cad_roll_back"
       ]
     },
     {
@@ -5463,9 +5463,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
-        "mat_teaser_prep",
         "mat_rolling_ball",
-        "mat_open_leg_rocker"
+        "mat_open_leg_rocker",
+        "mat_teaser_prep"
       ]
     },
     {
@@ -5925,8 +5925,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "mat_control_balance",
-        "mat_spine_stretch",
-        "mat_rest_position"
+        "mat_rest_position",
+        "mat_spine_stretch"
       ]
     },
     {
@@ -6265,9 +6265,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
+        "fund_arcos_femur",
         "fund_liberar_cadera",
-        "fund_respiracion",
-        "fund_arcos_femur"
+        "fund_respiracion"
       ]
     },
     {
@@ -6731,8 +6731,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "fund_clam",
-        "mat_side_up_down",
-        "mat_side_kick"
+        "mat_side_kick",
+        "mat_side_up_down"
       ]
     },
     {
@@ -7192,8 +7192,8 @@
       "fisica": "rulo",
       "sustitutos": [
         "acc_banda_extension_toracica",
-        "fund_respiracion",
-        "fund_arcos_femur"
+        "fund_arcos_femur",
+        "fund_respiracion"
       ]
     },
     {
@@ -8100,8 +8100,8 @@
       "fisica": "correas",
       "sustitutos": [
         "cad_arm_springs",
-        "ref_rowing",
-        "ref_bridging"
+        "ref_bridging",
+        "ref_rowing"
       ]
     },
     {
@@ -8502,8 +8502,8 @@
       "fisica": "carro_inestable",
       "sustitutos": [
         "ref_short_box_side",
-        "bar_side_sit_ups",
-        "ref_mermaid"
+        "ref_mermaid",
+        "bar_side_sit_ups"
       ]
     },
     {
@@ -8832,8 +8832,8 @@
       "fisica": "pedal",
       "sustitutos": [
         "ref_up_stretch",
-        "fund_hover",
-        "mat_leg_pull_front"
+        "mat_leg_pull_front",
+        "fund_hover"
       ]
     },
     {
@@ -9250,6 +9250,4972 @@
         "mat_rolling_ball",
         "mat_open_leg_rocker"
       ]
+    },
+    {
+      "id": "ref_footwork_v",
+      "nombre": "Footwork en V (dedos, talones juntos)",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "10 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 3
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja el carro alargando las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve controlando el muelle"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "aductores",
+        "tríceps sural",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90,
+        "pie": "dedos"
+      },
+      "variantes": [],
+      "claves": [
+        "Talones juntos y rodillas sobre los dedos",
+        "Empuja desde los isquios sin perder el neutro"
+      ],
+      "errores": [
+        "Bloquear las rodillas al final",
+        "Separar los talones al empujar"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "rot_ext_cadera"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_footwork_segunda",
+        "ref_footwork",
+        "chair_footwork_v"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_footwork_segunda",
+      "nombre": "Footwork en segunda posición (piernas abiertas)",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "10 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 3
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja alargando las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve sin cerrar las rodillas"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "aductores",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas en la dirección de los dedos",
+        "Sacro pesado sobre el carro"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Despegar el sacro al volver"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "rot_ext_cadera"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_footwork_v",
+        "ref_footwork",
+        "chair_footwork_v"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_heel_raises",
+      "nombre": "Elevaciones de talones en la barra (calf raises)",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "12 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 3
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube los talones"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájalos por debajo de la barra"
+        }
+      ],
+      "enfoque": [
+        "tríceps sural",
+        "musculatura intrínseca del pie"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "carga_tobillo",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Piernas estiradas sin bloquear",
+        "Sube sobre el primer y el segundo dedo"
+      ],
+      "errores": [
+        "Talones que se abren hacia fuera",
+        "Doblar las rodillas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_plantar"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_footwork",
+        "ref_footwork_v",
+        "ref_running"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_pelvic_curl",
+      "nombre": "Pelvic curl con pies en la barra",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "despega la pelvis vértebra a vértebra"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén arriba"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja articulando"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "movilidad segmentaria"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "El carro no se mueve",
+        "Sube hasta la línea hombros-caderas-rodillas"
+      ],
+      "errores": [
+        "Empujar el carro con los pies",
+        "Arquear la lumbar arriba"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_footwork",
+        "ref_footwork_v",
+        "ref_footwork_segunda"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_arm_arcs",
+      "nombre": "Arcos de brazos en supino con correas",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "sube los brazos hasta el techo"
+        },
+        {
+          "fase": "exhala",
+          "accion": "bájalos hasta la cadera"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "trapecio inferior",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "respiracion",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "angulo_hombro_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Costillas cerradas al subir",
+        "Brazos largos sin bloquear los codos"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Hombros hacia las orejas"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_hombro",
+        "depr_escapula",
+        "estab_lumbar"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "fund_arcos_femur",
+        "fund_respiracion",
+        "fund_liberar_cadera"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_cat_kneeling",
+      "nombre": "Gato arrodillado en el carro",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "arrodillado",
+      "dosis": "5 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "redondea empujando el carro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve alargando"
+        }
+      ],
+      "enfoque": [
+        "movilidad segmentaria",
+        "serrato",
+        "transverso"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "flexion_espinal",
+        "extension_espinal"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos en la barra y rodillas sobre el carro",
+        "Del coxis a la cabeza"
+      ],
+      "errores": [
+        "Hundirse entre las escápulas",
+        "Mover solo la zona lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco",
+        "ext_tronco",
+        "protr_escapula"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "chair_seated_cat",
+        "chair_standing_cat",
+        "chair_kneeling_plank"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_spine_twist_seated",
+      "nombre": "Torsión sentado en el carro",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "3 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "gira en dos impulsos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve al centro creciendo"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "multífidos"
+      ],
+      "tags": [
+        "rotacion_espinal",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Crece antes de girar",
+        "Pelvis quieta y los dos isquiones apoyados"
+      ],
+      "errores": [
+        "Inclinarse hacia atrás",
+        "Girar solo con los brazos"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "rot_tronco",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "chair_seated_rotation",
+        "mat_spine_twist",
+        "fund_costal_oposicion"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_bridge_march",
+      "nombre": "Puente con pies en la barra y marcha",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "6 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "levanta un pie de la barra"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a apoyarlo"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "glúteo medio",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pelvis nivelada como una bandeja",
+        "El carro no se mueve"
+      ],
+      "errores": [
+        "Caer hacia el lado del pie que sube",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "flex_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_footwork_unipodal",
+        "ref_footwork_v",
+        "ref_footwork_segunda"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_hundred_prep",
+      "nombre": "Hundred preparatorio con correas (mesa)",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "5–10 series",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "cinco bombeos de brazos"
+        },
+        {
+          "fase": "exhala",
+          "accion": "cinco bombeos de brazos"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "hundred_prep_cabeza",
+          "descripcion": "Cabeza apoyada y solo bombeo de brazos",
+          "elimina_tags": [
+            "cabeza_elevada",
+            "flexion_espinal_cargada"
+          ]
+        }
+      ],
+      "claves": [
+        "Piernas en mesa y lumbar en contacto",
+        "El bombeo nace en la escápula"
+      ],
+      "errores": [
+        "Tensión en el cuello",
+        "Abombar el abdomen"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco",
+        "ext_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "mat_open_leg_rocker_prep",
+        "cad_roll_down",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_chest_lift_straps",
+      "nombre": "Chest lift con correas",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube cabeza y pecho bajando las correas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "chest_lift_cabeza",
+          "descripcion": "Solo bajar las correas con la cabeza apoyada",
+          "elimina_tags": [
+            "cabeza_elevada",
+            "flexion_espinal_cargada"
+          ]
+        }
+      ],
+      "claves": [
+        "Barbilla suave hacia el pecho",
+        "Costillas hacia la pelvis"
+      ],
+      "errores": [
+        "Tirar del cuello",
+        "Subir con impulso"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco",
+        "ext_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "mat_open_leg_rocker_prep",
+        "cad_roll_down",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_oblique_curl",
+      "nombre": "Curl oblicuo con correas",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "5 por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube y gira hacia un lado"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve al centro"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "recto abdominal"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada",
+        "flexion_rotacion",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rotan las costillas, la pelvis no",
+        "Las dos correas bajan a la vez"
+      ],
+      "errores": [
+        "Tirar con un solo brazo",
+        "Bajar la cabeza entre repeticiones"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco",
+        "rot_tronco",
+        "ext_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_hundred_prep",
+        "ref_chest_lift_straps",
+        "acc_fitball_curl"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_dead_bug_straps",
+      "nombre": "Dead bug con correas",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "alarga brazo y pierna contrarios"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a mesa"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "recto abdominal"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "dead_bug_straps_bajo",
+          "descripcion": "Brazo solo hasta la vertical",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Lumbar en contacto todo el tiempo",
+        "Brazo y pierna llegan a la vez"
+      ],
+      "errores": [
+        "Arquear la lumbar al alargar",
+        "Mover la pelvis"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "flex_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "mat_toe_taps",
+        "ref_arm_arcs",
+        "ref_bridge_march"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_teaser_prep",
+      "nombre": "Teaser preparatorio (pies en la barra, correas en las manos)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "5 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rueda hasta sentado en C"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja articulando"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "flexion_espinal_cargada",
+        "cabeza_elevada",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies en la barra y rodillas dobladas",
+        "La correa acompaña, no tira"
+      ],
+      "errores": [
+        "Subir con impulso",
+        "Despegar los pies de la barra"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "chair_push_down",
+        "ref_short_box_round",
+        "ref_stomach_massage"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_overhead",
+      "nombre": "Overhead (rollover con correas)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "3–4 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara con brazos y piernas largos"
+        },
+        {
+          "fase": "exhala",
+          "accion": "lleva las piernas por encima de la cabeza"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja articulando"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "isquiotibiales (alargamiento)"
+      ],
+      "tags": [
+        "supino",
+        "inversion",
+        "flexion_espinal_cargada",
+        "flexion_cadera_profunda",
+        "palanca_larga_piernas",
+        "presion_intraabdominal_alta",
+        "rodar_columna"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "El peso va a las escápulas, nunca al cuello",
+        "Baja vértebra a vértebra"
+      ],
+      "errores": [
+        "Apoyar el peso en la cabeza",
+        "Lanzar las piernas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_cadera",
+        "flex_tronco",
+        "ext_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_teaser_prep",
+        "ref_teaser_straps",
+        "ref_hundred"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_straps_scissors",
+      "nombre": "Tijeras en correas (scissors)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "separa las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "júntalas"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales",
+        "glúteo mayor",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "palanca_larga_piernas",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "straps_scissors_altas",
+          "descripcion": "Piernas siempre por encima de 60°",
+          "elimina_tags": [
+            "palanca_larga_piernas"
+          ]
+        }
+      ],
+      "claves": [
+        "Sacro pesado sobre el carro",
+        "Las dos piernas se separan por igual"
+      ],
+      "errores": [
+        "Despegar la pelvis",
+        "Bajar demasiado las piernas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_cadera",
+        "ext_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_bridge_march",
+        "mat_shoulder_bridge_kick",
+        "ref_single_bridge"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_short_box_tree",
+      "nombre": "Short Box: tree (árbol)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "3 por pierna",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "camina con las manos por la pierna y rueda atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "extensores",
+        "isquiotibiales (alargamiento)"
+      ],
+      "tags": [
+        "flexion_espinal_cargada",
+        "extension_espinal",
+        "flexion_cadera_profunda",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pie de abajo en la correa de seguridad",
+        "La pierna de arriba se queda quieta"
+      ],
+      "errores": [
+        "Tirar de la pierna para subir",
+        "Perder la línea de la pelvis"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "ext_tronco",
+        "flex_cadera"
+      ],
+      "fisica": "caja",
+      "sustitutos": [
+        "chair_standing_cat",
+        "chair_seated_cat",
+        "ref_dead_bug_straps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_stomach_flat",
+      "nombre": "Stomach massage: manos atrás (espalda plana)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja el carro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "extensores",
+        "transverso"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "carga_tobillo",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90,
+        "pie": "dedos"
+      },
+      "variantes": [],
+      "claves": [
+        "Manos atrás en el carro y pecho abierto",
+        "Espalda larga, sin hundir la lumbar"
+      ],
+      "errores": [
+        "Hundirse en las muñecas",
+        "Redondear la espalda"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_short_box_flat",
+        "ref_footwork",
+        "ref_footwork_v"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_stomach_reach",
+      "nombre": "Stomach massage: brazos arriba (reach)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "6 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja con los brazos hacia el techo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "extensores",
+        "transverso",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "carga_tobillo",
+        "flexion_cadera_profunda",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90,
+        "pie": "dedos"
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos junto a las orejas sin elevar los hombros",
+        "Columna vertical"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Hombros arriba"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "flex_hombro"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_stomach_flat",
+        "ref_short_box_flat",
+        "ref_footwork"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_stomach_twist",
+      "nombre": "Stomach massage: twist (con rotación)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "3 por lado",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja y gira el pecho"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve al centro"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuádriceps",
+        "extensores"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "carga_tobillo",
+        "flexion_cadera_profunda",
+        "rotacion_espinal",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90,
+        "pie": "dedos"
+      },
+      "variantes": [],
+      "claves": [
+        "Gira el pecho, la pelvis no se mueve",
+        "Crece mientras giras"
+      ],
+      "errores": [
+        "Inclinarse hacia el lado",
+        "Perder altura"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "rot_tronco",
+        "flex_plantar"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_short_box_twist",
+        "chair_seated_oblique",
+        "mat_spine_twist"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_knee_stretch_flat",
+      "nombre": "Knee stretch con espalda plana",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "arrodillado",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja el carro con las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "transverso",
+        "serrato"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "escapula_estabilidad",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Espalda larga como una mesa",
+        "Solo se mueve la cadera"
+      ],
+      "errores": [
+        "Arquear la lumbar al empujar",
+        "Hundirse en los hombros"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_cadera",
+        "estab_lumbar",
+        "protr_escapula"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "fund_hover",
+        "ref_short_box_flat",
+        "ref_stomach_flat"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_knees_off",
+      "nombre": "Knee stretch con rodillas despegadas (knees off)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "6 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja el carro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "recto abdominal",
+        "serrato",
+        "cuádriceps"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "presion_intraabdominal_alta",
+        "escapula_estabilidad",
+        "flexion_espinal",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas a un palmo del carro",
+        "La espalda no cambia de forma"
+      ],
+      "errores": [
+        "Subir la pelvis",
+        "Escápulas aladas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_cadera",
+        "flex_cadera",
+        "protr_escapula",
+        "estab_lumbar"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_knee_stretch",
+        "ref_stomach_massage",
+        "chair_push_down"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_pike",
+      "nombre": "Pike en el Reformer (manos en la plataforma)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "5 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube la pelvis al techo trayendo el carro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja a plancha"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "recto abdominal",
+        "serrato",
+        "tríceps"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta",
+        "inversion",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Hombros encima de las manos",
+        "Piernas largas"
+      ],
+      "errores": [
+        "Empujar los hombros hacia atrás",
+        "Doblar las rodillas"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "protr_escapula",
+        "estab_lumbar"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_mountain_climber",
+        "mat_leg_pull_front",
+        "chair_plank_pedal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_mountain_climber",
+      "nombre": "Mountain climber en el carro",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva una rodilla al pecho deslizando el carro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "flexores de cadera",
+        "serrato"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "escapula_estabilidad",
+        "asimetrico",
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos en la plataforma y pies en el carro",
+        "La pelvis a la altura de los hombros"
+      ],
+      "errores": [
+        "Subir la pelvis",
+        "Hundir la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "estab_lumbar",
+        "protr_escapula"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_knee_stretch_flat",
+        "chair_kneeling_plank",
+        "ref_dead_bug_straps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_side_plank",
+      "nombre": "Plancha lateral con pie en el carro",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "3 × 15 s por lado",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "mantén alargando"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "glúteo medio",
+        "serrato"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "asimetrico",
+        "gluteo_medio",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "side_plank_rodilla",
+          "descripcion": "Con la rodilla de abajo apoyada",
+          "elimina_tags": [
+            "apoyo_manos_carga_alta"
+          ],
+          "anade_tags": [
+            "apoyo_manos_carga_parcial",
+            "rodillas_apoyo"
+          ]
+        }
+      ],
+      "claves": [
+        "Mano bajo el hombro",
+        "Caderas altas y en línea"
+      ],
+      "errores": [
+        "Hundir la cadera",
+        "Rotar el tronco"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "estab_lateral",
+        "abd_cadera"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "fund_plancha_lateral",
+        "sc_side_kick",
+        "ref_side_lying_abduction"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_horseback",
+      "nombre": "Horseback (a caballo sobre la caja)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "4 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "redondea y despega la pelvis"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "aductores",
+        "recto abdominal"
+      ],
+      "tags": [
+        "flexion_espinal_cargada",
+        "aduccion_cadera",
+        "presion_intraabdominal_alta"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Las piernas abrazan la caja",
+        "La pelvis sube desde el abdomen"
+      ],
+      "errores": [
+        "Tirar con los brazos",
+        "Bloquear la respiración"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "add_cadera",
+        "depr_escapula"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_short_box_round",
+        "chair_push_down",
+        "chair_push_down_one_arm"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_triceps_supine",
+      "nombre": "Tríceps en supino con correas",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira los codos bajando las correas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "tríceps",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codos quietos junto a los costados",
+        "Escápulas abajo"
+      ],
+      "errores": [
+        "Mover los hombros",
+        "Abrir los codos"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_codo"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_arms_supine",
+        "ref_rowing",
+        "ref_standing_row"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_arm_circles_supine",
+      "nombre": "Círculos de brazos en supino",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "5 por sentido",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "sube los brazos"
+        },
+        {
+          "fase": "exhala",
+          "accion": "abre y baja en círculo"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "deltoides",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "overhead",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "arm_circles_pequenos",
+          "descripcion": "Círculos pequeños por debajo de la vertical",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Las costillas no se abren",
+        "El círculo cabe en la vista"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Llevar los brazos detrás de las orejas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_hombro",
+        "abd_hombro",
+        "ext_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_arms_supine",
+        "ref_arm_arcs",
+        "ref_triceps_supine"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_biceps_seated",
+      "nombre": "Bíceps sentado de frente a las correas",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "flexiona los codos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "estíralos controlando"
+        }
+      ],
+      "enfoque": [
+        "bíceps",
+        "estabilidad del hombro"
+      ],
+      "tags": [
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codos fijos a la altura de los hombros",
+        "Sentado sobre los isquiones"
+      ],
+      "errores": [
+        "Echarse hacia atrás",
+        "Subir los hombros"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_codo"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_rowing",
+        "ref_hug_tree",
+        "ref_rot_ext_shoulder"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_hug_tree",
+      "nombre": "Hug a tree (abrazo) sentado de espaldas",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "cierra los brazos como abrazando un árbol"
+        },
+        {
+          "fase": "inhala",
+          "accion": "abre"
+        }
+      ],
+      "enfoque": [
+        "pectoral mayor",
+        "serrato",
+        "deltoides"
+      ],
+      "tags": [
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "angulo_hombro_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Codos un poco doblados y fijos",
+        "Crece al cerrar"
+      ],
+      "errores": [
+        "Echarse hacia delante",
+        "Hombros a las orejas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "add_hombro_h",
+        "protr_escapula"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_rot_int_shoulder",
+        "acc_aro_press",
+        "chair_triceps_press"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_salute",
+      "nombre": "Salute (saludo) sentado de espaldas",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "6 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira los brazos hacia delante y arriba"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a la frente"
+        }
+      ],
+      "enfoque": [
+        "tríceps",
+        "deltoides",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Las manos salen desde la frente",
+        "Columna vertical"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Encoger los hombros"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_codo",
+        "flex_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_triceps_supine",
+        "ref_rowing",
+        "ref_hug_tree"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_shaving",
+      "nombre": "Shaving (afeitado) sentado",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "6 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira los brazos por encima de la cabeza"
+        },
+        {
+          "fase": "inhala",
+          "accion": "dobla los codos detrás de la nuca"
+        }
+      ],
+      "enfoque": [
+        "tríceps",
+        "deltoides",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codos abiertos",
+        "Cabeza un poco adelantada"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Empujar la cabeza hacia delante"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_codo",
+        "flex_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_triceps_supine",
+        "ref_rowing",
+        "ref_hug_tree"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_standing_row",
+      "nombre": "Remo de pie con correas",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "tira llevando los codos atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "romboides",
+        "trapecio medio",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas suaves y pelvis neutra",
+        "Las escápulas se mueven antes que las manos"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Subir los hombros"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "retr_escapula",
+        "ext_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "acc_banda_remo",
+        "ref_rowing",
+        "ref_arms_supine"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_rot_ext_shoulder",
+      "nombre": "Rotación externa de hombro con correa",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "8 por lado",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rota el antebrazo hacia fuera"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "infraespinoso",
+        "redondo menor"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codo pegado al costado con una toalla",
+        "El antebrazo se abre como una puerta"
+      ],
+      "errores": [
+        "Separar el codo del cuerpo",
+        "Girar el tronco"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "rot_ext_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "acc_banda_rot_ext",
+        "ref_rot_int_shoulder",
+        "ref_rowing"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_rot_int_shoulder",
+      "nombre": "Rotación interna de hombro con correa",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "8 por lado",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rota el antebrazo hacia dentro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "subescapular",
+        "pectoral mayor"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codo pegado al costado",
+        "Movimiento lento y sin dolor"
+      ],
+      "errores": [
+        "Separar el codo",
+        "Encoger el hombro"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "rot_int_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_hug_tree",
+        "ref_rot_ext_shoulder",
+        "acc_aro_press"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_kneeling_side_arm",
+      "nombre": "Brazo lateral arrodillado (side arm)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "arrodillado",
+      "dosis": "6 por lado",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube el brazo hacia el lado"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "deltoides",
+        "oblicuos",
+        "serrato"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "asimetrico",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "angulo_hombro_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Arrodillado de lado al aparato",
+        "El tronco no se inclina"
+      ],
+      "errores": [
+        "Inclinarse hacia la correa",
+        "Subir el hombro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "abd_hombro",
+        "estab_lateral"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "fund_plancha_lateral",
+        "ref_hug_tree",
+        "sc_side_kick"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_arm_circles_kneeling",
+      "nombre": "Círculos de brazos arrodillado",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "arrodillado",
+      "dosis": "5 por sentido",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "sube los brazos"
+        },
+        {
+          "fase": "exhala",
+          "accion": "abre y baja en círculo"
+        }
+      ],
+      "enfoque": [
+        "deltoides",
+        "trapecio inferior",
+        "transverso"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "overhead",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas bajo las caderas y glúteo activo",
+        "Las costillas no se abren"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Hombros arriba"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_hombro",
+        "abd_hombro",
+        "ext_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_arm_circles_supine",
+        "ref_kneeling_arms",
+        "ref_salute"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_side_lying_adduction",
+      "nombre": "Aducción en decúbito lateral con correa",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja la pierna hacia la otra"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "transverso"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "aduccion_cadera",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Cabeza apoyada en el brazo",
+        "Cadera encima de cadera"
+      ],
+      "errores": [
+        "Rodar la pelvis hacia atrás",
+        "Bajar más allá de la otra pierna"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "add_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "mat_inner_thigh",
+        "cad_side_leg_springs",
+        "ref_side_splits"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_side_lying_abduction",
+      "nombre": "Abducción en decúbito lateral con correa",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube la pierna"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja controlando"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "glúteo menor"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pierna un poco por detrás de la línea del cuerpo",
+        "Cintura despegada del carro"
+      ],
+      "errores": [
+        "Llevar la pierna hacia delante",
+        "Rodar la pelvis"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "abd_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "fund_clam",
+        "ref_side_footwork",
+        "ref_side_lying_clam"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_side_lying_clam",
+      "nombre": "Almeja con correa (clam)",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "10 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "abre la rodilla"
+        },
+        {
+          "fase": "inhala",
+          "accion": "cierra"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "rotadores externos"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies juntos y pelvis quieta",
+        "Abre solo hasta donde la pelvis no rueda"
+      ],
+      "errores": [
+        "Rodar la pelvis hacia atrás",
+        "Despegar los pies"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "rot_ext_cadera",
+        "abd_cadera"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "mat_side_up_down",
+        "fund_clam",
+        "ref_side_footwork"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_skating",
+      "nombre": "Skating (patinador de pie)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie_unipodal",
+      "dosis": "8 por lado",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja el carro hacia el lado"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "aductores",
+        "cuádriceps"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "cadena_cerrada_mmii",
+        "gluteo_medio",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 30
+      },
+      "variantes": [],
+      "claves": [
+        "Un pie en la plataforma y otro en el carro",
+        "Pelvis nivelada"
+      ],
+      "errores": [
+        "Inclinar el tronco",
+        "Rodilla hacia dentro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "abd_cadera",
+        "ext_rodilla",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "chair_lateral_lunge",
+        "ref_footwork_unipodal",
+        "ref_side_splits"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_reverse_lunge",
+      "nombre": "Zancada atrás en el Reformer",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "desliza el pie de atrás con el carro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve empujando con la pierna de delante"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "monopodal_carga"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "reverse_lunge_corta",
+          "descripcion": "Recorrido corto, rodilla de delante ≤60°",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Rodilla de delante sobre el tobillo",
+        "Tronco vertical"
+      ],
+      "errores": [
+        "Rodilla hacia dentro",
+        "Apoyar el peso en el pie del carro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_footwork_unipodal",
+        "ref_side_footwork",
+        "ref_squat"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_squat",
+      "nombre": "Sentadilla de pie en el Reformer",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "10 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja separando el carro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube juntando"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "aductores",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "squat_corta",
+          "descripcion": "Bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Un pie en la plataforma y otro en el carro",
+        "Peso repartido entre los dos pies"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Redondear la espalda"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "add_cadera"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "fund_sentadilla_pared",
+        "ref_footwork_unipodal",
+        "ref_side_footwork"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_arabesque",
+      "nombre": "Extensión de cadera de pie (arabesque)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie_unipodal",
+      "dosis": "8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja el carro atrás con el pie"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "glúteo medio"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "cadena_cerrada_mmii",
+        "gluteo_medio",
+        "asimetrico",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos en la barra",
+        "Pelvis cuadrada"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Rotar la pelvis"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_single_bridge",
+        "fund_puente_unipodal",
+        "ref_footwork_unipodal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_single_bridge",
+      "nombre": "Puente a una pierna en la barra",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "6 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja el carro con un pie"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "glúteo medio"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_reformer",
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Pelvis nivelada arriba",
+        "La otra pierna en mesa"
+      ],
+      "errores": [
+        "Caer hacia un lado",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "ext_rodilla",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_footwork_unipodal",
+        "fund_puente_unipodal",
+        "ref_side_footwork"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_hamstring_curl",
+      "nombre": "Curl de isquios en prono sobre la caja",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "prono_long_box",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "flexiona las rodillas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "estíralas controlando"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "prono"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pubis apoyado en la caja",
+        "Rodillas juntas"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Despegar la pelvis"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_rodilla",
+        "estab_lumbar"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "acc_fitball_puente",
+        "ref_bridging",
+        "ref_single_bridge"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_box_t",
+      "nombre": "T en la caja larga (brazos en cruz)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "prono_long_box",
+      "dosis": "6 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "abre los brazos en cruz y eleva el pecho"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "romboides",
+        "trapecio medio",
+        "extensores torácicos"
+      ],
+      "tags": [
+        "prono",
+        "extension_espinal",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Extensión pequeña desde la zona dorsal",
+        "Cuello largo"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Subir los hombros"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "abd_hombro_h",
+        "retr_escapula",
+        "ext_tronco"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "sc_apertura",
+        "acc_foam_toracico",
+        "ref_standing_row"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_control_back",
+      "nombre": "Control back (plancha supina en el carro)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "plancha",
+      "dosis": "4 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "eleva la pelvis a plancha supina"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "deltoides posterior",
+        "tríceps"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos detrás con los dedos hacia los pies",
+        "Pecho abierto"
+      ],
+      "errores": [
+        "Hundir la pelvis",
+        "Hombros hacia delante"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_cadera",
+        "ext_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_bridging",
+        "ref_single_bridge",
+        "mat_shoulder_bridge"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_long_back_stretch",
+      "nombre": "Long back stretch (fondos con el carro)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "plancha",
+      "dosis": "4 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja la pelvis doblando los codos"
+        },
+        {
+          "fase": "exhala",
+          "accion": "empuja y sube"
+        }
+      ],
+      "enfoque": [
+        "tríceps",
+        "pectoral mayor",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codos hacia atrás, no hacia fuera",
+        "Hombros lejos de las orejas"
+      ],
+      "errores": [
+        "Hundirse en los hombros",
+        "Bajar demasiado"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_hombro",
+        "ext_codo",
+        "flex_codo",
+        "ext_cadera"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_arms_supine",
+        "ref_triceps_supine",
+        "ref_bridging"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_hip_flexor_kneeling",
+      "nombre": "Estiramiento de psoas arrodillado en el carro",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "arrodillado",
+      "dosis": "3 por lado",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "desliza el carro atrás con la rodilla"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "psoas (alargamiento)",
+        "cuádriceps (alargamiento)",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodilla de atrás sobre el carro con una almohadilla",
+        "Pelvis en retroversión suave"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Rodilla de delante por delante del pie"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_lunge",
+        "ref_footwork_unipodal",
+        "ref_bridge_march"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_hamstring_stretch",
+      "nombre": "Estiramiento de isquios de pie con el carro",
+      "equipo": "reformer",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "de_pie_unipodal",
+      "dosis": "3 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "desliza el carro alargando la pierna"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales (alargamiento)",
+        "aductores"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "asimetrico",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pie de apoyo en la plataforma y talón del otro en el carro",
+        "Espalda larga"
+      ],
+      "errores": [
+        "Redondear la espalda",
+        "Bloquear la rodilla de apoyo"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "bar_estiramientos",
+        "ref_bridge_march",
+        "ref_footwork_unipodal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_mermaid_twist",
+      "nombre": "Mermaid con rotación",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "3 por lado",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina empujando el carro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "gira hacia la barra"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "inclinacion_lateral",
+        "rotacion_espinal",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Los dos isquiones apoyados",
+        "Crece antes de girar"
+      ],
+      "errores": [
+        "Hundir el costado",
+        "Girar desde la lumbar"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "incl_tronco",
+        "rot_tronco"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "mat_spine_twist",
+        "chair_spine_twist",
+        "ref_short_box_twist"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_rowing_sternum",
+      "nombre": "Rowing: into the sternum",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "4 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva los puños al esternón y redondea"
+        },
+        {
+          "fase": "inhala",
+          "accion": "estira los brazos al techo"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja en círculo"
+        }
+      ],
+      "enfoque": [
+        "trapecio inferior",
+        "extensores",
+        "isquiotibiales (alargamiento)"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "overhead",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Sentado de espaldas a la barra",
+        "La espalda se alarga antes de subir los brazos"
+      ],
+      "errores": [
+        "Hombros a las orejas",
+        "Echarse hacia atrás"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "ext_tronco",
+        "flex_hombro"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_rowing_90",
+        "ref_elephant",
+        "mat_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_rowing_90",
+      "nombre": "Rowing: 90 grados",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "4 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "redondea hacia delante con los brazos a 90°"
+        },
+        {
+          "fase": "inhala",
+          "accion": "abre los brazos y crece"
+        }
+      ],
+      "enfoque": [
+        "trapecio inferior",
+        "romboides",
+        "extensores"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "angulo_hombro_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Sentado de espaldas a la barra",
+        "Los brazos se abren a la altura de los hombros"
+      ],
+      "errores": [
+        "Echarse hacia atrás",
+        "Subir los hombros"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "abd_hombro_h",
+        "retr_escapula"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_elephant",
+        "mat_spine_stretch",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_box_swimming",
+      "nombre": "Swimming en la caja larga",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "prono_long_box",
+      "dosis": "20 tiempos",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "alterna brazos y piernas cinco tiempos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "cinco tiempos"
+        }
+      ],
+      "enfoque": [
+        "extensores",
+        "glúteo mayor",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "prono",
+        "extension_espinal",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "box_swimming_piernas",
+          "descripcion": "Solo piernas, brazos apoyados",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Alarga antes de subir",
+        "Pubis apoyado"
+      ],
+      "errores": [
+        "Comprimir la lumbar",
+        "Hombros a las orejas"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_tronco",
+        "ext_cadera",
+        "flex_hombro"
+      ],
+      "fisica": "caja",
+      "sustitutos": [
+        "ref_down_stretch",
+        "ref_swan",
+        "chair_swan_floor"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_box_breaststroke",
+      "nombre": "Breaststroke en la caja larga",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "integracion",
+      "posicion": "prono_long_box",
+      "dosis": "5 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira los brazos delante y eleva el pecho"
+        },
+        {
+          "fase": "inhala",
+          "accion": "abre en círculo y vuelve"
+        }
+      ],
+      "enfoque": [
+        "extensores torácicos",
+        "trapecio inferior",
+        "tríceps"
+      ],
+      "tags": [
+        "prono",
+        "extension_espinal",
+        "overhead",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Extensión desde la zona dorsal",
+        "Cuello largo"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Hombros a las orejas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_tronco",
+        "flex_hombro",
+        "ext_codo"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "ref_swan",
+        "chair_swan_front",
+        "ref_pulling_straps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_footwork_heels",
+      "nombre": "Footwork sentado en talones",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "10 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal estirando las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube controlando"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": "pedal_silla",
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Sentado en el borde con la columna vertical",
+        "Rodillas sobre el segundo dedo"
+      ],
+      "errores": [
+        "Echarse hacia atrás al empujar",
+        "Dejar que el pedal suba de golpe"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_footwork_v",
+        "ref_footwork",
+        "ref_footwork_v"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_footwork_v",
+      "nombre": "Footwork sentado en V (dedos)",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "10 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal con los talones juntos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube controlando"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "aductores",
+        "tríceps sural"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": "pedal_silla",
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Talones juntos y dedos separados",
+        "El tronco crece mientras el pedal baja"
+      ],
+      "errores": [
+        "Separar los talones",
+        "Hundir el pecho"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "rot_ext_cadera"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "ref_footwork_v",
+        "ref_footwork",
+        "chair_seated_pumping"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_calf_press",
+      "nombre": "Elevaciones de talón con el pedal (calf press)",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "12 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja el pedal con el antepié"
+        },
+        {
+          "fase": "inhala",
+          "accion": "deja subir los talones"
+        }
+      ],
+      "enfoque": [
+        "tríceps sural",
+        "musculatura intrínseca del pie"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas quietas",
+        "Empuja con el primer y el segundo dedo"
+      ],
+      "errores": [
+        "Dejar que el tobillo caiga hacia fuera",
+        "Mover las rodillas"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_plantar"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_footwork_v",
+        "ref_heel_raises",
+        "ref_footwork"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_seated_cat",
+      "nombre": "Gato sentado con manos en el pedal",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "5 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "redondea bajando el pedal"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve alargando"
+        }
+      ],
+      "enfoque": [
+        "movilidad segmentaria",
+        "serrato",
+        "transverso"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "extension_espinal",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Sentado en el suelo o en un banco frente a la Silla",
+        "El pedal baja porque la columna se curva"
+      ],
+      "errores": [
+        "Empujar solo con los brazos",
+        "Encoger los hombros"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco",
+        "ext_tronco",
+        "depr_escapula"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_triceps_press",
+        "ref_arm_arcs",
+        "chair_footwork_heels"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_seated_side_stretch",
+      "nombre": "Estiramiento lateral sentado con mano en el pedal",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "3 por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina bajando el pedal"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve creciendo"
+        }
+      ],
+      "enfoque": [
+        "cuadrado lumbar",
+        "oblicuos",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "inclinacion_lateral",
+        "asimetrico",
+        "apoyo_manos_carga_parcial",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "side_stretch_brazo_bajo",
+          "descripcion": "Brazo de arriba en la cintura",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Los dos isquiones apoyados",
+        "El brazo de arriba alarga el costado"
+      ],
+      "errores": [
+        "Hundir el costado de abajo",
+        "Girar el pecho"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "incl_tronco"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_mermaid",
+        "ref_mermaid",
+        "mat_mermaid"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_seated_rotation",
+      "nombre": "Torsión sentado con mano en el pedal",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "3 por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "gira bajando el pedal"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "multífidos"
+      ],
+      "tags": [
+        "rotacion_espinal",
+        "asimetrico",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Crece antes de girar",
+        "La pelvis no se mueve"
+      ],
+      "errores": [
+        "Inclinarse hacia el pedal",
+        "Encoger el hombro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "rot_tronco",
+        "depr_escapula"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "ref_spine_twist_seated",
+        "mat_spine_twist",
+        "chair_spine_twist"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_push_down",
+      "nombre": "Push down (de pie, dos brazos)",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "de_pie",
+      "dosis": "5 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "redondea y baja el pedal con las manos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve alargando"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "apoyo_manos_carga_parcial",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "De pie detrás de la Silla, manos en el pedal",
+        "La C nace en el abdomen"
+      ],
+      "errores": [
+        "Empujar solo con los brazos",
+        "Bloquear las rodillas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "depr_escapula",
+        "flex_cadera"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_hamstring3",
+        "chair_spine_stretch",
+        "cad_roll_down"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_push_down_one_arm",
+      "nombre": "Push down a un brazo",
+      "equipo": "silla",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "de_pie",
+      "dosis": "3 por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "redondea y baja el pedal con una mano"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "transverso",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "apoyo_manos_carga_parcial",
+        "flexion_cadera_profunda",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pelvis cuadrada aunque empuje una sola mano",
+        "Hombro lejos de la oreja"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Hundir el hombro de apoyo"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "depr_escapula",
+        "flex_cadera"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_push_down",
+        "chair_hamstring3",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_kneeling_plank",
+      "nombre": "Plancha arrodillado con manos en el pedal",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "arrodillado",
+      "dosis": "3 × 20 s",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "mantén el pedal a media altura"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "serrato",
+        "tríceps"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas en el suelo y manos sobre el pedal",
+        "Hombros encima de las manos"
+      ],
+      "errores": [
+        "Hundirse entre las escápulas",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "protr_escapula",
+        "estab_lumbar"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_triceps_press",
+        "mat_toe_taps",
+        "ref_arm_arcs"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_plank_pedal",
+      "nombre": "Plancha con manos en el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "3 × 20 s",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "mantén el pedal quieto"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "serrato",
+        "tríceps",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "escapula_estabilidad",
+        "presion_intraabdominal_alta"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "plank_pedal_rodillas",
+          "descripcion": "Rodillas apoyadas en el suelo",
+          "elimina_tags": [
+            "apoyo_manos_carga_alta",
+            "presion_intraabdominal_alta"
+          ],
+          "anade_tags": [
+            "apoyo_manos_carga_parcial",
+            "rodillas_apoyo"
+          ]
+        }
+      ],
+      "claves": [
+        "Línea cabeza-talones",
+        "El pedal no sube ni baja"
+      ],
+      "errores": [
+        "Escápulas aladas",
+        "Hundir la pelvis"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "protr_escapula",
+        "estab_lumbar",
+        "ext_codo"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_kneeling_plank",
+        "ref_knee_stretch_flat",
+        "fund_superman"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_seated_oblique",
+      "nombre": "Rotación sentado empujando el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "5 por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "gira y baja el pedal con la mano de fuera"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "transverso"
+      ],
+      "tags": [
+        "rotacion_espinal",
+        "asimetrico",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Sentado de lado a la Silla",
+        "Gira desde las costillas"
+      ],
+      "errores": [
+        "Inclinarse",
+        "Empujar con el hombro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "rot_tronco",
+        "depr_escapula"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_seated_rotation",
+        "ref_short_box_twist",
+        "chair_spine_twist"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_side_plank_knee",
+      "nombre": "Plancha lateral con rodilla apoyada y mano en el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "arrodillado",
+      "dosis": "3 × 15 s por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "glúteo medio",
+        "serrato"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "asimetrico",
+        "gluteo_medio",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodilla de abajo en el suelo, mano en el pedal",
+        "Caderas en línea con los hombros"
+      ],
+      "errores": [
+        "Hundir la cadera",
+        "Rotar el tronco"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "estab_lateral",
+        "abd_cadera"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "fund_plancha_lateral",
+        "sc_side_kick",
+        "chair_lateral_lunge"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_single_leg_pump",
+      "nombre": "Pumping a una pierna sentado",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal con un pie"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube controlando"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "tríceps sural"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": "pedal_silla",
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "La pierna libre en paralelo, sin apoyar",
+        "Pelvis nivelada"
+      ],
+      "errores": [
+        "Inclinarse hacia la pierna que trabaja",
+        "Rodilla hacia dentro"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_seated_pumping",
+        "chair_footwork_v",
+        "ref_footwork_unipodal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_going_up_side",
+      "nombre": "Going up side (subida lateral)",
+      "equipo": "silla",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "de_pie_unipodal",
+      "dosis": "4 por lado",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube al asiento empujando con la pierna de arriba"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja controlando el pedal"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "cuádriceps",
+        "aductores"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "gluteo_medio",
+        "flexion_rodilla_profunda_carga",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_sentadilla",
+        "flexion_rodilla_deg": 100
+      },
+      "variantes": [],
+      "claves": [
+        "Pie de arriba en el asiento, de lado a la Silla",
+        "La rodilla sigue al segundo dedo"
+      ],
+      "errores": [
+        "Valgo de rodilla",
+        "Empujar con la pierna del pedal"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "abd_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "pedal_asiste",
+      "sustitutos": [
+        "chair_lateral_lunge",
+        "ref_skating",
+        "chair_standing_pump"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_step_down",
+      "nombre": "Bajada controlada desde el asiento (step down)",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie_unipodal",
+      "dosis": "5 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja el pie libre con el pedal"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve a subir"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps (excéntrico)",
+        "glúteo medio",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "cadena_cerrada_mmii",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_sentadilla",
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "step_down_corto",
+          "descripcion": "Bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Pie de apoyo en el asiento y rodilla sobre el pie",
+        "Baja despacio, el pedal acompaña"
+      ],
+      "errores": [
+        "Dejar caer la pelvis",
+        "Rodilla hacia dentro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "flex_rodilla",
+        "estab_pelvis"
+      ],
+      "fisica": "pedal_asiste",
+      "sustitutos": [
+        "chair_lateral_lunge",
+        "ref_footwork_unipodal",
+        "ref_single_bridge"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_lunge_pedal",
+      "nombre": "Zancada con el pie de delante en el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "6 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal flexionando la rodilla de delante"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube controlando"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "monopodal_carga"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "lunge_pedal_corta",
+          "descripcion": "Recorrido corto, rodilla ≤60°",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Pie de delante en el pedal y de atrás en el suelo",
+        "Tronco vertical"
+      ],
+      "errores": [
+        "Rodilla hacia dentro",
+        "Inclinarse hacia delante"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "estab_pelvis"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_lateral_lunge",
+        "chair_single_leg_pump",
+        "ref_footwork_unipodal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_lateral_lunge",
+      "nombre": "Zancada lateral con pie en el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "6 por lado",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal hacia el lado"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "aductores",
+        "cuádriceps"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "De lado a la Silla con un pie en el pedal",
+        "Rodilla de apoyo sobre el pie"
+      ],
+      "errores": [
+        "Inclinar el tronco",
+        "Rodilla hacia dentro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "abd_cadera",
+        "ext_rodilla",
+        "flex_rodilla",
+        "estab_pelvis"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "ref_side_splits",
+        "ref_footwork_unipodal",
+        "ref_side_footwork"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_hip_ext_kneeling",
+      "nombre": "Extensión de cadera arrodillado con pie en el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "arrodillado",
+      "dosis": "8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal empujando con el pie hacia atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "asimetrico",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodilla de apoyo en un cojín y manos en el asiento",
+        "Pelvis cuadrada"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Rotar la pelvis"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "mat_shoulder_bridge_kick",
+        "fund_puente_unipodal",
+        "ref_single_bridge"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_scapular_push",
+      "nombre": "Empuje escapular en cuadrupedia (manos en el pedal)",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "cuadrupedia",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "separa las escápulas bajando el pedal"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "serrato anterior",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "cuadrupedia",
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codos estirados sin bloquear",
+        "Solo se mueven las escápulas"
+      ],
+      "errores": [
+        "Doblar los codos",
+        "Hundir la lumbar"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "protr_escapula",
+        "depr_escapula"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_triceps_press",
+        "acc_aro_press",
+        "ref_rowing"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_bridge_pedal",
+      "nombre": "Puente con pies en el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal y eleva la pelvis"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja articulando"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Tumbado en el suelo con los pies sobre el pedal",
+        "La pelvis sube hasta la línea de las rodillas"
+      ],
+      "errores": [
+        "Arquear la lumbar arriba",
+        "Dejar subir el pedal de golpe"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_fitball_puente",
+        "mat_shoulder_bridge_kick"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_bridge_single",
+      "nombre": "Puente a una pierna con pumping en el pedal",
+      "equipo": "silla",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "6 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal con un pie manteniendo el puente"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "glúteo medio",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Pelvis arriba y nivelada",
+        "La otra pierna al techo o en mesa"
+      ],
+      "errores": [
+        "Caer hacia un lado",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "ext_rodilla",
+        "estab_pelvis"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "ref_single_bridge",
+        "fund_puente_unipodal",
+        "ref_footwork_unipodal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_swan_floor",
+      "nombre": "Swan en el suelo con manos en el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "prono",
+      "dosis": "4 repeticiones",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "extiende la columna dejando subir el pedal"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "extensores torácicos",
+        "trapecio inferior",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "prono",
+        "extension_espinal",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Prono en el suelo frente a la Silla",
+        "El pecho avanza antes de subir"
+      ],
+      "errores": [
+        "Bisagra lumbar",
+        "Hombros a las orejas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_tronco",
+        "depr_escapula"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "sc_apertura",
+        "acc_foam_toracico",
+        "chair_scapular_push"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_hamstring1",
+      "nombre": "Estiramiento de isquios con pie en el asiento",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "de_pie_unipodal",
+      "dosis": "3 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal con las manos alargando la espalda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales (alargamiento)",
+        "extensores"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "flexion_cadera_profunda",
+        "asimetrico",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Talón en el asiento y pierna de apoyo estirada",
+        "La espalda larga se inclina desde la cadera"
+      ],
+      "errores": [
+        "Redondear la espalda",
+        "Bloquear la rodilla de apoyo"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "ref_bridge_march",
+        "bar_estiramientos",
+        "chair_triceps_press"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_kneeling_mermaid",
+      "nombre": "Mermaid arrodillado con mano en el pedal",
+      "equipo": "silla",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "arrodillado",
+      "dosis": "3 por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina bajando el pedal"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "cuadrado lumbar",
+        "oblicuos",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "inclinacion_lateral",
+        "asimetrico",
+        "apoyo_manos_carga_parcial",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Arrodillado de lado a la Silla",
+        "Alarga antes de inclinar"
+      ],
+      "errores": [
+        "Hundir el costado",
+        "Girar el pecho"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "incl_tronco"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_seated_side_stretch",
+        "chair_mermaid",
+        "ref_mermaid"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_standing_cat",
+      "nombre": "Gato de pie con manos en el pedal",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "de_pie",
+      "dosis": "5 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "redondea y baja el pedal"
+        },
+        {
+          "fase": "inhala",
+          "accion": "extiende alargando"
+        }
+      ],
+      "enfoque": [
+        "movilidad segmentaria",
+        "isquiotibiales (alargamiento)",
+        "serrato"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "extension_espinal",
+        "apoyo_manos_carga_parcial",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies separados al ancho de cadera y rodillas suaves",
+        "Del coxis a la cabeza"
+      ],
+      "errores": [
+        "Bloquear las rodillas",
+        "Encoger los hombros"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco",
+        "ext_tronco",
+        "flex_cadera"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "chair_triceps_press",
+        "bar_estiramientos",
+        "fund_plancha_lateral"
+      ],
+      "origen": "repertorio"
     }
   ],
   "patologias": [

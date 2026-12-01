@@ -3043,5 +3043,1525 @@
    }
   ],
   "senal": "10 series"
+ },
+ "ref_footwork_v": {
+  "pasos": [
+   "Enseña la V fuera del aparato: talones juntos y rodillas hacia los dedos",
+   "En el Reformer, dedos en la barra con los talones juntos y pelvis neutra",
+   "Empuja y vuelve manteniendo la V y el sacro pesado"
+  ],
+  "cue": "Los talones se abrazan y las rodillas miran a los dedos",
+  "errores": [
+   {
+    "error": "Se separan los talones",
+    "corregir": "Pelota pequeña entre los talones"
+   },
+   {
+    "error": "Bloquea las rodillas",
+    "corregir": "Terminar con las rodillas suaves"
+   }
+  ],
+  "senal": "10 repeticiones con los talones juntos y la pelvis quieta"
+ },
+ "ref_footwork_segunda": {
+  "pasos": [
+   "Coloca los pies en los extremos de la barra con rotación externa cómoda",
+   "Empuja alargando las piernas sin perder el neutro",
+   "Vuelve frenando el muelle con las rodillas abiertas"
+  ],
+  "cue": "Las rodillas siguen la línea de los dedos",
+  "errores": [
+   {
+    "error": "Rodillas hacia dentro",
+    "corregir": "Menos apertura de pies y pensar en abrir desde la cadera"
+   },
+   {
+    "error": "Despega el sacro",
+    "corregir": "Volver más despacio y no cerrar del todo"
+   }
+  ],
+  "senal": "10 repeticiones con las rodillas alineadas"
+ },
+ "ref_heel_raises": {
+  "pasos": [
+   "Piernas estiradas con el antepié en la barra",
+   "Baja los talones por debajo de la barra sin mover el carro",
+   "Sube a media punta y vuelve"
+  ],
+  "cue": "Sube por el dedo gordo, no por el meñique",
+  "errores": [
+   {
+    "error": "Supina el tobillo",
+    "corregir": "Pensar en empujar con el primer dedo"
+   },
+   {
+    "error": "Dobla las rodillas",
+    "corregir": "Menos muelle y piernas largas"
+   }
+  ],
+  "senal": "12 elevaciones sin que el tobillo se vaya hacia fuera"
+ },
+ "ref_pelvic_curl": {
+  "pasos": [
+   "Basculación pélvica pequeña con los pies en la barra",
+   "Despega la pelvis del coxis a las escápulas sin mover el carro",
+   "Mantén arriba y baja vértebra a vértebra"
+  ],
+  "cue": "El carro no se entera: la espalda hace el trabajo",
+  "errores": [
+   {
+    "error": "Empuja el carro",
+    "corregir": "Más muelle o pensar en llevar las rodillas hacia la barra"
+   },
+   {
+    "error": "Arquea arriba",
+    "corregir": "Subir solo hasta la línea hombros-rodillas"
+   }
+  ],
+  "senal": "6 puentes articulados con el carro quieto"
+ },
+ "ref_arm_arcs": {
+  "pasos": [
+   "Supino con las correas en las manos y brazos al techo",
+   "Baja los brazos hasta la cadera exhalando",
+   "Vuelve hasta la vertical sin abrir las costillas"
+  ],
+  "cue": "Las costillas se cierran mientras los brazos bajan",
+  "errores": [
+   {
+    "error": "Se abren las costillas",
+    "corregir": "Subir los brazos solo hasta la vertical"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 arcos con la espalda quieta"
+ },
+ "ref_cat_kneeling": {
+  "pasos": [
+   "Arrodillado en el carro con las manos en la barra",
+   "Redondea del coxis a la cabeza dejando que el carro se aleje",
+   "Vuelve alargando a neutro o a una extensión suave"
+  ],
+  "cue": "Del coxis a la cabeza, vértebra a vértebra",
+  "errores": [
+   {
+    "error": "Se hunde entre las escápulas",
+    "corregir": "Empujar la barra durante todo el gesto"
+   },
+   {
+    "error": "Mueve solo la lumbar",
+    "corregir": "Pensar en redondear la parte alta primero"
+   }
+  ],
+  "senal": "5 repeticiones fluidas sin zonas planas"
+ },
+ "ref_spine_twist_seated": {
+  "pasos": [
+   "Sentado en el carro con las piernas estiradas o cruzadas",
+   "Crece desde la coronilla",
+   "Gira el tórax en dos impulsos y vuelve"
+  ],
+  "cue": "Crece primero y gira después",
+  "errores": [
+   {
+    "error": "Se inclina atrás",
+    "corregir": "Sentarse sobre un cojín"
+   },
+   {
+    "error": "Gira solo los brazos",
+    "corregir": "Manos en los hombros"
+   }
+  ],
+  "senal": "3 giros por lado con la pelvis quieta"
+ },
+ "ref_bridge_march": {
+  "pasos": [
+   "Puente con los pies en la barra y el carro quieto",
+   "Levanta un pie unos centímetros sin que la pelvis caiga",
+   "Apóyalo y cambia"
+  ],
+  "cue": "La pelvis es una bandeja que no se inclina",
+  "errores": [
+   {
+    "error": "Cae la pelvis",
+    "corregir": "Despegar solo el talón"
+   },
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Bajar un poco el puente"
+   }
+  ],
+  "senal": "6 cambios por lado con la pelvis nivelada"
+ },
+ "ref_hundred_prep": {
+  "pasos": [
+   "Mesa con la cabeza apoyada y las correas en las manos",
+   "Bombea los brazos con la respiración de 5 en 5",
+   "Despega la cabeza solo si el cuello aguanta"
+  ],
+  "cue": "El bombeo nace en las escápulas, el tronco no se mueve",
+  "errores": [
+   {
+    "error": "Tensión cervical",
+    "corregir": "Cabeza apoyada"
+   },
+   {
+    "error": "Abomba el abdomen",
+    "corregir": "Menos series y exhalar más largo"
+   }
+  ],
+  "senal": "5 series fluidas sin tensión en el cuello"
+ },
+ "ref_chest_lift_straps": {
+  "pasos": [
+   "Supino con las correas tensas y los brazos al techo",
+   "Baja las correas y despega cabeza y pecho a la vez",
+   "Baja controlando"
+  ],
+  "cue": "Barbilla suave y costillas hacia la pelvis",
+  "errores": [
+   {
+    "error": "Tira del cuello",
+    "corregir": "Bajar menos y pensar en mirar a las rodillas"
+   },
+   {
+    "error": "Sube con impulso",
+    "corregir": "Ritmo más lento"
+   }
+  ],
+  "senal": "8 elevaciones con el cuello relajado"
+ },
+ "ref_oblique_curl": {
+  "pasos": [
+   "Domina antes el chest lift con correas",
+   "Sube y gira el pecho hacia un lado",
+   "Vuelve al centro sin bajar la cabeza"
+  ],
+  "cue": "Giran las costillas, no los codos",
+  "errores": [
+   {
+    "error": "Tira con un brazo",
+    "corregir": "Las dos correas bajan a la vez"
+   },
+   {
+    "error": "Mueve la pelvis",
+    "corregir": "Menos rotación"
+   }
+  ],
+  "senal": "5 por lado con la pelvis quieta"
+ },
+ "ref_dead_bug_straps": {
+  "pasos": [
+   "Mesa con las correas en las manos y lumbar en contacto",
+   "Alarga un brazo y la pierna contraria",
+   "Vuelve y cambia de lado"
+  ],
+  "cue": "Brazo y pierna salen y vuelven a la vez",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Bajar menos la pierna"
+   },
+   {
+    "error": "El brazo pasa de la vertical",
+    "corregir": "Brazo solo hasta el techo"
+   }
+  ],
+  "senal": "6 por lado sin que la lumbar se despegue"
+ },
+ "ref_teaser_prep": {
+  "pasos": [
+   "Pies en la barra y correas en las manos",
+   "Rueda hasta sentado en C con la ayuda de la correa",
+   "Baja articulando hasta apoyar la cabeza"
+  ],
+  "cue": "La correa acompaña, el abdomen sube",
+  "errores": [
+   {
+    "error": "Sube con impulso",
+    "corregir": "Más muelle para que ayude"
+   },
+   {
+    "error": "Despega los pies",
+    "corregir": "Rodillas más dobladas"
+   }
+  ],
+  "senal": "5 subidas sin impulso y sin despegar los pies"
+ },
+ "ref_overhead": {
+  "pasos": [
+   "Domina Rollover en el suelo y el Hundred en Reformer",
+   "Desde brazos y piernas largos, lleva las piernas por encima de la cabeza",
+   "Baja articulando hasta la mesa"
+  ],
+  "cue": "El peso va a las escápulas, nunca al cuello",
+  "errores": [
+   {
+    "error": "Carga en el cuello",
+    "corregir": "Recorrido más pequeño"
+   },
+   {
+    "error": "Lanza las piernas",
+    "corregir": "Más lento y con menos muelle"
+   }
+  ],
+  "senal": "3 repeticiones controladas sin carga cervical"
+ },
+ "ref_straps_scissors": {
+  "pasos": [
+   "Correas en los pies con las piernas a 60-90°",
+   "Separa una pierna hacia ti y otra hacia la barra",
+   "Cambia sin mover la pelvis"
+  ],
+  "cue": "Las piernas se separan como unas tijeras, el sacro pesa",
+  "errores": [
+   {
+    "error": "Despega la pelvis",
+    "corregir": "Piernas más altas"
+   },
+   {
+    "error": "Bajan demasiado",
+    "corregir": "Rango más pequeño"
+   }
+  ],
+  "senal": "8 cambios por pierna con el sacro quieto"
+ },
+ "ref_short_box_tree": {
+  "pasos": [
+   "Sentado en la caja con un pie en la correa",
+   "Sube la otra pierna y camina con las manos hacia el tobillo",
+   "Rueda atrás y vuelve a subir"
+  ],
+  "cue": "La pierna de arriba se queda quieta, el tronco hace el viaje",
+  "errores": [
+   {
+    "error": "Tira de la pierna",
+    "corregir": "Rodar menos atrás"
+   },
+   {
+    "error": "Se tuerce la pelvis",
+    "corregir": "Pierna menos alta"
+   }
+  ],
+  "senal": "3 por pierna con la pelvis estable"
+ },
+ "ref_stomach_flat": {
+  "pasos": [
+   "Sentado con los pies en la barra y las manos atrás en el carro",
+   "Empuja el carro con las piernas",
+   "Vuelve sin hundir el pecho"
+  ],
+  "cue": "Pecho abierto y espalda larga",
+  "errores": [
+   {
+    "error": "Se hunde en las muñecas",
+    "corregir": "Manos más cerca de la cadera"
+   },
+   {
+    "error": "Redondea",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 repeticiones con la espalda larga"
+ },
+ "ref_stomach_reach": {
+  "pasos": [
+   "Domina antes la versión con manos atrás",
+   "Empuja el carro con los brazos al techo",
+   "Vuelve manteniendo la columna vertical"
+  ],
+  "cue": "Brazos junto a las orejas, hombros abajo",
+  "errores": [
+   {
+    "error": "Arquea la espalda",
+    "corregir": "Brazos más adelante"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Bajar los brazos"
+   }
+  ],
+  "senal": "6 repeticiones con la columna vertical"
+ },
+ "ref_stomach_twist": {
+  "pasos": [
+   "Domina antes la versión con brazos arriba",
+   "Empuja el carro y gira el pecho hacia un lado",
+   "Vuelve al centro"
+  ],
+  "cue": "Gira el pecho, la pelvis no se mueve",
+  "errores": [
+   {
+    "error": "Se inclina",
+    "corregir": "Menos rotación"
+   },
+   {
+    "error": "Pierde altura",
+    "corregir": "Crecer al girar"
+   }
+  ],
+  "senal": "3 por lado sin perder la altura"
+ },
+ "ref_knee_stretch_flat": {
+  "pasos": [
+   "Arrodillado en el carro con las manos en la barra y espalda larga",
+   "Empuja el carro con las piernas moviendo solo la cadera",
+   "Vuelve sin redondear"
+  ],
+  "cue": "La espalda es una mesa",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Se hunde en los hombros",
+    "corregir": "Empujar la barra"
+   }
+  ],
+  "senal": "8 repeticiones sin cambiar la forma de la espalda"
+ },
+ "ref_knees_off": {
+  "pasos": [
+   "Domina knee stretch redondo y plano",
+   "Despega las rodillas un palmo del carro",
+   "Empuja y vuelve con las rodillas despegadas"
+  ],
+  "cue": "La espalda no cambia de forma",
+  "errores": [
+   {
+    "error": "Sube la pelvis",
+    "corregir": "Rodillas más cerca del carro"
+   },
+   {
+    "error": "Escápula alada",
+    "corregir": "Volver a rodillas apoyadas"
+   }
+  ],
+  "senal": "6 repeticiones con la espalda estable"
+ },
+ "ref_pike": {
+  "pasos": [
+   "Domina la plancha y el long stretch",
+   "Desde plancha, sube la pelvis al techo trayendo el carro",
+   "Vuelve a plancha sin hundirte"
+  ],
+  "cue": "Hombros encima de las manos",
+  "errores": [
+   {
+    "error": "Echa los hombros atrás",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Dobla las rodillas",
+    "corregir": "Más muelle"
+   }
+  ],
+  "senal": "5 subidas sin perder la línea de los hombros"
+ },
+ "ref_mountain_climber": {
+  "pasos": [
+   "Plancha con las manos en la plataforma y los pies en el carro",
+   "Lleva una rodilla al pecho deslizando el carro",
+   "Vuelve y cambia"
+  ],
+  "cue": "La pelvis no sube ni baja",
+  "errores": [
+   {
+    "error": "Sube la pelvis",
+    "corregir": "Movimiento más pequeño"
+   },
+   {
+    "error": "Hunde la lumbar",
+    "corregir": "Más muelle"
+   }
+  ],
+  "senal": "8 por pierna con la pelvis a la altura de los hombros"
+ },
+ "ref_side_plank": {
+  "pasos": [
+   "Empieza con la rodilla de abajo apoyada",
+   "Pasa a pie en el carro y mano bajo el hombro",
+   "Mantén la línea"
+  ],
+  "cue": "Caderas altas y en línea",
+  "errores": [
+   {
+    "error": "Se hunde la cadera",
+    "corregir": "Rodilla apoyada"
+   },
+   {
+    "error": "Rota el tronco",
+    "corregir": "Mirada al frente"
+   }
+  ],
+  "senal": "15 s por lado con la cadera alta"
+ },
+ "ref_horseback": {
+  "pasos": [
+   "Domina antes el short box redondo",
+   "Sentado a horcajadas sobre la caja, redondea y despega la pelvis",
+   "Baja controlando"
+  ],
+  "cue": "Las piernas abrazan la caja",
+  "errores": [
+   {
+    "error": "Tira con los brazos",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Apnea",
+    "corregir": "Exhalar al subir"
+   }
+  ],
+  "senal": "4 repeticiones sin tirar con los brazos"
+ },
+ "ref_triceps_supine": {
+  "pasos": [
+   "Supino con los codos doblados junto a los costados",
+   "Estira los codos bajando las correas",
+   "Vuelve sin mover el hombro"
+  ],
+  "cue": "Solo se mueve el codo",
+  "errores": [
+   {
+    "error": "Mueve el hombro",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Abre los codos",
+    "corregir": "Codos rozando el carro"
+   }
+  ],
+  "senal": "8 repeticiones con los codos quietos"
+ },
+ "ref_arm_circles_supine": {
+  "pasos": [
+   "Supino con los brazos al techo",
+   "Abre y baja en círculo hasta la cadera",
+   "Sube y repite en el otro sentido"
+  ],
+  "cue": "El círculo cabe en tu vista",
+  "errores": [
+   {
+    "error": "Se abren las costillas",
+    "corregir": "Círculos pequeños"
+   },
+   {
+    "error": "Brazos detrás de las orejas",
+    "corregir": "Parar en la vertical"
+   }
+  ],
+  "senal": "5 por sentido sin mover la espalda"
+ },
+ "ref_biceps_seated": {
+  "pasos": [
+   "Sentado de frente a las correas con los codos a la altura de los hombros",
+   "Flexiona los codos",
+   "Estira controlando"
+  ],
+  "cue": "Codos fijos en el aire",
+  "errores": [
+   {
+    "error": "Se echa atrás",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Bajar un poco los codos"
+   }
+  ],
+  "senal": "8 repeticiones con el tronco quieto"
+ },
+ "ref_hug_tree": {
+  "pasos": [
+   "Sentado de espaldas a las poleas con los brazos abiertos",
+   "Cierra los brazos como abrazando un árbol",
+   "Abre sin pasar la línea de los hombros"
+  ],
+  "cue": "Codos un poco doblados y fijos",
+  "errores": [
+   {
+    "error": "Se inclina adelante",
+    "corregir": "Crecer al cerrar"
+   },
+   {
+    "error": "Hombros a las orejas",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 abrazos con la columna vertical"
+ },
+ "ref_salute": {
+  "pasos": [
+   "Sentado de espaldas con las manos en la frente",
+   "Estira los brazos hacia delante y arriba",
+   "Vuelve a la frente"
+  ],
+  "cue": "Las manos salen desde la frente",
+  "errores": [
+   {
+    "error": "Arquea la espalda",
+    "corregir": "Brazos más adelante"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "6 repeticiones sin arquear la espalda"
+ },
+ "ref_shaving": {
+  "pasos": [
+   "Sentado de espaldas con las manos detrás de la nuca",
+   "Estira los brazos por encima de la cabeza",
+   "Vuelve doblando los codos"
+  ],
+  "cue": "Codos abiertos y cabeza un poco adelante",
+  "errores": [
+   {
+    "error": "Arquea la espalda",
+    "corregir": "Sentarse sobre un cojín"
+   },
+   {
+    "error": "Empuja la cabeza",
+    "corregir": "Codos más abiertos"
+   }
+  ],
+  "senal": "6 repeticiones con la columna vertical"
+ },
+ "ref_standing_row": {
+  "pasos": [
+   "De pie junto al Reformer con las correas en las manos",
+   "Lleva las escápulas atrás y luego los codos",
+   "Vuelve controlando"
+  ],
+  "cue": "Escápulas antes que manos",
+  "errores": [
+   {
+    "error": "Arquea la espalda",
+    "corregir": "Rodillas más suaves"
+   },
+   {
+    "error": "Sube los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 remos con las escápulas abajo"
+ },
+ "ref_rot_ext_shoulder": {
+  "pasos": [
+   "Sentado de lado con el codo pegado al costado y una toalla debajo",
+   "Abre el antebrazo como una puerta",
+   "Vuelve despacio"
+  ],
+  "cue": "El codo no se despega",
+  "errores": [
+   {
+    "error": "Separa el codo",
+    "corregir": "Toalla entre el codo y el cuerpo"
+   },
+   {
+    "error": "Gira el tronco",
+    "corregir": "Menos recorrido"
+   }
+  ],
+  "senal": "8 rotaciones sin dolor y con el codo quieto"
+ },
+ "ref_rot_int_shoulder": {
+  "pasos": [
+   "Sentado de lado con el codo pegado al costado",
+   "Lleva el antebrazo hacia el abdomen",
+   "Vuelve despacio"
+  ],
+  "cue": "El brazo gira como una puerta",
+  "errores": [
+   {
+    "error": "Separa el codo",
+    "corregir": "Toalla entre el codo y el cuerpo"
+   },
+   {
+    "error": "Encoge el hombro",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 rotaciones sin dolor"
+ },
+ "ref_kneeling_side_arm": {
+  "pasos": [
+   "Arrodillado de lado al aparato con la correa en la mano de fuera",
+   "Sube el brazo hasta la altura del hombro",
+   "Baja sin inclinarte"
+  ],
+  "cue": "El tronco no se inclina hacia la correa",
+  "errores": [
+   {
+    "error": "Se inclina",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Sube el hombro",
+    "corregir": "Parar antes"
+   }
+  ],
+  "senal": "6 por lado con el tronco vertical"
+ },
+ "ref_arm_circles_kneeling": {
+  "pasos": [
+   "Arrodillado con glúteos activos y las correas en las manos",
+   "Sube los brazos y ábrelos en círculo",
+   "Cambia de sentido"
+  ],
+  "cue": "Las costillas no se abren",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Círculos más pequeños"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "5 por sentido con la pelvis estable"
+ },
+ "ref_side_lying_adduction": {
+  "pasos": [
+   "Decúbito lateral con la correa en el pie de arriba",
+   "Baja la pierna hacia la otra",
+   "Sube sin rodar la pelvis"
+  ],
+  "cue": "Cadera encima de cadera",
+  "errores": [
+   {
+    "error": "Rueda la pelvis",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Cruza la línea media",
+    "corregir": "Parar al llegar a la otra pierna"
+   }
+  ],
+  "senal": "8 repeticiones con la pelvis apilada"
+ },
+ "ref_side_lying_abduction": {
+  "pasos": [
+   "Decúbito lateral con la correa en el pie de arriba",
+   "Sube la pierna un poco por detrás de la línea",
+   "Baja controlando"
+  ],
+  "cue": "La pierna va un poco por detrás",
+  "errores": [
+   {
+    "error": "Lleva la pierna adelante",
+    "corregir": "Pensar en el talón hacia atrás"
+   },
+   {
+    "error": "Rueda la pelvis",
+    "corregir": "Menos altura"
+   }
+  ],
+  "senal": "8 repeticiones con la cintura despegada"
+ },
+ "ref_side_lying_clam": {
+  "pasos": [
+   "Decúbito lateral con las rodillas dobladas y la correa por encima de la rodilla",
+   "Abre la rodilla sin separar los pies",
+   "Cierra despacio"
+  ],
+  "cue": "La pelvis no rueda",
+  "errores": [
+   {
+    "error": "Rueda la pelvis",
+    "corregir": "Abrir menos"
+   },
+   {
+    "error": "Despega los pies",
+    "corregir": "Pies apoyados juntos"
+   }
+  ],
+  "senal": "10 aperturas sin mover la pelvis"
+ },
+ "ref_skating": {
+  "pasos": [
+   "Un pie en la plataforma y otro en el carro",
+   "Empuja el carro hacia el lado",
+   "Vuelve controlando"
+  ],
+  "cue": "La pelvis se queda nivelada",
+  "errores": [
+   {
+    "error": "Inclina el tronco",
+    "corregir": "Menos muelle y recorrido"
+   },
+   {
+    "error": "Rodilla hacia dentro",
+    "corregir": "Rodilla sobre el segundo dedo"
+   }
+  ],
+  "senal": "8 por lado con la pelvis nivelada"
+ },
+ "ref_reverse_lunge": {
+  "pasos": [
+   "Pie de delante en la plataforma y de atrás en el carro",
+   "Desliza el carro atrás bajando",
+   "Vuelve empujando con la pierna de delante"
+  ],
+  "cue": "La pierna de delante hace todo el trabajo",
+  "errores": [
+   {
+    "error": "Rodilla hacia dentro",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Apoya el peso atrás",
+    "corregir": "Más muelle"
+   }
+  ],
+  "senal": "8 por pierna con la rodilla alineada"
+ },
+ "ref_squat": {
+  "pasos": [
+   "Un pie en la plataforma y otro en el carro",
+   "Baja separando el carro",
+   "Sube juntando"
+  ],
+  "cue": "Peso repartido entre los dos pies",
+  "errores": [
+   {
+    "error": "Rodillas hacia dentro",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Redondea",
+    "corregir": "Pecho abierto"
+   }
+  ],
+  "senal": "10 sentadillas con las rodillas alineadas"
+ },
+ "ref_arabesque": {
+  "pasos": [
+   "Manos en la barra y un pie en el carro",
+   "Empuja el carro atrás extendiendo la cadera",
+   "Vuelve sin rotar la pelvis"
+  ],
+  "cue": "Pelvis cuadrada",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Menos muelle"
+   }
+  ],
+  "senal": "8 por pierna con la pelvis cuadrada"
+ },
+ "ref_single_bridge": {
+  "pasos": [
+   "Puente con un pie en la barra y la otra pierna en mesa",
+   "Empuja el carro con un pie",
+   "Vuelve sin caer de lado"
+  ],
+  "cue": "La pelvis no cae hacia ningún lado",
+  "errores": [
+   {
+    "error": "Cae la pelvis",
+    "corregir": "Volver a dos pies"
+   },
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Puente más bajo"
+   }
+  ],
+  "senal": "6 por pierna con la pelvis nivelada"
+ },
+ "ref_hamstring_curl": {
+  "pasos": [
+   "Prono sobre la caja con las correas en los pies",
+   "Flexiona las rodillas",
+   "Estíralas controlando"
+  ],
+  "cue": "El pubis no se despega",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Menos muelle"
+   },
+   {
+    "error": "Despega la pelvis",
+    "corregir": "Pensar en alargar las rodillas"
+   }
+  ],
+  "senal": "8 curls sin despegar la pelvis"
+ },
+ "ref_box_t": {
+  "pasos": [
+   "Prono sobre la caja con las correas en las manos",
+   "Abre los brazos en cruz y eleva un poco el pecho",
+   "Vuelve"
+  ],
+  "cue": "La extensión sale de la zona dorsal",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Elevación más pequeña"
+   },
+   {
+    "error": "Sube los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "6 repeticiones con el cuello largo"
+ },
+ "ref_control_back": {
+  "pasos": [
+   "Domina la plancha supina en el suelo",
+   "Manos atrás en el carro y eleva la pelvis",
+   "Baja controlando"
+  ],
+  "cue": "El pecho se abre y la pelvis sube",
+  "errores": [
+   {
+    "error": "Se hunde la pelvis",
+    "corregir": "Rodillas dobladas"
+   },
+   {
+    "error": "Hombros adelante",
+    "corregir": "Manos más atrás"
+   }
+  ],
+  "senal": "4 repeticiones con la línea estable"
+ },
+ "ref_long_back_stretch": {
+  "pasos": [
+   "Domina control back",
+   "Baja la pelvis doblando los codos hacia atrás",
+   "Empuja y sube"
+  ],
+  "cue": "Codos hacia atrás, hombros lejos de las orejas",
+  "errores": [
+   {
+    "error": "Se hunde en los hombros",
+    "corregir": "Menos profundidad"
+   },
+   {
+    "error": "Abre los codos",
+    "corregir": "Codos pegados"
+   }
+  ],
+  "senal": "4 repeticiones sin dolor de hombro"
+ },
+ "ref_hip_flexor_kneeling": {
+  "pasos": [
+   "Una rodilla en el carro con almohadilla y el otro pie en la plataforma",
+   "Retroversión suave de la pelvis",
+   "Desliza el carro atrás"
+  ],
+  "cue": "La pelvis se recoge antes de estirar",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Rodilla de delante pasa el pie",
+    "corregir": "Pie más adelante"
+   }
+  ],
+  "senal": "3 por lado notando el estiramiento delante de la cadera"
+ },
+ "ref_hamstring_stretch": {
+  "pasos": [
+   "Pie de apoyo en la plataforma y el talón del otro en el carro",
+   "Desliza el carro alargando la pierna",
+   "Inclina el tronco desde la cadera"
+  ],
+  "cue": "Espalda larga, la cadera dobla",
+  "errores": [
+   {
+    "error": "Redondea",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Bloquea la rodilla de apoyo",
+    "corregir": "Rodilla suave"
+   }
+  ],
+  "senal": "3 por pierna con la espalda larga"
+ },
+ "ref_mermaid_twist": {
+  "pasos": [
+   "Domina el mermaid",
+   "Inclina empujando el carro",
+   "Gira hacia la barra y vuelve"
+  ],
+  "cue": "Crece antes de girar",
+  "errores": [
+   {
+    "error": "Hunde el costado",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Gira desde la lumbar",
+    "corregir": "Isquiones apoyados"
+   }
+  ],
+  "senal": "3 por lado con los isquiones apoyados"
+ },
+ "ref_rowing_sternum": {
+  "pasos": [
+   "Sentado de espaldas a la barra con las correas",
+   "Lleva los puños al esternón y redondea",
+   "Estira los brazos al techo y baja en círculo"
+  ],
+  "cue": "La espalda se alarga antes de subir los brazos",
+  "errores": [
+   {
+    "error": "Hombros a las orejas",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Se echa atrás",
+    "corregir": "Sentarse más adelante"
+   }
+  ],
+  "senal": "4 repeticiones fluidas"
+ },
+ "ref_rowing_90": {
+  "pasos": [
+   "Sentado de espaldas con los brazos a 90°",
+   "Redondea hacia delante",
+   "Abre los brazos y crece"
+  ],
+  "cue": "Los brazos se abren a la altura de los hombros",
+  "errores": [
+   {
+    "error": "Se echa atrás",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Sube los hombros",
+    "corregir": "Abrir menos"
+   }
+  ],
+  "senal": "4 repeticiones con la columna vertical al final"
+ },
+ "ref_box_swimming": {
+  "pasos": [
+   "Prono sobre la caja con el pubis apoyado",
+   "Alterna piernas primero",
+   "Añade los brazos"
+  ],
+  "cue": "Alarga antes de subir",
+  "errores": [
+   {
+    "error": "Comprime la lumbar",
+    "corregir": "Solo piernas"
+   },
+   {
+    "error": "Hombros a las orejas",
+    "corregir": "Brazos más abiertos"
+   }
+  ],
+  "senal": "20 tiempos con la pelvis estable"
+ },
+ "ref_box_breaststroke": {
+  "pasos": [
+   "Domina swimming y la T en la caja",
+   "Estira los brazos delante y eleva el pecho",
+   "Abre en círculo y vuelve"
+  ],
+  "cue": "La extensión sale de la zona dorsal",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Elevación más pequeña"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "5 repeticiones con el cuello largo"
+ },
+ "chair_footwork_heels": {
+  "pasos": [
+   "Sentado en el borde con la columna vertical",
+   "Talones en el pedal y rodillas alineadas",
+   "Baja y sube el pedal sin mover el tronco"
+  ],
+  "cue": "Crece mientras el pedal baja",
+  "errores": [
+   {
+    "error": "Se echa atrás",
+    "corregir": "Manos en el asiento"
+   },
+   {
+    "error": "Pedal de golpe",
+    "corregir": "Más lento al subir"
+   }
+  ],
+  "senal": "10 bombeos con el tronco quieto"
+ },
+ "chair_footwork_v": {
+  "pasos": [
+   "Talones juntos y dedos separados en el pedal",
+   "Baja el pedal manteniendo la V",
+   "Sube controlando"
+  ],
+  "cue": "Los talones se abrazan",
+  "errores": [
+   {
+    "error": "Separa los talones",
+    "corregir": "Pelota pequeña entre los talones"
+   },
+   {
+    "error": "Hunde el pecho",
+    "corregir": "Crecer"
+   }
+  ],
+  "senal": "10 bombeos sin separar los talones"
+ },
+ "chair_calf_press": {
+  "pasos": [
+   "Antepié en el pedal y rodillas a 90°",
+   "Empuja el pedal con el antepié",
+   "Deja subir los talones despacio"
+  ],
+  "cue": "Empuja con el primer y el segundo dedo",
+  "errores": [
+   {
+    "error": "Tobillo hacia fuera",
+    "corregir": "Pensar en el dedo gordo"
+   },
+   {
+    "error": "Mueve las rodillas",
+    "corregir": "Manos en las rodillas"
+   }
+  ],
+  "senal": "12 repeticiones con el tobillo alineado"
+ },
+ "chair_seated_cat": {
+  "pasos": [
+   "Sentado frente a la Silla con las manos en el pedal",
+   "Redondea bajando el pedal",
+   "Vuelve alargando"
+  ],
+  "cue": "El pedal baja porque la columna se curva",
+  "errores": [
+   {
+    "error": "Empuja con los brazos",
+    "corregir": "Codos suaves"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "5 repeticiones fluidas"
+ },
+ "chair_seated_side_stretch": {
+  "pasos": [
+   "Sentado de lado con una mano en el pedal",
+   "Inclina bajando el pedal",
+   "Vuelve creciendo"
+  ],
+  "cue": "El costado de arriba se alarga",
+  "errores": [
+   {
+    "error": "Hunde el costado de abajo",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Gira el pecho",
+    "corregir": "Mirada al frente"
+   }
+  ],
+  "senal": "3 por lado con los isquiones apoyados"
+ },
+ "chair_seated_rotation": {
+  "pasos": [
+   "Sentado de lado con una mano en el pedal",
+   "Crece y gira bajando el pedal",
+   "Vuelve"
+  ],
+  "cue": "Crece antes de girar",
+  "errores": [
+   {
+    "error": "Se inclina",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Encoge el hombro",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "3 por lado con la pelvis quieta"
+ },
+ "chair_push_down": {
+  "pasos": [
+   "De pie detrás de la Silla con las manos en el pedal",
+   "Redondea y baja el pedal",
+   "Vuelve alargando"
+  ],
+  "cue": "La C nace en el abdomen",
+  "errores": [
+   {
+    "error": "Empuja con los brazos",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Bloquea las rodillas",
+    "corregir": "Rodillas suaves"
+   }
+  ],
+  "senal": "5 repeticiones con la C repartida"
+ },
+ "chair_push_down_one_arm": {
+  "pasos": [
+   "Domina push down a dos brazos",
+   "Una mano en el pedal y la otra en la cadera",
+   "Baja y vuelve sin rotar la pelvis"
+  ],
+  "cue": "Pelvis cuadrada",
+  "errores": [
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Hunde el hombro",
+    "corregir": "Escápula abajo"
+   }
+  ],
+  "senal": "3 por lado con la pelvis cuadrada"
+ },
+ "chair_kneeling_plank": {
+  "pasos": [
+   "Rodillas en el suelo y manos en el pedal",
+   "Mantén el pedal a media altura",
+   "Respira sin moverte"
+  ],
+  "cue": "Hombros encima de las manos",
+  "errores": [
+   {
+    "error": "Se hunde entre las escápulas",
+    "corregir": "Empujar el pedal"
+   },
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Rodillas más cerca"
+   }
+  ],
+  "senal": "20 s con el pedal quieto"
+ },
+ "chair_plank_pedal": {
+  "pasos": [
+   "Domina la plancha de rodillas",
+   "Pasa a plancha completa con las manos en el pedal",
+   "Mantén el pedal quieto"
+  ],
+  "cue": "Línea de la cabeza a los talones",
+  "errores": [
+   {
+    "error": "Escápulas aladas",
+    "corregir": "Volver a rodillas"
+   },
+   {
+    "error": "Se hunde la pelvis",
+    "corregir": "Pies más separados"
+   }
+  ],
+  "senal": "20 s sin mover el pedal"
+ },
+ "chair_seated_oblique": {
+  "pasos": [
+   "Sentado de lado a la Silla",
+   "Gira y baja el pedal con la mano de fuera",
+   "Vuelve"
+  ],
+  "cue": "Gira desde las costillas",
+  "errores": [
+   {
+    "error": "Se inclina",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Empuja con el hombro",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "5 por lado sin inclinarse"
+ },
+ "chair_side_plank_knee": {
+  "pasos": [
+   "Rodilla de abajo en el suelo y mano en el pedal",
+   "Eleva la cadera",
+   "Mantén"
+  ],
+  "cue": "Caderas en línea con los hombros",
+  "errores": [
+   {
+    "error": "Se hunde la cadera",
+    "corregir": "Tiempo más corto"
+   },
+   {
+    "error": "Rota el tronco",
+    "corregir": "Mirada al frente"
+   }
+  ],
+  "senal": "15 s por lado con la cadera alta"
+ },
+ "chair_single_leg_pump": {
+  "pasos": [
+   "Sentado con un pie en el pedal y la otra pierna en paralelo",
+   "Baja el pedal",
+   "Sube controlando"
+  ],
+  "cue": "Pelvis nivelada",
+  "errores": [
+   {
+    "error": "Se inclina",
+    "corregir": "Manos en el asiento"
+   },
+   {
+    "error": "Rodilla hacia dentro",
+    "corregir": "Rodilla sobre el segundo dedo"
+   }
+  ],
+  "senal": "8 por pierna con la pelvis nivelada"
+ },
+ "chair_going_up_side": {
+  "pasos": [
+   "Domina going up front",
+   "De lado a la Silla con un pie en el asiento",
+   "Sube empujando con la pierna de arriba"
+  ],
+  "cue": "La rodilla sigue al segundo dedo",
+  "errores": [
+   {
+    "error": "Valgo de rodilla",
+    "corregir": "Más muelle"
+   },
+   {
+    "error": "Empuja con la pierna del pedal",
+    "corregir": "Peso adelante"
+   }
+  ],
+  "senal": "4 por lado sin valgo"
+ },
+ "chair_step_down": {
+  "pasos": [
+   "Un pie en el asiento y el otro en el pedal",
+   "Baja despacio el pie del pedal",
+   "Vuelve a subir"
+  ],
+  "cue": "Baja despacio, el pedal acompaña",
+  "errores": [
+   {
+    "error": "Cae la pelvis",
+    "corregir": "Más muelle"
+   },
+   {
+    "error": "Rodilla hacia dentro",
+    "corregir": "Bajar menos"
+   }
+  ],
+  "senal": "5 por pierna con la rodilla alineada"
+ },
+ "chair_lunge_pedal": {
+  "pasos": [
+   "Pie de delante en el pedal y de atrás en el suelo",
+   "Baja el pedal flexionando la rodilla",
+   "Sube controlando"
+  ],
+  "cue": "Tronco vertical",
+  "errores": [
+   {
+    "error": "Rodilla hacia dentro",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Se inclina",
+    "corregir": "Mano en la Silla"
+   }
+  ],
+  "senal": "6 por pierna con la rodilla alineada"
+ },
+ "chair_lateral_lunge": {
+  "pasos": [
+   "De lado a la Silla con un pie en el pedal",
+   "Baja el pedal hacia el lado",
+   "Sube"
+  ],
+  "cue": "Rodilla de apoyo sobre el pie",
+  "errores": [
+   {
+    "error": "Inclina el tronco",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Rodilla hacia dentro",
+    "corregir": "Menos muelle"
+   }
+  ],
+  "senal": "6 por lado con el tronco vertical"
+ },
+ "chair_hip_ext_kneeling": {
+  "pasos": [
+   "Rodilla en un cojín, manos en el asiento y pie en el pedal",
+   "Baja el pedal empujando con el pie hacia atrás",
+   "Vuelve"
+  ],
+  "cue": "Pelvis cuadrada",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 por pierna sin arquear"
+ },
+ "chair_scapular_push": {
+  "pasos": [
+   "Cuadrupedia con las manos en el pedal",
+   "Separa las escápulas bajando el pedal",
+   "Vuelve"
+  ],
+  "cue": "Solo se mueven las escápulas",
+  "errores": [
+   {
+    "error": "Dobla los codos",
+    "corregir": "Codos largos"
+   },
+   {
+    "error": "Hunde la lumbar",
+    "corregir": "Abdomen activo"
+   }
+  ],
+  "senal": "8 repeticiones con los codos estirados"
+ },
+ "chair_bridge_pedal": {
+  "pasos": [
+   "Tumbado con los pies en el pedal",
+   "Baja el pedal y eleva la pelvis",
+   "Baja articulando"
+  ],
+  "cue": "La pelvis sube hasta la línea de las rodillas",
+  "errores": [
+   {
+    "error": "Arquea arriba",
+    "corregir": "Puente más bajo"
+   },
+   {
+    "error": "Pedal de golpe",
+    "corregir": "Más lento"
+   }
+  ],
+  "senal": "6 puentes con el pedal controlado"
+ },
+ "chair_bridge_single": {
+  "pasos": [
+   "Domina el puente con dos pies",
+   "Mantén el puente y bombea con un pie",
+   "Cambia"
+  ],
+  "cue": "La pelvis no cae",
+  "errores": [
+   {
+    "error": "Cae la pelvis",
+    "corregir": "Volver a dos pies"
+   },
+   {
+    "error": "Arquea",
+    "corregir": "Puente más bajo"
+   }
+  ],
+  "senal": "6 por pierna con la pelvis nivelada"
+ },
+ "chair_swan_floor": {
+  "pasos": [
+   "Prono en el suelo con las manos en el pedal",
+   "Extiende la columna dejando subir el pedal",
+   "Vuelve"
+  ],
+  "cue": "El pecho avanza antes de subir",
+  "errores": [
+   {
+    "error": "Bisagra lumbar",
+    "corregir": "Rango más pequeño"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "4 repeticiones con el cuello largo"
+ },
+ "chair_hamstring1": {
+  "pasos": [
+   "Talón en el asiento y pierna de apoyo estirada",
+   "Manos en el pedal",
+   "Baja el pedal inclinándote desde la cadera"
+  ],
+  "cue": "Espalda larga, se dobla la cadera",
+  "errores": [
+   {
+    "error": "Redondea",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Bloquea la rodilla",
+    "corregir": "Rodilla suave"
+   }
+  ],
+  "senal": "3 por pierna con la espalda larga"
+ },
+ "chair_kneeling_mermaid": {
+  "pasos": [
+   "Arrodillado de lado a la Silla con una mano en el pedal",
+   "Inclina bajando el pedal",
+   "Vuelve"
+  ],
+  "cue": "Alarga antes de inclinar",
+  "errores": [
+   {
+    "error": "Hunde el costado",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Gira el pecho",
+    "corregir": "Mirada al frente"
+   }
+  ],
+  "senal": "3 por lado con la pelvis estable"
+ },
+ "chair_standing_cat": {
+  "pasos": [
+   "De pie con las manos en el pedal y rodillas suaves",
+   "Redondea bajando el pedal",
+   "Extiende alargando"
+  ],
+  "cue": "Del coxis a la cabeza",
+  "errores": [
+   {
+    "error": "Bloquea las rodillas",
+    "corregir": "Rodillas más dobladas"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "5 repeticiones fluidas"
  }
 }

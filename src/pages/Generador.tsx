@@ -91,13 +91,19 @@ function Tarjeta({ r, n, cfg, sesion, onCambiar, onFicha, onAB }: { r: Resuelto;
 
 export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Global>) => void }) {
   const pats = useMemo(() => PATS.filter((p) => g.pats.includes(p.id)), [g.pats]);
-  const cfg: Config = useMemo(() => ({ equipos: g.equipos, nivel: g.nivel, duracion: g.duracion, pats, ctx: { trimestre: g.trimestre }, tipo: g.tipoClase, extraPrior: g.extraPrior, extraEvitar: g.extraEvitar }), [g, pats]);
+  const cfg: Config = useMemo(() => ({ equipos: g.equipos, nivel: g.nivel, duracion: g.duracion, pats, ctx: { trimestre: g.trimestre }, tipo: g.tipoClase, extraPrior: g.extraPrior, extraEvitar: g.extraEvitar }), [g.equipos, g.nivel, g.duracion, pats, g.trimestre, g.tipoClase, g.extraPrior, g.extraEvitar]);
   const [semilla, setSemilla] = useState(0);
   const semana = g.modoGen === 'semana';
   const plan = useMemo(() => semana && g.equipos.length ? planSemanal(cfg, DIAS.filter((d) => g.diasSemana[d]).map((d) => ({ dia: d, tipo: g.diasSemana[d] }))) : [], [cfg, semana, g.diasSemana, semilla]);
   const [sesion, setSesion] = useState<Sesion | null>(null);
   const [qPat, setQPat] = useState('');
-  const crear = () => { setSesion(g.equipos.length ? generar(cfg) : null); setSemilla((x) => x + 1); };
+  // Memoria de las últimas clases: penaliza lo ya usado para que cada clase nueva rote el repertorio
+  const crear = () => {
+    if (!g.equipos.length) { setSesion(null); setSemilla((x) => x + 1); return; }
+    const s = generar({ ...cfg, penalizar: new Set(g.recientes || []) });
+    setSesion(s); setSemilla((x) => x + 1);
+    setG({ recientes: [...s.items.map((i) => i.id), ...(g.recientes || []).filter((id) => !s.items.some((i) => i.id === id))].slice(0, 36) });
+  };
   useEffect(crear, [cfg]);
 
   const toggle = (arr: string[], v: string) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
