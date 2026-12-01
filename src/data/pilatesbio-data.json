@@ -874,9 +874,9 @@
         "Extender la lumbar"
       ],
       "sustitutos": [
+        "sc_thoracic_ext_seated",
         "sc_apertura",
-        "acc_foam_toracico",
-        "sc_thoracic_ext_seated"
+        "acc_foam_toracico"
       ],
       "movimientos": [
         "ext_hombro",
@@ -1076,9 +1076,9 @@
         "Hombros elevados"
       ],
       "sustitutos": [
+        "sc_thoracic_ext_seated",
         "sc_apertura",
-        "acc_foam_toracico",
-        "sc_thoracic_ext_seated"
+        "acc_foam_toracico"
       ],
       "movimientos": [
         "ext_tronco",
@@ -1254,9 +1254,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
+        "sc_thoracic_ext_seated",
         "acc_foam_toracico",
-        "sc_apertura",
-        "sc_thoracic_ext_seated"
+        "sc_apertura"
       ],
       "movimientos": [
         "ext_tronco",
@@ -2010,9 +2010,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
+        "sc_thoracic_ext_seated",
         "acc_foam_toracico",
-        "sc_apertura",
-        "sc_thoracic_ext_seated"
+        "sc_apertura"
       ],
       "movimientos": [
         "ext_tronco",
@@ -5590,8 +5590,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "acc_foam_toracico",
-        "sc_apertura",
-        "sc_breathing"
+        "sc_breathing",
+        "sc_apertura"
       ]
     },
     {
@@ -9143,9 +9143,9 @@
       ],
       "fisica": "barril",
       "sustitutos": [
+        "sc_thoracic_ext_seated",
         "sc_apertura",
-        "acc_foam_toracico",
-        "sc_thoracic_ext_seated"
+        "acc_foam_toracico"
       ]
     },
     {
@@ -9567,8 +9567,8 @@
       "fisica": "correas",
       "sustitutos": [
         "cad_arm_arcs",
-        "fund_arcos_femur",
-        "fund_respiracion"
+        "acc_banda_circulos",
+        "fund_arcos_femur"
       ],
       "origen": "repertorio"
     },
@@ -9679,8 +9679,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "chair_seated_rotation",
-        "mat_spine_twist",
-        "cad_side_rotation_bar"
+        "acc_fitball_aislamientos",
+        "acc_fitball_rotacion"
       ],
       "origen": "repertorio"
     },
@@ -9807,9 +9807,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
+        "acc_banda_media_flexion",
         "mat_open_leg_rocker_prep",
-        "cad_roll_down",
-        "chair_spine_stretch"
+        "cad_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -9875,9 +9875,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
+        "acc_banda_media_flexion",
         "mat_open_leg_rocker_prep",
-        "cad_roll_down",
-        "chair_spine_stretch"
+        "acc_banda_sierra"
       ],
       "origen": "repertorio"
     },
@@ -9938,7 +9938,7 @@
       "sustitutos": [
         "ref_hundred_prep",
         "ref_chest_lift_straps",
-        "cad_oblique_roll_back"
+        "acc_rulo_sls"
       ],
       "origen": "repertorio"
     },
@@ -10006,7 +10006,7 @@
       "sustitutos": [
         "sc_toe_taps",
         "mat_toe_taps",
-        "ref_arm_arcs"
+        "acc_rulo_mesa"
       ],
       "origen": "repertorio"
     },
@@ -10065,7 +10065,7 @@
       "sustitutos": [
         "chair_push_down",
         "ref_short_box_round",
-        "ref_stomach_massage"
+        "acc_banda_media_flexion"
       ],
       "origen": "repertorio"
     },
@@ -10666,8 +10666,8 @@
       "fisica": "carro_inestable",
       "sustitutos": [
         "ref_mountain_climber",
-        "mat_leg_pull_front",
-        "chair_plank_pedal"
+        "acc_fitball_knee_tuck",
+        "mat_leg_pull_front"
       ],
       "origen": "repertorio"
     },
@@ -10801,8 +10801,8 @@
       "fisica": "carro_inestable",
       "sustitutos": [
         "fund_plancha_lateral",
-        "sc_side_kick",
-        "bar_side_leg_lift"
+        "acc_pelota_doble_lateral",
+        "sc_side_kick"
       ],
       "origen": "repertorio"
     },
@@ -10862,7 +10862,7 @@
       "sustitutos": [
         "ref_short_box_round",
         "chair_push_down",
-        "chair_push_down_one_arm"
+        "acc_banda_media_flexion"
       ],
       "origen": "repertorio"
     },
@@ -10985,9 +10985,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
+        "acc_banda_circulos",
         "ref_arms_supine",
-        "ref_arm_arcs",
-        "ref_triceps_supine"
+        "ref_arm_arcs"
       ],
       "origen": "repertorio"
     },
@@ -11273,7 +11273,7 @@
       "sustitutos": [
         "acc_banda_remo",
         "ref_rowing",
-        "ref_arms_supine"
+        "acc_banda_pull_apart"
       ],
       "origen": "repertorio"
     },
@@ -11562,8 +11562,8 @@
       "fisica": "correas",
       "sustitutos": [
         "mat_inner_thigh",
-        "cad_side_leg_springs",
-        "ref_side_splits"
+        "acc_aro_aduccion_lateral",
+        "cad_side_leg_springs"
       ],
       "origen": "repertorio"
     },
@@ -11620,8 +11620,8 @@
       "fisica": "correas",
       "sustitutos": [
         "bar_side_leg_lift",
-        "fund_clam",
-        "ref_side_footwork"
+        "acc_banda_abd_lateral",
+        "fund_clam"
       ],
       "origen": "repertorio"
     },
@@ -11679,7 +11679,7 @@
       "sustitutos": [
         "mat_side_up_down",
         "fund_clam",
-        "ref_side_footwork"
+        "acc_banda_clam"
       ],
       "origen": "repertorio"
     },
@@ -12240,9 +12240,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
+        "acc_fitball_pared",
         "ref_arms_supine",
-        "ref_triceps_supine",
-        "ref_bridging"
+        "ref_triceps_supine"
       ],
       "origen": "repertorio"
     },
@@ -12356,9 +12356,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
+        "acc_fitball_equilibrio",
         "bar_hip_flexor_stretch",
-        "cad_hamstring_spring",
-        "bar_estiramientos"
+        "cad_hamstring_spring"
       ],
       "origen": "repertorio"
     },
@@ -12421,8 +12421,8 @@
       "fisica": "carro_inestable",
       "sustitutos": [
         "mat_spine_twist",
-        "chair_spine_twist",
-        "ref_short_box_twist"
+        "acc_fitball_aislamientos",
+        "chair_spine_twist"
       ],
       "origen": "repertorio"
     },
@@ -12485,8 +12485,8 @@
       "fisica": "correas",
       "sustitutos": [
         "ref_rowing_90",
-        "ref_elephant",
-        "mat_spine_stretch"
+        "acc_fitball_spine_stretch",
+        "ref_elephant"
       ],
       "origen": "repertorio"
     },
@@ -12544,9 +12544,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
+        "acc_fitball_spine_stretch",
         "ref_elephant",
-        "mat_spine_stretch",
-        "chair_spine_stretch"
+        "mat_spine_stretch"
       ],
       "origen": "repertorio"
     },
@@ -13031,8 +13031,8 @@
       "fisica": "pedal",
       "sustitutos": [
         "ref_spine_twist_seated",
-        "cad_side_rotation_bar",
-        "mat_spine_twist"
+        "acc_fitball_rotacion",
+        "cad_side_rotation_bar"
       ],
       "origen": "repertorio"
     },
@@ -13092,7 +13092,7 @@
       "sustitutos": [
         "chair_hamstring3",
         "chair_spine_stretch",
-        "cad_roll_down"
+        "acc_fitball_gato_pie"
       ],
       "origen": "repertorio"
     },
@@ -13405,7 +13405,7 @@
       "sustitutos": [
         "fund_plancha_lateral",
         "sc_side_kick",
-        "chair_lateral_lunge"
+        "acc_pelota_doble_lateral"
       ],
       "origen": "repertorio"
     },
@@ -13852,9 +13852,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
+        "acc_fitball_pared",
         "chair_triceps_press",
-        "acc_aro_press",
-        "cad_boxing"
+        "acc_aro_press"
       ],
       "origen": "repertorio"
     },
@@ -14090,9 +14090,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
+        "acc_fitball_equilibrio",
         "bar_hip_flexor_stretch",
-        "cad_hamstring_spring",
-        "ref_bridge_march"
+        "cad_hamstring_spring"
       ],
       "origen": "repertorio"
     },
@@ -14152,7 +14152,7 @@
       "sustitutos": [
         "cad_side_bend_standing",
         "sc_mermaid",
-        "chair_seated_side_stretch"
+        "acc_rulo_sirena"
       ],
       "origen": "repertorio"
     },
@@ -14212,8 +14212,8 @@
       "fisica": "pedal",
       "sustitutos": [
         "chair_triceps_press",
-        "bar_hip_flexor_stretch",
-        "cad_hamstring_spring"
+        "acc_fitball_equilibrio",
+        "bar_hip_flexor_stretch"
       ],
       "origen": "repertorio"
     },
@@ -14337,8 +14337,8 @@
       "fisica": "muelles_colgados",
       "sustitutos": [
         "ref_arm_arcs",
-        "fund_arcos_femur",
-        "fund_respiracion"
+        "acc_banda_circulos",
+        "fund_arcos_femur"
       ],
       "origen": "repertorio"
     },
@@ -14625,9 +14625,9 @@
       ],
       "fisica": "barra_asiste",
       "sustitutos": [
+        "acc_banda_media_flexion",
         "mat_open_leg_rocker_prep",
-        "cad_roll_down",
-        "chair_spine_stretch"
+        "cad_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -14693,9 +14693,9 @@
       ],
       "fisica": "muelles_colgados",
       "sustitutos": [
+        "acc_banda_media_flexion",
         "mat_open_leg_rocker_prep",
-        "cad_roll_down",
-        "cad_push_through_sentado"
+        "cad_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -14761,9 +14761,9 @@
       ],
       "fisica": "muelles_colgados",
       "sustitutos": [
+        "acc_banda_media_flexion",
         "ref_short_box_round",
-        "chair_push_down",
-        "mat_open_leg_rocker_prep"
+        "chair_push_down"
       ],
       "origen": "repertorio"
     },
@@ -14819,9 +14819,9 @@
       ],
       "fisica": "barra_asiste",
       "sustitutos": [
-        "ref_short_box_round",
-        "chair_push_down",
-        "mat_saw"
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion",
+        "ref_short_box_round"
       ],
       "origen": "repertorio"
     },
@@ -15143,8 +15143,8 @@
       "fisica": "muelles_colgados",
       "sustitutos": [
         "mat_single_straight_leg",
-        "mat_scissors",
-        "mat_rollover"
+        "acc_aro_tijeras",
+        "mat_scissors"
       ],
       "origen": "repertorio"
     },
@@ -15315,9 +15315,9 @@
       ],
       "fisica": "muelles_colgados",
       "sustitutos": [
+        "acc_fitball_pared",
         "chair_triceps_press",
-        "acc_aro_press",
-        "cad_hug_tree"
+        "acc_aro_press"
       ],
       "origen": "repertorio"
     },
@@ -15729,7 +15729,7 @@
       "sustitutos": [
         "fund_plancha_lateral",
         "sc_side_kick",
-        "cad_side_leg_springs"
+        "acc_pelota_doble_lateral"
       ],
       "origen": "repertorio"
     },
@@ -16130,7 +16130,7 @@
       "sustitutos": [
         "cad_side_bend_standing",
         "sc_mermaid",
-        "cad_mermaid_bar"
+        "acc_rulo_sirena"
       ],
       "origen": "repertorio"
     },
@@ -16182,8 +16182,8 @@
       "fisica": "barril",
       "sustitutos": [
         "fund_respiracion",
-        "fund_arcos_femur",
-        "ref_arm_arcs"
+        "acc_banda_respiracion",
+        "fund_arcos_femur"
       ],
       "origen": "repertorio"
     },
@@ -16396,9 +16396,9 @@
       ],
       "fisica": "barril",
       "sustitutos": [
+        "acc_banda_media_flexion",
         "mat_open_leg_rocker_prep",
-        "cad_roll_down",
-        "chair_spine_stretch"
+        "cad_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -16449,8 +16449,8 @@
       "fisica": "barril",
       "sustitutos": [
         "mat_toe_taps",
-        "fund_arcos_femur",
-        "fund_liberar_cadera"
+        "acc_rulo_mesa",
+        "fund_arcos_femur"
       ],
       "origen": "repertorio"
     },
@@ -16512,7 +16512,7 @@
       "sustitutos": [
         "chair_push_down",
         "ref_short_box_round",
-        "mat_open_leg_rocker_prep"
+        "acc_banda_media_flexion"
       ],
       "origen": "repertorio"
     },
@@ -16564,9 +16564,9 @@
       ],
       "fisica": "barril",
       "sustitutos": [
+        "acc_rulo_sls",
         "sc_single_leg_stretch",
-        "cad_oblique_roll_back",
-        "acc_fitball_curl"
+        "cad_oblique_roll_back"
       ],
       "origen": "repertorio"
     },
@@ -16776,8 +16776,8 @@
       "fisica": "barril",
       "sustitutos": [
         "ref_short_box_round",
-        "bar_short_box",
-        "chair_push_down"
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion"
       ],
       "origen": "repertorio"
     },
@@ -16829,8 +16829,8 @@
       "fisica": "barril",
       "sustitutos": [
         "ref_side_lying_abduction",
-        "sc_side_kick",
-        "fund_plancha_lateral"
+        "acc_banda_abd_lateral",
+        "acc_pelota_doble_lateral"
       ],
       "origen": "repertorio"
     },
@@ -16997,8 +16997,8 @@
       "fisica": "barril",
       "sustitutos": [
         "mat_shoulder_bridge",
-        "ref_bridging",
-        "acc_puente_aro"
+        "acc_rulo_puente",
+        "ref_bridging"
       ],
       "origen": "repertorio"
     },
@@ -17219,7 +17219,7 @@
       "sustitutos": [
         "bar_hip_flexor_stretch",
         "bar_estiramientos",
-        "cad_hamstring_spring"
+        "acc_fitball_equilibrio"
       ],
       "origen": "repertorio"
     },
@@ -17267,9 +17267,4272 @@
       ],
       "fisica": "barril",
       "sustitutos": [
+        "acc_fitball_equilibrio",
         "ref_lunge",
-        "sc_side_kick",
+        "sc_side_kick"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_respiracion",
+      "nombre": "Respiración costal con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "6 respiraciones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "expande las costillas contra la banda"
+        },
+        {
+          "fase": "exhala",
+          "accion": "ciérralas hacia la pelvis"
+        }
+      ],
+      "enfoque": [
+        "diafragma",
+        "intercostales",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "respiracion",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda cruzada en la zona baja de las costillas",
+        "Codos apoyados"
+      ],
+      "errores": [
+        "Elevar los hombros al inspirar",
+        "Despegar las costillas del suelo"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "estab_lumbar"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "fund_respiracion",
+        "fund_arcos_femur",
+        "fund_liberar_cadera"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_basculacion",
+      "nombre": "Basculación pélvica sentado en el balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva la pelvis a ligera retroversión"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a neutro"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos",
+        "suelo pélvico"
+      ],
+      "tags": [
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas encima de los talones",
+        "Crece mientras la pelvis bascula"
+      ],
+      "errores": [
+        "Redondear la zona dorsal",
+        "Mover las rodillas"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "estab_pelvis",
+        "estab_lumbar"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_rulo_basculacion",
+        "fund_basculacion",
+        "fund_arcos_femur"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_basculacion",
+      "nombre": "Basculación pélvica tumbado sobre el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "retroversión suave sin perder el equilibrio"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a neutro"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos",
+        "multífidos"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo a lo largo de la columna y cabeza apoyada",
+        "Pies a la anchura de las caderas"
+      ],
+      "errores": [
+        "Apretar los glúteos para bascular",
+        "Perder el equilibrio"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "estab_lumbar",
+        "estab_pelvis"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "fund_basculacion",
+        "acc_fitball_basculacion",
+        "acc_rulo_mesa"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_gato",
+      "nombre": "Gato con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "cuadrupedia",
+      "dosis": "5 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "redondea empujando la banda con la espalda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve a neutro"
+        }
+      ],
+      "enfoque": [
+        "movilidad segmentaria",
+        "serrato anterior",
+        "transverso"
+      ],
+      "tags": [
+        "cuadrupedia",
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "flexion_espinal",
+        "extension_espinal"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda sobre la zona dorsal pisada con las manos",
+        "Del coxis a la cabeza"
+      ],
+      "errores": [
+        "Retraer las escápulas",
+        "Mover solo la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "ext_tronco",
+        "protr_escapula"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "chair_seated_cat",
+        "chair_standing_cat",
+        "fund_wall_slide"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_gato_pie",
+      "nombre": "Gato de pie con balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "de_pie",
+      "dosis": "5 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rueda el balón adelante alargando la espalda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve a redondear"
+        }
+      ],
+      "enfoque": [
+        "movilidad segmentaria",
+        "isquiotibiales (alargamiento)",
+        "serrato"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "El peso en los arcos de los pies",
+        "El cóccix hacia atrás y arriba al alargar"
+      ],
+      "errores": [
+        "Llevar el peso a los talones",
+        "Encoger los hombros"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "ext_tronco",
+        "flex_cadera"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_fitball_rodar_abajo",
+        "cad_roll_down",
+        "acc_fitball_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_escapulas",
+      "nombre": "Protracción y retracción escapular tumbado en el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "separa las escápulas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve a neutro"
+        }
+      ],
+      "enfoque": [
+        "serrato anterior",
+        "trapecio medio",
+        "romboides"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos al techo sin abrir ni cerrar",
+        "Solo se mueven las escápulas"
+      ],
+      "errores": [
+        "Doblar los codos",
+        "Mover la columna"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "protr_escapula",
+        "retr_escapula"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_banda_extension_toracica",
+        "acc_banda_circulos",
+        "acc_banda_remo"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_elev_escapulas",
+      "nombre": "Elevación y descenso escapular tumbado en el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "sube las escápulas hacia las orejas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "bájalas hacia el cóccix"
+        }
+      ],
+      "enfoque": [
+        "trapecio inferior",
+        "serrato anterior"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "elev_escapulas_bajo",
+          "descripcion": "Brazos al techo en vez de atrás",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Brazos atrás en V con las manos más altas que los hombros",
+        "Descenso más intenso que la subida"
+      ],
+      "errores": [
+        "Retraer las escápulas al bajarlas",
+        "Despegar las costillas"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "depr_escapula"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_escapulas",
+        "acc_banda_circulos",
+        "ref_arm_arcs"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_circulos",
+      "nombre": "Círculos de brazos con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "6 por sentido",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "inicia el círculo"
+        },
+        {
+          "fase": "exhala",
+          "accion": "termínalo"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "deltoides",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda detrás de las escápulas y siempre tensa",
+        "Círculos pequeños"
+      ],
+      "errores": [
+        "Despegar las costillas",
+        "Perder la tensión de la banda"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_hombro",
+        "abd_hombro",
+        "ext_hombro"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "ref_arm_arcs",
+        "cad_arm_arcs",
+        "acc_rulo_escapulas"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_rotacion",
+      "nombre": "Rotación lumbar en supino con los pies en el balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "4 por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "rota la pelvis desplazando el balón"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve al centro"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "multífidos"
+      ],
+      "tags": [
+        "supino",
+        "rotacion_espinal",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Talones sobre el balón y brazos en cruz",
+        "Los hombros no se despegan"
+      ],
+      "errores": [
+        "Rotación pasiva y rápida",
+        "Despegar el hombro contrario"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "rot_tronco",
+        "estab_lumbar"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "fund_costal_oposicion",
+        "acc_fitball_aislamientos",
+        "ref_spine_twist_seated"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_sirena",
+      "nombre": "Sirena sentado en el balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "5 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina el tronco desplazando el balón al lado contrario"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "inclinacion_lateral",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies firmes en el suelo",
+        "Los costados se alargan"
+      ],
+      "errores": [
+        "Flexionar la columna",
+        "Despegar un pie"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "incl_tronco",
+        "estab_pelvis"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "ref_mermaid",
+        "chair_mermaid",
+        "mat_mermaid"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_aislamientos",
+      "nombre": "Aislamientos de pelvis y tronco sentado en el balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "4 por dirección",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "mueve la pelvis o el tronco"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve al centro"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "transverso"
+      ],
+      "tags": [
+        "control_neutro",
+        "inclinacion_lateral",
+        "rotacion_espinal"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Los hombros a la misma altura",
+        "Movimientos pequeños y aislados"
+      ],
+      "errores": [
+        "Mover todo a la vez",
+        "Separar las rodillas"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "incl_tronco",
+        "rot_tronco",
+        "estab_pelvis"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "fund_costal_oposicion",
+        "acc_fitball_rotacion",
+        "ref_spine_twist_seated"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_rodar_abajo",
+      "nombre": "Roll down de pie con balón en la pared",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "de_pie",
+      "dosis": "4 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "enrolla desde la cabeza hasta abajo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "abajo"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube colocando primero la pelvis"
+        }
+      ],
+      "enfoque": [
+        "movilidad segmentaria",
+        "isquiotibiales (alargamiento)"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Balón en la zona lumbar contra la pared",
+        "Primero la columna y luego la cadera"
+      ],
+      "errores": [
+        "Bloquear las rodillas",
+        "Pegar la barbilla al pecho"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_fitball_gato_pie",
+        "cad_roll_down",
+        "acc_fitball_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_chest_lift",
+      "nombre": "Chest lift (elevación de pecho)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara con flexión craneovertebral"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube cabeza y pecho"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "oblicuos"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "chest_lift_manos",
+          "descripcion": "Manos en la nuca sosteniendo la cabeza",
+          "elimina_tags": []
+        }
+      ],
+      "claves": [
+        "Las costillas se acercan al pubis, no el pubis a las costillas",
+        "Mirada a las rodillas"
+      ],
+      "errores": [
+        "Abombar el abdomen",
+        "Tirar del cuello"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "mat_open_leg_rocker_prep",
+        "mat_saw"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_prep_abdominal",
+      "nombre": "Preparación abdominal con banda (soporte del cuello)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "flexión craneovertebral"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube flexionando la zona dorsal"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja vértebra a vértebra"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "flexores cervicales profundos (largo del cuello)"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La banda bajo la columna sujeta el cuello",
+        "Mirada al frente"
+      ],
+      "errores": [
+        "Tirar de la banda con los brazos",
+        "Protruir el abdomen"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cervical"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "mat_open_leg_rocker_prep",
+        "cad_roll_down"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_prep_abdominal",
+      "nombre": "Preparación abdominal tumbado en el rulo",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "flexiona la zona dorsal sin perder el equilibrio"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "oblicuos"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo a lo largo de la columna",
+        "Pies separados para más estabilidad"
+      ],
+      "errores": [
+        "Rotar al subir",
+        "Perder el neutro de la pelvis"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "estab_lumbar"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion",
+        "ref_short_box_round"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_hundred",
+      "nombre": "Hundred con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "10 series",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "cinco tirones de la banda"
+        },
+        {
+          "fase": "exhala",
+          "accion": "cinco tirones"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "hundred_banda_cabeza",
+          "descripcion": "Cabeza apoyada",
+          "elimina_tags": [
+            "cabeza_elevada",
+            "flexion_espinal_cargada"
+          ]
+        }
+      ],
+      "claves": [
+        "Piernas en mesa y banda sobre las rodillas",
+        "El tirón nace en la escápula"
+      ],
+      "errores": [
+        "Tensión en el cuello",
+        "Mover el tronco con los brazos"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "ext_hombro"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "mat_open_leg_rocker_prep",
+        "acc_banda_sierra"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_hundred",
+      "nombre": "Hundred con rulo tras la espalda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "10 series",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "cinco bombeos"
+        },
+        {
+          "fase": "exhala",
+          "accion": "cinco bombeos"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "El rulo sostiene la flexión dorsal",
+        "Brazos a la altura de los hombros"
+      ],
+      "errores": [
+        "Hundirse en el rulo",
+        "Bombear desde los codos"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "ext_hombro"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "mat_open_leg_rocker_prep",
+        "acc_banda_sierra"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_aro_hundred",
+      "nombre": "Hundred con aro en las manos",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "10 series",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "cinco presiones del aro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "cinco presiones"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "pectoral mayor",
+        "serrato"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Aro entre los talones de las manos",
+        "Presión suave sin perder la escápula"
+      ],
+      "errores": [
+        "Apretar con los hombros",
+        "Tensión en el cuello"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "add_hombro_h"
+      ],
+      "fisica": "aro",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion",
+        "ref_short_box_round"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_roll_up",
+      "nombre": "Roll up asistido con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "5 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "bascula la pelvis atrás"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda hasta tumbarte"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube vértebra a vértebra"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso"
+      ],
+      "tags": [
+        "flexion_espinal_cargada",
+        "cabeza_elevada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda en los pies y codos que pueden doblarse",
+        "La banda sostiene parte del peso"
+      ],
+      "errores": [
+        "Tirar solo con los brazos",
+        "Saltarse el apoyo lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "mat_open_leg_rocker_prep",
+        "cad_roll_down"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_aro_roll_up",
+      "nombre": "Roll up con aro en las manos",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "5 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "enrolla llevando el aro paralelo a las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bascula atrás"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja articulando"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "pectoral mayor"
+      ],
+      "tags": [
+        "supino",
+        "flexion_espinal_cargada",
+        "cabeza_elevada",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Presión ligera del aro al subir",
+        "Pasa por el apoyo lumbar"
+      ],
+      "errores": [
+        "Subir con impulso",
+        "Despegar los talones"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "add_hombro_h"
+      ],
+      "fisica": "aro",
+      "sustitutos": [
+        "acc_aro_hundred",
+        "mat_chest_lift",
+        "acc_banda_prep_abdominal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_media_flexion",
+      "nombre": "Media flexión atrás sentado con banda (half roll back)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "bascula atrás redondeando"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve adelante"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "oblicuos"
+      ],
+      "tags": [
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La banda en los pies facilita la vuelta",
+        "Sin apoyar la zona lumbar"
+      ],
+      "errores": [
+        "Protruir el abdomen",
+        "Encoger los hombros"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "estab_lumbar"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "cad_roll_down",
+        "chair_spine_stretch",
+        "mat_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_media_flexion",
+      "nombre": "Media flexión atrás sentado en el balón",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "bascula la pelvis atrás redondeando"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "oblicuos"
+      ],
+      "tags": [
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies bien apoyados y rodillas a la misma distancia",
+        "El balón rueda poco"
+      ],
+      "errores": [
+        "Perder la alineación de las rodillas",
+        "Caer hacia atrás"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "estab_pelvis"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "chair_push_down",
+        "cad_roll_down",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_oblicuos",
+      "nombre": "Oblicuos rodando atrás con banda",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "sentado",
+      "dosis": "4 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "bascula atrás y gira llevando el codo atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve al centro"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "recto abdominal",
+        "transverso"
+      ],
+      "tags": [
+        "flexion_espinal_cargada",
+        "flexion_rotacion",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Primero bascula y luego gira",
+        "Mirada a la mano"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Apoyar la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "rot_tronco"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion",
+        "ref_short_box_round"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_oblicuos",
+      "nombre": "Oblicuos con una pierna en el balón",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "8 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "gira hacia la rodilla flexionada mientras cambias las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "cambia"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "recto abdominal",
+        "flexores de cadera"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada",
+        "flexion_rotacion",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Una pierna en mesa y la otra estirada sobre el balón",
+        "Codos abiertos"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Perder la flexión del tronco"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "rot_tronco",
+        "flex_cadera"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_rulo_sls",
+        "mat_teaser_one_leg",
+        "acc_banda_uve_prep"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_sls",
+      "nombre": "Single leg stretch tumbado en el rulo",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "10 cambios",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira una pierna"
+        },
+        {
+          "fase": "inhala",
+          "accion": "cambia"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "oblicuos"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos en el suelo para el equilibrio",
+        "La pelvis no rota"
+      ],
+      "errores": [
+        "Rotar sobre el rulo",
+        "Bajar demasiado la pierna"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera",
+        "ext_rodilla"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion",
+        "chair_push_down"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_dls",
+      "nombre": "Double leg stretch con banda elástica",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira piernas en diagonal y brazos atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a agruparte"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "cuádriceps"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada",
+        "palanca_larga_piernas",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "dls_banda_solo_piernas",
+          "descripcion": "Solo piernas, brazos a los lados",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "La banda sostiene el peso de las piernas",
+        "Las piernas bajan solo hasta donde la lumbar aguanta"
+      ],
+      "errores": [
+        "Perder la retroversión",
+        "Llevar los brazos detrás de las orejas"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera",
+        "ext_rodilla",
+        "flex_hombro"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_double_leg_stretch",
+        "mat_single_straight_leg",
+        "acc_rulo_sls"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_aro_tijeras",
+      "nombre": "Tijeras con aro en las manos",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "10 cambios",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "cambia de pierna apretando el aro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "cambia"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada",
+        "palanca_larga_piernas",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La pierna que se aleja marca el rango",
+        "Rodillas estiradas sin bloquear"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Tirar de la pierna de forma brusca"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera",
+        "ext_cadera"
+      ],
+      "fisica": "aro",
+      "sustitutos": [
+        "acc_rulo_sls",
+        "mat_teaser_one_leg",
+        "acc_banda_uve_prep"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_pelota_leg_lowers",
+      "nombre": "Descenso de piernas con pelota entre los tobillos",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja las piernas manteniendo la retroversión"
+        },
+        {
+          "fase": "inhala",
+          "accion": "súbelas"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "aductores",
+        "flexores de cadera"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada",
+        "palanca_larga_piernas",
+        "presion_intraabdominal_alta"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "leg_lowers_cabeza",
+          "descripcion": "Cabeza apoyada y rango corto",
+          "elimina_tags": [
+            "cabeza_elevada",
+            "flexion_espinal_cargada"
+          ]
+        }
+      ],
+      "claves": [
+        "Manos detrás de la cabeza",
+        "Bajar solo hasta donde la pelvis no se mueve"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Bloquear la respiración"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_cadera",
+        "flex_tronco",
+        "estab_lumbar",
+        "add_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_uve_prep",
+        "acc_aro_uve_prep",
+        "mat_teaser_one_leg"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_uve_prep",
+      "nombre": "Preparación a la uve con banda",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rueda hasta sentarte por detrás de los isquiones"
+        },
+        {
+          "fase": "inhala",
+          "accion": "alarga la zona dorsal"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "flexores de cadera"
+      ],
+      "tags": [
+        "supino",
+        "flexion_espinal_cargada",
+        "cabeza_elevada",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Una pierna en el suelo y la otra en la banda",
+        "Pasa por el apoyo lumbar"
+      ],
+      "errores": [
+        "Subir con impulso",
+        "Cerrar el pecho"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera",
+        "ext_rodilla"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "chair_push_down",
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_aro_uve_prep",
+      "nombre": "Preparación a la uve con aro entre las rodillas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rueda arriba apretando el aro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "alarga"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "aductores"
+      ],
+      "tags": [
+        "supino",
+        "flexion_espinal_cargada",
+        "cabeza_elevada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies apoyados en el suelo",
+        "El aro ayuda a conectar el abdomen"
+      ],
+      "errores": [
+        "Apretar con la respiración bloqueada",
+        "Cerrar el pecho"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "add_cadera"
+      ],
+      "fisica": "aro",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion",
+        "ref_short_box_round"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_rolling",
+      "nombre": "Rodar como una pelota con banda en los pies",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "sentado_sacro",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rueda atrás hasta las escápulas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve al equilibrio"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso"
+      ],
+      "tags": [
+        "rodar_columna",
+        "flexion_espinal_cargada",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La banda ayuda a mantener el equilibrio",
+        "Rueda solo hasta las escápulas"
+      ],
+      "errores": [
+        "Iniciar con el cuello",
+        "Apoyar la cabeza"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco",
+        "estab_lumbar"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion",
+        "mat_open_leg_rocker_prep"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_rollout",
+      "nombre": "Plancha de rodillas rodando el balón (rollout)",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "arrodillado",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rueda el balón adelante en línea"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "recto abdominal",
+        "serrato anterior",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "presion_intraabdominal_alta",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Hombro, cadera y rodilla en la misma línea",
+        "Mirada al frente"
+      ],
+      "errores": [
+        "Hundir la lumbar",
+        "Sentarse hacia atrás"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "estab_lumbar",
+        "protr_escapula",
+        "flex_hombro"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "fund_hover",
+        "ref_knee_stretch_flat",
+        "fund_superman"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_walkout",
+      "nombre": "Andar en prono sobre el balón (walkout)",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "5 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "camina adelante con las manos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "serrato anterior",
+        "pectoral mayor",
+        "tríceps"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "escapula_estabilidad",
+        "presion_intraabdominal_alta"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Empuja el suelo con las manos",
+        "Pelvis y columna en neutro"
+      ],
+      "errores": [
+        "Hundirse entre las escápulas",
+        "Hundir la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "estab_lumbar",
+        "protr_escapula"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "fund_hover",
+        "chair_kneeling_plank",
+        "acc_fitball_pared"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_knee_tuck",
+      "nombre": "Rodillas al pecho con los pies en el balón (knee tuck)",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva las rodillas al pecho rodando el balón"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a plancha"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "recto abdominal",
+        "serrato anterior"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Hombros encima de las manos",
+        "El balón rueda en línea recta"
+      ],
+      "errores": [
+        "Hundir la lumbar al volver",
+        "Escápulas aladas"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "estab_lumbar",
+        "protr_escapula"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "fund_hover",
+        "ref_dead_bug_straps",
+        "ref_knee_stretch_flat"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_pike",
+      "nombre": "Pike con los pies en el balón",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "5 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube la pelvis rodando el balón"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja a plancha"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "recto abdominal",
+        "serrato anterior",
+        "tríceps"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta",
+        "inversion",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Hombros encima de las manos",
+        "Piernas largas"
+      ],
+      "errores": [
+        "Echar los hombros atrás",
+        "Doblar las rodillas"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "protr_escapula",
+        "estab_lumbar"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_fitball_knee_tuck",
+        "acc_fitball_walkout",
+        "acc_fitball_rollout"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_toe_taps",
+      "nombre": "Toe taps tumbado en el rulo",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "8 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja una punta al suelo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a mesa"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos",
+        "multífidos"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Piernas en mesa y manos en el suelo",
+        "La pelvis no rota sobre el rulo"
+      ],
+      "errores": [
+        "Perder el equilibrio",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_mesa",
+        "mat_toe_taps",
+        "sc_toe_taps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_mesa",
+      "nombre": "Elevación de pierna a mesa tumbado en el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "8 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube un pie a mesa"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve a apoyarlo"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos",
+        "multífidos"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies apoyados al ancho de caderas",
+        "Ni el rulo ni la pelvis se mueven"
+      ],
+      "errores": [
+        "Usar el recto abdominal al subir",
+        "Rotar la pelvis"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "mat_toe_taps",
+        "acc_rulo_basculacion",
+        "sc_toe_taps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_teaser2",
+      "nombre": "Teaser II (piernas quietas, tronco sube y baja)",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "sentado_sacro",
+      "dosis": "3 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja el tronco manteniendo las piernas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube a la V"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "flexores de cadera"
+      ],
+      "tags": [
+        "flexion_espinal_cargada",
+        "palanca_larga_piernas",
+        "presion_intraabdominal_alta",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "teaser2_rodillas",
+          "descripcion": "Rodillas flexionadas y pies apoyados",
+          "elimina_tags": [
+            "palanca_larga_piernas"
+          ]
+        }
+      ],
+      "claves": [
+        "Las piernas no se mueven mientras el tronco baja",
+        "Articula la columna"
+      ],
+      "errores": [
+        "Mover las piernas",
+        "Subir con impulso"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_uve_prep",
+        "mat_teaser_one_leg",
+        "mat_rolling_ball"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_teaser3",
+      "nombre": "Teaser III (tronco y piernas a la vez)",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "3 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube tronco y piernas a la V"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja los dos a la vez"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "flexores de cadera"
+      ],
+      "tags": [
+        "supino",
+        "flexion_espinal_cargada",
+        "palanca_larga_piernas",
+        "presion_intraabdominal_alta",
+        "flexion_cadera_profunda",
+        "cabeza_elevada"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Tronco y piernas llegan a la vez",
+        "La lumbar se apoya al bajar"
+      ],
+      "errores": [
+        "Lanzar las piernas",
+        "Arquear la lumbar al bajar"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_uve_prep",
+        "mat_teaser_one_leg",
+        "mat_teaser2"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_teaser_one_leg",
+      "nombre": "Teaser a una pierna",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "3 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "rueda hasta la V con una pierna estirada"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja articulando"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "flexores de cadera"
+      ],
+      "tags": [
+        "supino",
+        "flexion_espinal_cargada",
+        "cabeza_elevada",
+        "flexion_cadera_profunda",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Un pie apoyado y muslos juntos",
+        "Los brazos paralelos a la pierna"
+      ],
+      "errores": [
+        "Subir con impulso",
+        "Cerrar el pecho"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "chair_push_down",
+        "acc_banda_media_flexion",
+        "acc_fitball_media_flexion"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_crab",
+      "nombre": "Crab (cangrejo)",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "sentado_sacro",
+      "dosis": "4 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "rueda atrás"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda adelante hasta apoyar suavemente la coronilla"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "aductores"
+      ],
+      "tags": [
+        "rodar_columna",
+        "flexion_espinal_cargada",
+        "flexion_cadera_profunda",
+        "inversion",
+        "aduccion_cadera"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies cruzados y manos en los pies",
+        "El peso nunca carga la cabeza"
+      ],
+      "errores": [
+        "Cargar la cabeza",
+        "Perder la forma de la C"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco",
+        "add_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_aro_uve_prep",
+        "ref_horseback",
+        "bar_horseback"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_puente_articulado",
+      "nombre": "Puente articulado con los pies sobre el balón",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "despega la pelvis hasta las escápulas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja articulando"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "oblicuos"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Talones sobre el balón y pantorrillas verticales arriba",
+        "El balón no se mueve"
+      ],
+      "errores": [
+        "Cargar el cuello",
+        "Hiperextender la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_rulo_puente",
+        "acc_fitball_puente"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_puente",
+      "nombre": "Puente con los pies sobre el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "eleva la pelvis presionando el rulo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Arcos de los pies sobre el rulo",
+        "El rulo no rueda"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Arquear la lumbar arriba"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "sc_bridge",
+        "ref_bridging"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_clam",
+      "nombre": "Almeja con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "10 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "abre la rodilla contra la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "cierra"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "rotadores externos"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda por encima de las rodillas y pies juntos",
+        "La pelvis no rueda"
+      ],
+      "errores": [
+        "Rodar la pelvis hacia atrás",
+        "Hundir la cintura"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "rot_ext_cadera",
+        "abd_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "fund_clam",
+        "mat_side_up_down",
+        "ref_side_lying_clam"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_abd_lateral",
+      "nombre": "Abducción tendido lateral con banda en los tobillos",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "8 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "eleva la pierna de arriba contra la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "glúteo menor"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Hombro, cadera y tobillo en línea",
+        "Hueco entre la cintura y el suelo"
+      ],
+      "errores": [
+        "Llevar los pies por detrás",
+        "Volcar la pelvis"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "abd_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "fund_clam",
+        "ref_side_lying_abduction",
+        "bar_side_leg_lift"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_aro_aduccion_lateral",
+      "nombre": "Aducción tendido lateral apretando el aro",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "8 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "aprieta el aro hacia abajo con la pierna de arriba"
+        },
+        {
+          "fase": "inhala",
+          "accion": "suelta"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "transverso"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "asimetrico",
+        "aduccion_cadera"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Aro entre los tobillos y piernas estiradas",
+        "La pelvis se queda vertical"
+      ],
+      "errores": [
+        "Volcar la pelvis adelante",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "add_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "aro",
+      "sustitutos": [
+        "mat_inner_thigh",
+        "cad_side_leg_springs",
+        "mat_side_circles"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_pelota_doble_lateral",
+      "nombre": "Elevación de las dos piernas tendido lateral con pelota",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "8 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "aprieta la pelota y eleva las dos piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "glúteo medio",
+        "oblicuos",
+        "cuadrado lumbar"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico",
+        "aduccion_cadera"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pelota entre los tobillos",
+        "Las piernas suben juntas sin volcar"
+      ],
+      "errores": [
+        "Volcar la pelvis",
+        "Usar el impulso"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "add_cadera",
+        "abd_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_plancha_lateral",
+        "cad_side_leg_springs",
+        "sc_side_kick"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_pelota_talones_prono",
+      "nombre": "Apretar talones en prono con pelota",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "aprieta la pelota alargando la lumbar"
+        },
+        {
+          "fase": "inhala",
+          "accion": "relaja"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "rotadores externos",
+        "transverso"
+      ],
+      "tags": [
+        "prono"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas a 90° y pelota entre los tobillos",
+        "El pubis apoyado"
+      ],
+      "errores": [
+        "Anteversión de la pelvis",
+        "Comprimir la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_cadera",
+        "rot_ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_puente_aro",
+        "mat_shoulder_bridge",
+        "acc_rulo_puente"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_pelota_curl_prono",
+      "nombre": "Flexión de rodilla en prono apretando la pelota",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "8 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "aprieta la pelota flexionando más la rodilla"
+        },
+        {
+          "fase": "inhala",
+          "accion": "relaja"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales",
+        "gemelos"
+      ],
+      "tags": [
+        "prono",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pelota entre muslo y pantorrilla",
+        "Frente sobre las manos"
+      ],
+      "errores": [
+        "Despegar el pubis",
+        "Rotar la pelvis"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_rodilla",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_rulo_puente",
+        "mat_one_leg_circle"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_ext_cadera",
+      "nombre": "Extensión de cadera en prono sobre el balón",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "8 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "eleva la pierna lejos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájala"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "prono",
+        "asimetrico",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos en el suelo y balón bajo la pelvis",
+        "La pierna se alarga antes de subir"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_fitball_puente",
+        "acc_fitball_puente_articulado"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_sentadilla",
+      "nombre": "Sentadilla con balón en la pared",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja hasta 90°"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_sentadilla",
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "sentadilla_balon_corta",
+          "descripcion": "Bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Balón en la zona lumbar contra la pared",
+        "Rodillas sobre el segundo dedo"
+      ],
+      "errores": [
+        "Rodillas por delante de los dedos",
+        "Retroversión al bajar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "fund_sentadilla_pared",
+        "cad_squat_push",
         "ref_footwork_unipodal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_superman",
+      "nombre": "Supermán con banda elástica",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "cuadrupedia",
+      "dosis": "6 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira pierna y brazo contrarios estirando la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "deltoides",
+        "transverso",
+        "serrato anterior"
+      ],
+      "tags": [
+        "cuadrupedia",
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "superman_banda_pierna",
+          "descripcion": "Solo la pierna, mano apoyada",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Banda sujeta con la rodilla y la mano del mismo lado",
+        "Un vaso de agua en la espalda"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Hundir la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_cadera",
+        "flex_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "cad_quadruped_hip_ext",
+        "acc_fitball_natacion",
+        "fund_superman"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_superman",
+      "nombre": "Supermán con rulo bajo las rodillas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "cuadrupedia",
+      "dosis": "3 × 10 s por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "eleva brazo y pierna contrarios"
+        },
+        {
+          "fase": "inhala",
+          "accion": "respira manteniendo"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "multífidos",
+        "oblicuos",
+        "serrato anterior"
+      ],
+      "tags": [
+        "cuadrupedia",
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas sobre el rulo",
+        "La pelvis no rota"
+      ],
+      "errores": [
+        "Perder el equilibrio",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_cadera",
+        "flex_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "fund_superman",
+        "cad_quadruped_hip_ext",
+        "acc_fitball_puente_articulado"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_natacion",
+      "nombre": "Natación de piernas sobre el balón",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "4 ciclos",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "cuatro tijeras de piernas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "cuatro tijeras"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "transverso"
+      ],
+      "tags": [
+        "prono",
+        "asimetrico",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos en el suelo y balón bajo la pelvis",
+        "Piernas largas a la altura de las caderas"
+      ],
+      "errores": [
+        "Anteversión de la pelvis",
+        "Rotar"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_fitball_puente",
+        "mat_shoulder_bridge",
+        "acc_fitball_puente_articulado"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_braza_prep",
+      "nombre": "Preparación para braza con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "4 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja las escápulas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "extiende la zona dorsal abriendo la banda"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "extensores torácicos",
+        "trapecio inferior",
+        "tríceps"
+      ],
+      "tags": [
+        "prono",
+        "extension_espinal",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda en la espalda y antebrazos apoyados",
+        "Extensión pequeña y dorsal"
+      ],
+      "errores": [
+        "Comprimir la lumbar",
+        "Hiperextender el cuello"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_tronco",
+        "abd_hombro_h",
+        "ext_codo"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "sc_thoracic_ext_seated",
+        "acc_foam_toracico",
+        "sc_apertura"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_pull_apart",
+      "nombre": "Aperturas de banda de pie (pull apart)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "10 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "abre la banda llevando las escápulas atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "romboides",
+        "trapecio medio",
+        "deltoides posterior"
+      ],
+      "tags": [
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos a la altura del pecho",
+        "Escápulas antes que manos"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Subir los hombros"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "abd_hombro_h",
+        "retr_escapula"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_banda_remo",
+        "ref_standing_row",
+        "acc_banda_rot_ext"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_y",
+      "nombre": "Elevación en Y con banda (trapecio inferior)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "eleva los brazos en Y separando la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "trapecio inferior",
+        "serrato anterior"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "y_banda_baja",
+          "descripcion": "Brazos solo hasta la altura de los hombros",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Pulgares hacia arriba",
+        "Escápulas abajo durante todo el gesto"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Encoger los hombros"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "flex_hombro",
+        "depr_escapula"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_fitball_pared",
+        "cad_standing_pull_down",
+        "acc_aro_press"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_pared",
+      "nombre": "Flexiones en la pared con balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "dobla los codos acercando el pecho al balón"
+        },
+        {
+          "fase": "exhala",
+          "accion": "empuja"
+        }
+      ],
+      "enfoque": [
+        "serrato anterior",
+        "pectoral mayor",
+        "tríceps"
+      ],
+      "tags": [
+        "apoyo_manos_carga_parcial",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Balón contra la pared a la altura del pecho",
+        "Cuerpo en línea"
+      ],
+      "errores": [
+        "Hundirse entre las escápulas",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "protr_escapula",
+        "ext_codo",
+        "flex_codo"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_aro_press",
+        "cad_boxing",
+        "chair_triceps_press"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_lateral",
+      "nombre": "Desplazamiento lateral con banda (monster walk)",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "10 pasos por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "da el paso lateral"
+        },
+        {
+          "fase": "inhala",
+          "accion": "junta sin perder la tensión"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "glúteo menor"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda por encima de las rodillas o en los tobillos",
+        "Rodillas suaves y pelvis nivelada"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Balancear el tronco"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "abd_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "fund_clam",
+        "acc_banda_abd_lateral",
+        "ref_side_splits"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_dart",
+      "nombre": "Dardo (dart)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja las escápulas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "eleva el pecho y los brazos hacia los pies"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "extensores torácicos",
+        "trapecio inferior",
+        "romboides"
+      ],
+      "tags": [
+        "prono",
+        "extension_espinal",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos a los lados con las palmas hacia el cuerpo",
+        "Extensión desde la zona dorsal"
+      ],
+      "errores": [
+        "Comprimir la lumbar",
+        "Hiperextender el cuello"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_tronco",
+        "retr_escapula",
+        "depr_escapula"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "sc_thoracic_ext_seated",
+        "acc_foam_toracico",
+        "sc_apertura"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_heel_beats",
+      "nombre": "Golpes de talón en prono (heel beats)",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "3 × 8 golpes",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "cinco golpes"
+        },
+        {
+          "fase": "exhala",
+          "accion": "cinco golpes"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "aductores",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "prono"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Piernas despegadas solo unos centímetros",
+        "El pubis empuja la colchoneta"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Elevar demasiado las piernas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "ext_cadera",
+        "add_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_puente_aro",
+        "acc_fitball_puente"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_side_kick_pedaleo",
+      "nombre": "Side kick: pedaleo",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "4 por sentido",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva la rodilla al pecho y estira atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "invierte el sentido"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "glúteo mayor",
+        "flexores de cadera"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La pierna se mantiene a la altura de la cadera",
+        "El tronco no rueda"
+      ],
+      "errores": [
+        "Rodar la pelvis",
+        "Arquear la lumbar en la extensión"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_cadera",
+        "ext_cadera",
+        "flex_rodilla",
+        "ext_rodilla",
+        "estab_lateral"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_side_kick",
+        "ref_side_footwork",
+        "sc_side_kick"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_thigh_stretch",
+      "nombre": "Thigh stretch en el suelo",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "arrodillado",
+      "dosis": "5 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "inclínate atrás en bloque desde las rodillas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps (excéntrico)",
+        "transverso",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "De la cabeza a las rodillas en una línea",
+        "Glúteo activo para no doblar la cadera"
+      ],
+      "errores": [
+        "Doblar la cadera",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_rodilla",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_fitball_puente",
+        "acc_fitball_equilibrio",
+        "acc_puente_aro"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_twist",
+      "nombre": "Twist (giro en plancha lateral)",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "integracion",
+      "posicion": "plancha",
+      "dosis": "3 por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "sube a plancha lateral"
+        },
+        {
+          "fase": "exhala",
+          "accion": "gira el pecho hacia el suelo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "serrato anterior",
+        "glúteo medio"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "rotacion_espinal",
+        "asimetrico",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Mano bajo el hombro",
+        "La pelvis sube antes de girar"
+      ],
+      "errores": [
+        "Hundir la cadera",
+        "Rotar solo el brazo"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "rot_tronco",
+        "estab_lateral"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_spine_twist",
+        "chair_spine_twist",
+        "fund_costal_oposicion"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_sierra",
+      "nombre": "Sierra con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "3 por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "rota"
+        },
+        {
+          "fase": "exhala",
+          "accion": "flexiona y tira de la banda hacia atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a erguirte"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "extensores",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "flexion_rotacion",
+        "flexion_espinal",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Los dos isquiones apoyados",
+        "La flexión empieza por la cabeza"
+      ],
+      "errores": [
+        "Levantar un isquion",
+        "Flexionar desde la cadera"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "rot_tronco",
+        "flex_tronco",
+        "ext_hombro",
+        "rot_int_hombro"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_fitball_spine_stretch",
+        "mat_spine_stretch",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_aro_sierra",
+      "nombre": "Sierra con aro en el pecho",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "3 por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "rota abrazando el aro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "flexiona apretando el aro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "extensores",
+        "serrato anterior"
+      ],
+      "tags": [
+        "flexion_rotacion",
+        "flexion_espinal",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "El aro en la parte baja del esternón",
+        "Rota con la pelvis quieta"
+      ],
+      "errores": [
+        "Levantar un isquion",
+        "Encoger los hombros"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "rot_tronco",
+        "flex_tronco"
+      ],
+      "fisica": "aro",
+      "sustitutos": [
+        "acc_fitball_spine_stretch",
+        "mat_spine_stretch",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_sirena",
+      "nombre": "Sirena con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "5 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina estirando la banda por encima de la cabeza"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "deltoides"
+      ],
+      "tags": [
+        "inclinacion_lateral",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Escápula estable antes de mover el brazo",
+        "Los costados se alargan"
+      ],
+      "errores": [
+        "Flexionar la columna",
+        "Encoger el hombro"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "incl_tronco",
+        "abd_hombro"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_mermaid",
+        "ref_mermaid",
+        "chair_mermaid"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_sirena",
+      "nombre": "Sirena deslizando el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "5 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina deslizando el rulo con la mano"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "inclinacion_lateral",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Isquion contrario apoyado",
+        "La mano empuja el rulo lejos"
+      ],
+      "errores": [
+        "Levantar el isquion",
+        "Girar el pecho"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "incl_tronco"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "ref_mermaid",
+        "chair_mermaid",
+        "mat_mermaid"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_side_bend_prep",
+      "nombre": "Preparación a la flexión lateral con banda (side bend prep)",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "5 por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "eleva la pelvis inclinando sobre la mano de apoyo"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "glúteo medio",
+        "deltoides"
+      ],
+      "tags": [
+        "inclinacion_lateral",
+        "asimetrico",
+        "apoyo_manos_carga_parcial",
+        "gluteo_medio",
+        "overhead",
+        "decubito_lateral"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Empuja el suelo con la mano",
+        "La pelvis sube mucho"
+      ],
+      "errores": [
+        "Hundir el hombro de apoyo",
+        "Flexionar la columna"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "incl_tronco",
+        "abd_hombro",
+        "abd_cadera"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_mermaid",
+        "ref_mermaid",
+        "chair_mermaid"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_spine_stretch",
+      "nombre": "Spine stretch con banda elástica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "4 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "flexiona desde la cabeza manteniendo los brazos arriba"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "extensores",
+        "trapecio inferior",
+        "tríceps"
+      ],
+      "tags": [
+        "flexion_espinal",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Sentado sobre la banda con los brazos arriba",
+        "La pelvis se queda vertical"
+      ],
+      "errores": [
+        "Flexionar desde la cadera",
+        "Encoger los hombros"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_fitball_spine_stretch",
+        "mat_spine_stretch",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_spine_stretch",
+      "nombre": "Flexión de columna sentado rodando el balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "4 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "flexiona rodando el balón adelante"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve a erguirte"
+        }
+      ],
+      "enfoque": [
+        "extensores",
+        "isquiotibiales (alargamiento)"
+      ],
+      "tags": [
+        "flexion_espinal"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos sobre el balón cerca del cuerpo",
+        "Piernas separadas"
+      ],
+      "errores": [
+        "Levantar los talones",
+        "Flexionar desde la cadera"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "mat_spine_stretch",
+        "chair_spine_stretch",
+        "acc_fitball_gato_pie"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_descanso",
+      "nombre": "Posición de descanso sobre el balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "prono",
+      "dosis": "4 respiraciones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "respira hacia la espalda"
+        },
+        {
+          "fase": "exhala",
+          "accion": "relaja la zona lumbar"
+        }
+      ],
+      "enfoque": [
+        "extensores (alargamiento)",
+        "respiración"
+      ],
+      "tags": [
+        "prono",
+        "flexion_espinal",
+        "respiracion"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Abraza el balón con las piernas semiflexionadas",
+        "Balanceo suave si apetece"
+      ],
+      "errores": [
+        "Tensión en los hombros",
+        "Bloquear la respiración"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "flex_tronco"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "mat_spine_stretch",
+        "acc_fitball_spine_stretch",
+        "chair_spine_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_equilibrio",
+      "nombre": "Equilibrio sentado en el balón con un pie despegado",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "despega un pie manteniendo la pelvis nivelada"
+        },
+        {
+          "fase": "inhala",
+          "accion": "apóyalo"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos",
+        "cuadrado lumbar"
+      ],
+      "tags": [
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Manos en las crestas ilíacas",
+        "Crece antes de despegar el pie"
+      ],
+      "errores": [
+        "Inclinarse hacia el lado",
+        "Despegar el pie de golpe"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "estab_pelvis",
+        "flex_cadera"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_rulo_mesa",
+        "acc_fitball_basculacion",
+        "mat_toe_taps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_braza_prep",
+      "nombre": "Preparación para braza con rulo bajo las manos",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "prono",
+      "dosis": "4 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja las escápulas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "extiende la zona dorsal atrayendo el rulo"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "extensores torácicos",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "prono",
+        "extension_espinal",
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos en V con las manos sobre el rulo",
+        "Extensión desde la cabeza a la zona dorsal"
+      ],
+      "errores": [
+        "Comprimir la lumbar",
+        "Encoger los hombros"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_tronco",
+        "depr_escapula"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "fund_porteria",
+        "mat_dart",
+        "mat_swan_neck_roll"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_ext_toracica",
+      "nombre": "Extensión torácica arrodillado sobre el balón",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "arrodillado",
+      "dosis": "4 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja las escápulas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "extiende desde el esternón"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve sobre el balón"
+        }
+      ],
+      "enfoque": [
+        "extensores torácicos",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "extension_espinal",
+        "flexion_espinal"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pubis pegado al balón",
+        "Dorsos de las manos en la frente"
+      ],
+      "errores": [
+        "Extender la lumbar",
+        "Hiperextender el cuello"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "ext_tronco",
+        "depr_escapula"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "chair_standing_cat",
+        "chair_seated_cat",
+        "ref_rowing"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_v_invertida",
+      "nombre": "Estiramiento en V invertida",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "plancha",
+      "dosis": "3 × 5 respiraciones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "lleva la pelvis arriba y atrás"
+        },
+        {
+          "fase": "exhala",
+          "accion": "alarga la espalda"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales (alargamiento)",
+        "gemelos",
+        "dorsal ancho",
+        "serrato"
+      ],
+      "tags": [
+        "apoyo_manos_carga_parcial",
+        "inversion",
+        "flexion_cadera_profunda",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "v_invertida_pared",
+          "descripcion": "Manos en la pared, sin invertir",
+          "elimina_tags": [
+            "inversion"
+          ]
+        }
+      ],
+      "claves": [
+        "Rodillas dobladas si hace falta para alargar la espalda",
+        "Empuja el suelo"
+      ],
+      "errores": [
+        "Redondear la espalda",
+        "Hundirse en los hombros"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "flex_hombro"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "chair_hamstring1",
+        "ref_hamstring_stretch",
+        "bar_ballet_stretch"
       ],
       "origen": "repertorio"
     }

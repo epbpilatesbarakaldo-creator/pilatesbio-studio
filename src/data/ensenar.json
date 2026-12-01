@@ -5570,5 +5570,1487 @@
    }
   ],
   "senal": "3 por lado notando el estiramiento delante de la cadera"
+ },
+ "acc_banda_respiracion": {
+  "pasos": [
+   "Supino con las rodillas dobladas y la banda cruzada en las costillas bajas",
+   "Inspira expandiendo las costillas contra la banda",
+   "Exhala cerrándolas hacia la pelvis"
+  ],
+  "cue": "La banda se tensa por los lados, no por el abdomen",
+  "errores": [
+   {
+    "error": "Sube los hombros",
+    "corregir": "Manos sobre las clavículas para notarlo"
+   },
+   {
+    "error": "Abomba el abdomen",
+    "corregir": "Llevar el aire a los lados y la espalda"
+   }
+  ],
+  "senal": "6 respiraciones notando la banda en los costados"
+ },
+ "acc_fitball_basculacion": {
+  "pasos": [
+   "Sentado en el balón con los pies al ancho de caderas",
+   "Exhala y bascula la pelvis atrás rodando un poco el balón",
+   "Inspira y vuelve a neutro"
+  ],
+  "cue": "La pelvis mueve el balón, el tronco se queda",
+  "errores": [
+   {
+    "error": "Redondea la espalda",
+    "corregir": "Crecer hacia el techo antes de bascular"
+   },
+   {
+    "error": "Mueve las rodillas",
+    "corregir": "Pies más separados"
+   }
+  ],
+  "senal": "8 basculaciones sin mover el tronco"
+ },
+ "acc_rulo_basculacion": {
+  "pasos": [
+   "Supino sobre el rulo a lo largo con la cabeza apoyada",
+   "Busca el equilibrio con los brazos al lado",
+   "Exhala y bascula la pelvis atrás",
+   "Inspira y vuelve a neutro"
+  ],
+  "cue": "Movimiento pequeño, el rulo no se mueve",
+  "errores": [
+   {
+    "error": "Pierde el equilibrio",
+    "corregir": "Pies más separados y manos en el suelo"
+   },
+   {
+    "error": "Aprieta los glúteos",
+    "corregir": "Iniciar desde el abdomen bajo"
+   }
+  ],
+  "senal": "8 basculaciones estables sobre el rulo"
+ },
+ "acc_banda_gato": {
+  "pasos": [
+   "Cuadrupedia con la banda sobre la espalda pisada con las manos",
+   "Exhala y redondea empujando la banda con la espalda",
+   "Inspira y mantén",
+   "Exhala y vuelve a neutro alargando"
+  ],
+  "cue": "La banda da la referencia de toda la columna",
+  "errores": [
+   {
+    "error": "Se mueve solo la lumbar",
+    "corregir": "Empezar redondeando desde el coxis"
+   },
+   {
+    "error": "Junta las escápulas",
+    "corregir": "Empujar el suelo con las manos"
+   }
+  ],
+  "senal": "5 gatos notando la banda en toda la espalda"
+ },
+ "acc_fitball_gato_pie": {
+  "pasos": [
+   "De pie con las manos sobre el balón delante",
+   "Exhala y rueda el balón alargando la espalda",
+   "Inspira y mantén",
+   "Exhala y vuelve redondeando"
+  ],
+  "cue": "El cóccix se aleja de las manos",
+  "errores": [
+   {
+    "error": "Peso en los talones",
+    "corregir": "Llevar el peso a los arcos"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Alejar las escápulas de las orejas"
+   }
+  ],
+  "senal": "5 repeticiones con la espalda larga"
+ },
+ "acc_rulo_escapulas": {
+  "pasos": [
+   "Supino sobre el rulo con los brazos al techo",
+   "Inspira y separa las escápulas acercando las manos al techo",
+   "Exhala y vuelve a neutro"
+  ],
+  "cue": "Solo se mueven las escápulas",
+  "errores": [
+   {
+    "error": "Dobla los codos",
+    "corregir": "Brazos largos todo el tiempo"
+   },
+   {
+    "error": "Mueve el pecho",
+    "corregir": "Movimiento más pequeño"
+   }
+  ],
+  "senal": "8 repeticiones sin mover el tronco"
+ },
+ "acc_rulo_elev_escapulas": {
+  "pasos": [
+   "Supino sobre el rulo con los brazos atrás en V",
+   "Inspira y sube las escápulas hacia las orejas",
+   "Exhala y bájalas hacia el cóccix"
+  ],
+  "cue": "El descenso es más intenso que la subida",
+  "errores": [
+   {
+    "error": "Se abren las costillas",
+    "corregir": "Brazos menos atrás"
+   },
+   {
+    "error": "Junta las escápulas",
+    "corregir": "Bajar sin acercarlas"
+   }
+  ],
+  "senal": "8 repeticiones con las costillas cerradas"
+ },
+ "acc_banda_circulos": {
+  "pasos": [
+   "Supino con la banda detrás de las escápulas y los brazos al techo",
+   "Inspira y empieza un círculo pequeño",
+   "Exhala y termínalo",
+   "Cambia de sentido"
+  ],
+  "cue": "La banda siempre tensa",
+  "errores": [
+   {
+    "error": "Despega las costillas",
+    "corregir": "Círculo más pequeño"
+   },
+   {
+    "error": "Pierde la tensión",
+    "corregir": "Agarrar la banda más corta"
+   }
+  ],
+  "senal": "6 círculos por sentido con la espalda quieta"
+ },
+ "acc_fitball_rotacion": {
+  "pasos": [
+   "Supino con los talones sobre el balón y los brazos en cruz",
+   "Inspira y rota la pelvis desplazando el balón",
+   "Exhala y vuelve al centro desde el abdomen"
+  ],
+  "cue": "La vuelta la hace el abdomen",
+  "errores": [
+   {
+    "error": "Despega el hombro",
+    "corregir": "Rotación más corta"
+   },
+   {
+    "error": "Cae a un lado",
+    "corregir": "Volver con la exhalación"
+   }
+  ],
+  "senal": "4 por lado con los hombros apoyados"
+ },
+ "acc_fitball_sirena": {
+  "pasos": [
+   "Sentado en el balón con los pies firmes",
+   "Eleva un brazo",
+   "Exhala e inclina el tronco desplazando el balón al lado contrario",
+   "Vuelve creciendo"
+  ],
+  "cue": "Alarga antes de inclinar",
+  "errores": [
+   {
+    "error": "Flexiona la columna",
+    "corregir": "Mirada al frente"
+   },
+   {
+    "error": "Despega un pie",
+    "corregir": "Pies más separados"
+   }
+  ],
+  "senal": "5 por lado con los dos pies en el suelo"
+ },
+ "acc_fitball_aislamientos": {
+  "pasos": [
+   "Sentado en el balón con las manos en la cintura",
+   "Desplaza solo la pelvis a un lado y vuelve",
+   "Repite hacia delante y atrás",
+   "Luego mueve solo el tronco"
+  ],
+  "cue": "Pelvis y tronco se mueven por separado",
+  "errores": [
+   {
+    "error": "Se mueve todo",
+    "corregir": "Movimiento más pequeño"
+   },
+   {
+    "error": "Hunde un costado",
+    "corregir": "Crecer antes de mover"
+   }
+  ],
+  "senal": "4 aislamientos limpios por dirección"
+ },
+ "acc_fitball_rodar_abajo": {
+  "pasos": [
+   "De pie con el balón en la zona lumbar contra la pared",
+   "Exhala y enrolla desde la cabeza",
+   "Inspira abajo",
+   "Exhala y sube colocando primero la pelvis"
+  ],
+  "cue": "Primero la columna, luego la cadera",
+  "errores": [
+   {
+    "error": "Bloquea las rodillas",
+    "corregir": "Rodillas suaves"
+   },
+   {
+    "error": "Cuello rígido",
+    "corregir": "Dejar caer la cabeza"
+   }
+  ],
+  "senal": "4 roll downs vértebra a vértebra"
+ },
+ "mat_chest_lift": {
+  "pasos": [
+   "Supino con las rodillas dobladas y las manos en la nuca",
+   "Inspira y prepara asintiendo con la cabeza",
+   "Exhala y sube cabeza y pecho",
+   "Inspira arriba",
+   "Exhala y baja"
+  ],
+  "cue": "Las costillas bajan hacia la pelvis",
+  "errores": [
+   {
+    "error": "Tira del cuello",
+    "corregir": "Las manos solo sostienen la cabeza"
+   },
+   {
+    "error": "Abomba el abdomen",
+    "corregir": "Menos altura"
+   }
+  ],
+  "senal": "8 elevaciones con el abdomen plano"
+ },
+ "acc_banda_prep_abdominal": {
+  "pasos": [
+   "Supino con la banda bajo la columna sujeta con las manos",
+   "Inspira y asiente con la cabeza",
+   "Exhala y flexiona la zona dorsal",
+   "Baja vértebra a vértebra"
+  ],
+  "cue": "La banda sostiene el cuello, no lo sube",
+  "errores": [
+   {
+    "error": "Tira con los brazos",
+    "corregir": "Agarre más suave"
+   },
+   {
+    "error": "Protruye el abdomen",
+    "corregir": "Menos altura"
+   }
+  ],
+  "senal": "6 repeticiones sin tensión en el cuello"
+ },
+ "acc_rulo_prep_abdominal": {
+  "pasos": [
+   "Supino sobre el rulo con los pies separados",
+   "Inspira y prepara",
+   "Exhala y flexiona la zona dorsal",
+   "Inspira arriba",
+   "Exhala y baja"
+  ],
+  "cue": "El rulo no se mueve al subir",
+  "errores": [
+   {
+    "error": "Rota al subir",
+    "corregir": "Pies más separados"
+   },
+   {
+    "error": "Pierde el neutro",
+    "corregir": "Menos altura"
+   }
+  ],
+  "senal": "6 repeticiones estables"
+ },
+ "acc_banda_hundred": {
+  "pasos": [
+   "Supino con las piernas en mesa y la banda sobre las rodillas",
+   "Exhala y sube cabeza y pecho",
+   "Bombea los brazos cinco veces inspirando y cinco exhalando"
+  ],
+  "cue": "El bombeo nace en la escápula",
+  "errores": [
+   {
+    "error": "Tensión en el cuello",
+    "corregir": "Cabeza apoyada"
+   },
+   {
+    "error": "El tronco se mueve",
+    "corregir": "Bombeo más pequeño"
+   }
+  ],
+  "senal": "10 series con el tronco quieto"
+ },
+ "acc_rulo_hundred": {
+  "pasos": [
+   "Supino con el rulo bajo la zona dorsal",
+   "Exhala y flexiona sobre el rulo",
+   "Bombea los brazos cinco y cinco"
+  ],
+  "cue": "El rulo sostiene, el abdomen trabaja",
+  "errores": [
+   {
+    "error": "Se hunde en el rulo",
+    "corregir": "Mantener la flexión dorsal"
+   },
+   {
+    "error": "Bombea desde los codos",
+    "corregir": "Brazos largos"
+   }
+  ],
+  "senal": "10 series con la flexión mantenida"
+ },
+ "acc_aro_hundred": {
+  "pasos": [
+   "Supino con el aro entre las manos",
+   "Exhala y sube cabeza y pecho",
+   "Presiona el aro cinco veces inspirando y cinco exhalando"
+  ],
+  "cue": "Presión suave, escápula estable",
+  "errores": [
+   {
+    "error": "Aprieta con los hombros",
+    "corregir": "Menos presión"
+   },
+   {
+    "error": "Tensión en el cuello",
+    "corregir": "Cabeza apoyada"
+   }
+  ],
+  "senal": "10 series sin subir los hombros"
+ },
+ "acc_banda_roll_up": {
+  "pasos": [
+   "Sentado con la banda en los pies",
+   "Inspira y bascula la pelvis atrás",
+   "Exhala y rueda hasta tumbarte",
+   "Exhala y sube vértebra a vértebra"
+  ],
+  "cue": "La banda ayuda, no hace el trabajo",
+  "errores": [
+   {
+    "error": "Tira solo con los brazos",
+    "corregir": "Codos doblados y menos tensión de banda"
+   },
+   {
+    "error": "Se salta el apoyo lumbar",
+    "corregir": "Rodar más despacio"
+   }
+  ],
+  "senal": "5 roll ups sin saltos"
+ },
+ "acc_aro_roll_up": {
+  "pasos": [
+   "Supino con el aro en las manos sobre la cabeza",
+   "Exhala y enrolla llevando el aro paralelo a las piernas",
+   "Inspira y bascula atrás",
+   "Exhala y baja articulando"
+  ],
+  "cue": "El aro ayuda a conectar el centro",
+  "errores": [
+   {
+    "error": "Sube con impulso",
+    "corregir": "Más lento y con las rodillas dobladas"
+   },
+   {
+    "error": "Despega los talones",
+    "corregir": "Talones pesados"
+   }
+  ],
+  "senal": "5 roll ups continuos"
+ },
+ "acc_banda_media_flexion": {
+  "pasos": [
+   "Sentado con la banda en los pies y la espalda erguida",
+   "Exhala y bascula atrás redondeando",
+   "Inspira y mantén",
+   "Exhala y vuelve"
+  ],
+  "cue": "No apoyes la zona lumbar",
+  "errores": [
+   {
+    "error": "Abomba el abdomen",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Codos abiertos"
+   }
+  ],
+  "senal": "8 repeticiones con el abdomen plano"
+ },
+ "acc_fitball_media_flexion": {
+  "pasos": [
+   "Sentado en el balón con los pies firmes",
+   "Exhala y bascula la pelvis atrás redondeando",
+   "Inspira y mantén",
+   "Exhala y vuelve"
+  ],
+  "cue": "El balón rueda muy poco",
+  "errores": [
+   {
+    "error": "Se abren las rodillas",
+    "corregir": "Rodillas a la misma distancia"
+   },
+   {
+    "error": "Cae atrás",
+    "corregir": "Menos recorrido"
+   }
+  ],
+  "senal": "8 repeticiones sin perder el balón"
+ },
+ "acc_banda_oblicuos": {
+  "pasos": [
+   "Sentado con la banda en los pies",
+   "Exhala y bascula atrás",
+   "Gira llevando un codo atrás",
+   "Exhala y vuelve al centro"
+  ],
+  "cue": "Primero bascula y luego gira",
+  "errores": [
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Isquiones quietos"
+   },
+   {
+    "error": "Apoya la lumbar",
+    "corregir": "Menos recorrido"
+   }
+  ],
+  "senal": "4 por lado con la pelvis quieta"
+ },
+ "acc_fitball_oblicuos": {
+  "pasos": [
+   "Supino con una pierna estirada sobre el balón y la otra en mesa",
+   "Exhala y gira hacia la rodilla flexionada",
+   "Cambia de pierna y gira al otro lado"
+  ],
+  "cue": "El hombro va hacia la rodilla",
+  "errores": [
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Movimiento más lento"
+   },
+   {
+    "error": "Pierde la flexión",
+    "corregir": "Mantener la altura del pecho"
+   }
+  ],
+  "senal": "8 por lado sin perder la flexión"
+ },
+ "acc_rulo_sls": {
+  "pasos": [
+   "Supino sobre el rulo con las piernas en mesa",
+   "Exhala y estira una pierna",
+   "Inspira y cambia"
+  ],
+  "cue": "La pelvis no rota sobre el rulo",
+  "errores": [
+   {
+    "error": "Pierde el equilibrio",
+    "corregir": "Manos en el suelo"
+   },
+   {
+    "error": "Baja demasiado la pierna",
+    "corregir": "Pierna más alta"
+   }
+  ],
+  "senal": "10 cambios sin mover el rulo"
+ },
+ "acc_banda_dls": {
+  "pasos": [
+   "Supino con la banda en los pies y las rodillas al pecho",
+   "Exhala y estira piernas y brazos",
+   "Inspira y vuelve a agruparte"
+  ],
+  "cue": "Las piernas bajan solo hasta donde la lumbar aguanta",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Piernas más altas"
+   },
+   {
+    "error": "Brazos detrás de las orejas",
+    "corregir": "Brazos a los lados"
+   }
+  ],
+  "senal": "6 repeticiones con la lumbar apoyada"
+ },
+ "acc_aro_tijeras": {
+  "pasos": [
+   "Supino con el aro en las manos y las piernas al techo",
+   "Exhala y cambia de pierna",
+   "Inspira y cambia"
+  ],
+  "cue": "La pierna que baja marca el rango",
+  "errores": [
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Tira de forma brusca",
+    "corregir": "Ritmo más lento"
+   }
+  ],
+  "senal": "10 cambios con la pelvis quieta"
+ },
+ "acc_pelota_leg_lowers": {
+  "pasos": [
+   "Supino con la pelota entre los tobillos y las piernas al techo",
+   "Exhala y baja las piernas",
+   "Inspira y súbelas"
+  ],
+  "cue": "Baja solo hasta donde la pelvis no se mueve",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Bajar menos"
+   },
+   {
+    "error": "Bloquea la respiración",
+    "corregir": "Contar en voz alta"
+   }
+  ],
+  "senal": "8 descensos con la lumbar apoyada"
+ },
+ "acc_banda_uve_prep": {
+  "pasos": [
+   "Supino con una pierna en la banda y la otra apoyada",
+   "Exhala y rueda hasta sentarte por detrás de los isquiones",
+   "Inspira y alarga la zona dorsal",
+   "Exhala y baja"
+  ],
+  "cue": "Pasa por el apoyo lumbar",
+  "errores": [
+   {
+    "error": "Sube con impulso",
+    "corregir": "Más lento"
+   },
+   {
+    "error": "Cierra el pecho",
+    "corregir": "Mirada lejos"
+   }
+  ],
+  "senal": "6 repeticiones sin impulso"
+ },
+ "acc_aro_uve_prep": {
+  "pasos": [
+   "Supino con el aro entre las rodillas y los pies apoyados",
+   "Exhala y rueda arriba apretando el aro",
+   "Inspira y alarga",
+   "Exhala y baja"
+  ],
+  "cue": "El aro conecta el abdomen",
+  "errores": [
+   {
+    "error": "Aprieta sin respirar",
+    "corregir": "Presión suave y continua"
+   },
+   {
+    "error": "Cierra el pecho",
+    "corregir": "Abrir clavículas"
+   }
+  ],
+  "senal": "6 repeticiones con respiración fluida"
+ },
+ "acc_banda_rolling": {
+  "pasos": [
+   "Sentado sobre el sacro con la banda en los pies",
+   "Exhala y rueda atrás hasta las escápulas",
+   "Inspira y mantén",
+   "Exhala y vuelve al equilibrio"
+  ],
+  "cue": "La forma de C no cambia",
+  "errores": [
+   {
+    "error": "Inicia con el cuello",
+    "corregir": "Mirada al ombligo"
+   },
+   {
+    "error": "Apoya la cabeza",
+    "corregir": "Rodar menos"
+   }
+  ],
+  "senal": "6 rodadas volviendo al equilibrio"
+ },
+ "acc_fitball_rollout": {
+  "pasos": [
+   "De rodillas con los antebrazos sobre el balón",
+   "Exhala y rueda el balón adelante en línea",
+   "Inspira y vuelve"
+  ],
+  "cue": "Hombro, cadera y rodilla en línea",
+  "errores": [
+   {
+    "error": "Hunde la lumbar",
+    "corregir": "Rodar menos"
+   },
+   {
+    "error": "Se sienta atrás",
+    "corregir": "Empujar la cadera adelante"
+   }
+  ],
+  "senal": "6 repeticiones con la línea"
+ },
+ "acc_fitball_walkout": {
+  "pasos": [
+   "Prono sobre el balón con las manos en el suelo",
+   "Exhala y camina adelante con las manos",
+   "Inspira y mantén",
+   "Exhala y vuelve"
+  ],
+  "cue": "Empuja el suelo con las manos",
+  "errores": [
+   {
+    "error": "Se hunde entre las escápulas",
+    "corregir": "Caminar menos"
+   },
+   {
+    "error": "Hunde la lumbar",
+    "corregir": "Balón bajo los muslos"
+   }
+  ],
+  "senal": "5 repeticiones en plancha estable"
+ },
+ "acc_fitball_knee_tuck": {
+  "pasos": [
+   "Plancha con los pies sobre el balón",
+   "Exhala y lleva las rodillas al pecho rodando el balón",
+   "Inspira y vuelve a plancha"
+  ],
+  "cue": "Hombros encima de las manos",
+  "errores": [
+   {
+    "error": "Hunde la lumbar al volver",
+    "corregir": "Volver más despacio"
+   },
+   {
+    "error": "Escápulas aladas",
+    "corregir": "Empujar el suelo"
+   }
+  ],
+  "senal": "6 repeticiones sin hundirse"
+ },
+ "acc_fitball_pike": {
+  "pasos": [
+   "Plancha con los pies sobre el balón",
+   "Exhala y sube la pelvis rodando el balón",
+   "Inspira y baja a plancha"
+  ],
+  "cue": "Piernas largas, hombros sobre las manos",
+  "errores": [
+   {
+    "error": "Echa los hombros atrás",
+    "corregir": "Subir menos"
+   },
+   {
+    "error": "Dobla las rodillas",
+    "corregir": "Empezar con knee tuck"
+   }
+  ],
+  "senal": "5 pikes con las piernas largas"
+ },
+ "acc_rulo_toe_taps": {
+  "pasos": [
+   "Supino sobre el rulo con las piernas en mesa",
+   "Exhala y baja una punta al suelo",
+   "Inspira y vuelve a mesa"
+  ],
+  "cue": "La pelvis no rota",
+  "errores": [
+   {
+    "error": "Pierde el equilibrio",
+    "corregir": "Manos en el suelo"
+   },
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Bajar menos"
+   }
+  ],
+  "senal": "8 por pierna sin mover el rulo"
+ },
+ "acc_rulo_mesa": {
+  "pasos": [
+   "Supino sobre el rulo con los pies apoyados",
+   "Exhala y sube un pie a mesa",
+   "Inspira y mantén",
+   "Exhala y apóyalo"
+  ],
+  "cue": "Ni el rulo ni la pelvis se mueven",
+  "errores": [
+   {
+    "error": "Usa el recto abdominal",
+    "corregir": "Subir más despacio"
+   },
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Pies más separados"
+   }
+  ],
+  "senal": "8 por pierna estable"
+ },
+ "mat_teaser2": {
+  "pasos": [
+   "Sentado en V",
+   "Inspira y baja el tronco manteniendo las piernas",
+   "Exhala y sube de nuevo a la V"
+  ],
+  "cue": "Las piernas no se mueven",
+  "errores": [
+   {
+    "error": "Mueve las piernas",
+    "corregir": "Rodillas dobladas"
+   },
+   {
+    "error": "Sube con impulso",
+    "corregir": "Menos recorrido"
+   }
+  ],
+  "senal": "3 repeticiones con las piernas quietas"
+ },
+ "mat_teaser3": {
+  "pasos": [
+   "Supino con los brazos atrás y las piernas largas",
+   "Exhala y sube tronco y piernas a la V",
+   "Inspira y baja los dos a la vez"
+  ],
+  "cue": "Tronco y piernas llegan a la vez",
+  "errores": [
+   {
+    "error": "Lanza las piernas",
+    "corregir": "Teaser a una pierna"
+   },
+   {
+    "error": "Arquea al bajar",
+    "corregir": "Bajar menos"
+   }
+  ],
+  "senal": "3 repeticiones simultáneas"
+ },
+ "mat_teaser_one_leg": {
+  "pasos": [
+   "Supino con un pie apoyado y la otra pierna estirada",
+   "Exhala y rueda hasta la V",
+   "Inspira y baja articulando"
+  ],
+  "cue": "Muslos juntos durante todo el movimiento",
+  "errores": [
+   {
+    "error": "Sube con impulso",
+    "corregir": "Más lento"
+   },
+   {
+    "error": "Cierra el pecho",
+    "corregir": "Brazos paralelos a la pierna"
+   }
+  ],
+  "senal": "3 por pierna sin impulso"
+ },
+ "mat_crab": {
+  "pasos": [
+   "Sentado en equilibrio con los pies cruzados y las manos en los pies",
+   "Inspira y rueda atrás",
+   "Exhala y rueda adelante hasta tocar la colchoneta con la coronilla",
+   "Vuelve"
+  ],
+  "cue": "La cabeza solo roza, no carga",
+  "errores": [
+   {
+    "error": "Carga la cabeza",
+    "corregir": "Rodar menos"
+   },
+   {
+    "error": "Pierde la C",
+    "corregir": "Rodillas al pecho"
+   }
+  ],
+  "senal": "4 repeticiones sin cargar la cabeza"
+ },
+ "acc_fitball_puente_articulado": {
+  "pasos": [
+   "Supino con los talones sobre el balón",
+   "Exhala y despega la pelvis hasta las escápulas",
+   "Inspira arriba",
+   "Exhala y baja articulando"
+  ],
+  "cue": "El balón no se mueve",
+  "errores": [
+   {
+    "error": "Carga el cuello",
+    "corregir": "Subir menos"
+   },
+   {
+    "error": "Hiperextiende",
+    "corregir": "Línea hombro-rodilla"
+   }
+  ],
+  "senal": "6 puentes con el balón quieto"
+ },
+ "acc_rulo_puente": {
+  "pasos": [
+   "Supino con los arcos de los pies sobre el rulo",
+   "Exhala y eleva la pelvis presionando el rulo",
+   "Inspira y mantén",
+   "Exhala y baja"
+  ],
+  "cue": "El rulo no rueda",
+  "errores": [
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Pies más separados"
+   },
+   {
+    "error": "Arquea arriba",
+    "corregir": "Subir menos"
+   }
+  ],
+  "senal": "6 puentes con el rulo quieto"
+ },
+ "acc_banda_clam": {
+  "pasos": [
+   "Decúbito lateral con la banda por encima de las rodillas",
+   "Exhala y abre la rodilla",
+   "Inspira y cierra"
+  ],
+  "cue": "La pelvis no rueda atrás",
+  "errores": [
+   {
+    "error": "Rueda la pelvis",
+    "corregir": "Abrir menos"
+   },
+   {
+    "error": "Hunde la cintura",
+    "corregir": "Hueco bajo la cintura"
+   }
+  ],
+  "senal": "10 aperturas con la pelvis quieta"
+ },
+ "acc_banda_abd_lateral": {
+  "pasos": [
+   "Decúbito lateral con la banda en los tobillos",
+   "Exhala y eleva la pierna de arriba",
+   "Inspira y baja"
+  ],
+  "cue": "Pierna larga y un poco por detrás",
+  "errores": [
+   {
+    "error": "Lleva el pie adelante",
+    "corregir": "Talón un poco atrás"
+   },
+   {
+    "error": "Vuelca la pelvis",
+    "corregir": "Elevar menos"
+   }
+  ],
+  "senal": "8 por lado con la pelvis vertical"
+ },
+ "acc_aro_aduccion_lateral": {
+  "pasos": [
+   "Decúbito lateral con el aro entre los tobillos",
+   "Exhala y aprieta el aro hacia abajo",
+   "Inspira y suelta"
+  ],
+  "cue": "La pelvis se queda vertical",
+  "errores": [
+   {
+    "error": "Vuelca la pelvis",
+    "corregir": "Mano delante para apoyar"
+   },
+   {
+    "error": "Arquea",
+    "corregir": "Abdomen activo"
+   }
+  ],
+  "senal": "8 por lado sin mover la pelvis"
+ },
+ "acc_pelota_doble_lateral": {
+  "pasos": [
+   "Decúbito lateral con la pelota entre los tobillos",
+   "Exhala y eleva las dos piernas",
+   "Inspira y baja"
+  ],
+  "cue": "Las piernas suben juntas",
+  "errores": [
+   {
+    "error": "Vuelca la pelvis",
+    "corregir": "Elevar menos"
+   },
+   {
+    "error": "Usa impulso",
+    "corregir": "Mantener arriba un segundo"
+   }
+  ],
+  "senal": "8 por lado sin impulso"
+ },
+ "acc_pelota_talones_prono": {
+  "pasos": [
+   "Prono con las rodillas a 90° y la pelota entre los tobillos",
+   "Exhala y aprieta la pelota alargando la lumbar",
+   "Inspira y relaja"
+  ],
+  "cue": "El pubis empuja la colchoneta",
+  "errores": [
+   {
+    "error": "Anteversión",
+    "corregir": "Cojín bajo la pelvis"
+   },
+   {
+    "error": "Comprime la lumbar",
+    "corregir": "Presión más suave"
+   }
+  ],
+  "senal": "8 presiones sin arquear"
+ },
+ "acc_pelota_curl_prono": {
+  "pasos": [
+   "Prono con la pelota entre el muslo y la pantorrilla",
+   "Exhala y aprieta flexionando la rodilla",
+   "Inspira y relaja"
+  ],
+  "cue": "El pubis no se despega",
+  "errores": [
+   {
+    "error": "Despega el pubis",
+    "corregir": "Presión más suave"
+   },
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Pelvis pesada"
+   }
+  ],
+  "senal": "8 por pierna con la pelvis apoyada"
+ },
+ "acc_fitball_ext_cadera": {
+  "pasos": [
+   "Prono sobre el balón con las manos en el suelo",
+   "Alarga una pierna",
+   "Exhala y elévala",
+   "Inspira y bájala"
+  ],
+  "cue": "Alarga antes de subir",
+  "errores": [
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Subir menos"
+   },
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Pierna a la altura de la cadera"
+   }
+  ],
+  "senal": "8 por pierna sin rotar"
+ },
+ "acc_fitball_sentadilla": {
+  "pasos": [
+   "De pie con el balón en la zona lumbar contra la pared",
+   "Inspira y baja",
+   "Exhala y sube"
+  ],
+  "cue": "Rodillas sobre el segundo dedo",
+  "errores": [
+   {
+    "error": "Rodillas adelante",
+    "corregir": "Pies más adelantados"
+   },
+   {
+    "error": "Pierde el neutro",
+    "corregir": "Bajar menos"
+   }
+  ],
+  "senal": "6 sentadillas con las rodillas alineadas"
+ },
+ "acc_banda_superman": {
+  "pasos": [
+   "Cuadrupedia con la banda en la rodilla y la mano del mismo lado",
+   "Exhala y estira la pierna y el brazo contrarios",
+   "Inspira y vuelve"
+  ],
+  "cue": "Un vaso de agua en la espalda",
+  "errores": [
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Solo la pierna"
+   },
+   {
+    "error": "Hunde la lumbar",
+    "corregir": "Pierna más baja"
+   }
+  ],
+  "senal": "6 por lado sin derramar el vaso"
+ },
+ "acc_rulo_superman": {
+  "pasos": [
+   "Cuadrupedia con las rodillas sobre el rulo",
+   "Exhala y eleva brazo y pierna contrarios",
+   "Respira manteniendo"
+  ],
+  "cue": "La pelvis no rota",
+  "errores": [
+   {
+    "error": "Pierde el equilibrio",
+    "corregir": "Solo la pierna"
+   },
+   {
+    "error": "Arquea",
+    "corregir": "Pierna más baja"
+   }
+  ],
+  "senal": "3 mantenimientos de 10 s por lado"
+ },
+ "acc_fitball_natacion": {
+  "pasos": [
+   "Prono sobre el balón con las manos en el suelo",
+   "Alarga las dos piernas a la altura de la cadera",
+   "Haz tijeras de piernas cuatro inspirando y cuatro exhalando"
+  ],
+  "cue": "Piernas largas a la altura de la cadera",
+  "errores": [
+   {
+    "error": "Anteversión",
+    "corregir": "Balón más bajo"
+   },
+   {
+    "error": "Rota",
+    "corregir": "Tijera más pequeña"
+   }
+  ],
+  "senal": "4 ciclos sin rotar"
+ },
+ "acc_banda_braza_prep": {
+  "pasos": [
+   "Prono con la banda en la espalda y los antebrazos apoyados",
+   "Inspira y baja las escápulas",
+   "Exhala y extiende la zona dorsal abriendo la banda",
+   "Exhala y vuelve"
+  ],
+  "cue": "Extensión pequeña y dorsal",
+  "errores": [
+   {
+    "error": "Comprime la lumbar",
+    "corregir": "Menos altura"
+   },
+   {
+    "error": "Extiende el cuello",
+    "corregir": "Mirada al suelo"
+   }
+  ],
+  "senal": "4 repeticiones sin cargar la lumbar"
+ },
+ "acc_banda_pull_apart": {
+  "pasos": [
+   "De pie con la banda delante a la altura del pecho",
+   "Exhala y abre la banda llevando las escápulas atrás",
+   "Inspira y vuelve"
+  ],
+  "cue": "Escápulas antes que manos",
+  "errores": [
+   {
+    "error": "Arquea",
+    "corregir": "Costillas cerradas"
+   },
+   {
+    "error": "Sube los hombros",
+    "corregir": "Banda más ligera"
+   }
+  ],
+  "senal": "10 aperturas con los hombros abajo"
+ },
+ "acc_banda_y": {
+  "pasos": [
+   "De pie con la banda en las manos",
+   "Exhala y eleva los brazos en Y separando la banda",
+   "Inspira y baja"
+  ],
+  "cue": "Escápulas abajo todo el gesto",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Brazos más bajos"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Banda más ligera"
+   }
+  ],
+  "senal": "8 elevaciones con los hombros abajo"
+ },
+ "acc_fitball_pared": {
+  "pasos": [
+   "De pie con el balón contra la pared a la altura del pecho",
+   "Inspira y dobla los codos",
+   "Exhala y empuja"
+  ],
+  "cue": "Cuerpo en línea",
+  "errores": [
+   {
+    "error": "Se hunde entre las escápulas",
+    "corregir": "Empujar más el balón"
+   },
+   {
+    "error": "Arquea",
+    "corregir": "Pies más cerca"
+   }
+  ],
+  "senal": "8 flexiones en línea"
+ },
+ "acc_banda_lateral": {
+  "pasos": [
+   "De pie con la banda por encima de las rodillas y rodillas suaves",
+   "Exhala y da el paso lateral",
+   "Inspira y junta sin perder la tensión"
+  ],
+  "cue": "La pelvis va nivelada",
+  "errores": [
+   {
+    "error": "Rodillas hacia dentro",
+    "corregir": "Banda más ligera"
+   },
+   {
+    "error": "Balancea el tronco",
+    "corregir": "Pasos más cortos"
+   }
+  ],
+  "senal": "10 pasos por lado sin balanceo"
+ },
+ "mat_dart": {
+  "pasos": [
+   "Prono con los brazos a los lados",
+   "Inspira y baja las escápulas",
+   "Exhala y eleva el pecho y los brazos hacia los pies",
+   "Inspira y baja"
+  ],
+  "cue": "Extensión desde la zona dorsal",
+  "errores": [
+   {
+    "error": "Comprime la lumbar",
+    "corregir": "Menos altura"
+   },
+   {
+    "error": "Extiende el cuello",
+    "corregir": "Mirada al suelo"
+   }
+  ],
+  "senal": "6 repeticiones sin cargar la lumbar"
+ },
+ "mat_heel_beats": {
+  "pasos": [
+   "Prono con la frente sobre las manos y las piernas juntas",
+   "Despega las piernas unos centímetros alargándolas",
+   "Golpea los talones cinco veces inspirando y cinco exhalando"
+  ],
+  "cue": "El pubis empuja la colchoneta",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Piernas más bajas"
+   },
+   {
+    "error": "Eleva mucho",
+    "corregir": "Solo unos centímetros"
+   }
+  ],
+  "senal": "3 series de 8 golpes sin arquear"
+ },
+ "mat_side_kick_pedaleo": {
+  "pasos": [
+   "Decúbito lateral con la pierna de arriba a la altura de la cadera",
+   "Lleva la rodilla al pecho",
+   "Estira la pierna adelante y llévala atrás",
+   "Invierte el sentido"
+  ],
+  "cue": "El tronco no rueda",
+  "errores": [
+   {
+    "error": "Rueda la pelvis",
+    "corregir": "Movimiento más corto"
+   },
+   {
+    "error": "Arquea atrás",
+    "corregir": "Menos extensión"
+   }
+  ],
+  "senal": "4 por sentido sin rodar"
+ },
+ "mat_thigh_stretch": {
+  "pasos": [
+   "De rodillas con las rodillas al ancho de caderas",
+   "Inspira y inclínate atrás en bloque",
+   "Exhala y vuelve"
+  ],
+  "cue": "De la cabeza a las rodillas en una línea",
+  "errores": [
+   {
+    "error": "Dobla la cadera",
+    "corregir": "Glúteo activo"
+   },
+   {
+    "error": "Arquea",
+    "corregir": "Menos inclinación"
+   }
+  ],
+  "senal": "5 repeticiones en bloque"
+ },
+ "mat_twist": {
+  "pasos": [
+   "Sentado de lado con una mano en el suelo",
+   "Inspira y sube a plancha lateral",
+   "Exhala y gira el pecho hacia el suelo",
+   "Inspira y vuelve"
+  ],
+  "cue": "La pelvis sube antes de girar",
+  "errores": [
+   {
+    "error": "Hunde la cadera",
+    "corregir": "Plancha lateral con rodillas"
+   },
+   {
+    "error": "Rota solo el brazo",
+    "corregir": "Girar el esternón"
+   }
+  ],
+  "senal": "3 por lado sin hundirse"
+ },
+ "acc_banda_sierra": {
+  "pasos": [
+   "Sentado con la banda en un pie",
+   "Inspira y rota",
+   "Exhala y flexiona tirando de la banda atrás",
+   "Inspira y vuelve a erguirte"
+  ],
+  "cue": "Los dos isquiones apoyados",
+  "errores": [
+   {
+    "error": "Levanta un isquion",
+    "corregir": "Rotar menos"
+   },
+   {
+    "error": "Flexiona desde la cadera",
+    "corregir": "Iniciar con la cabeza"
+   }
+  ],
+  "senal": "3 por lado con los isquiones quietos"
+ },
+ "acc_aro_sierra": {
+  "pasos": [
+   "Sentado con el aro en el pecho",
+   "Inspira y rota abrazando el aro",
+   "Exhala y flexiona apretando el aro",
+   "Inspira y vuelve"
+  ],
+  "cue": "Rota con la pelvis quieta",
+  "errores": [
+   {
+    "error": "Levanta un isquion",
+    "corregir": "Rotar menos"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Presión más suave"
+   }
+  ],
+  "senal": "3 por lado con la pelvis quieta"
+ },
+ "acc_banda_sirena": {
+  "pasos": [
+   "Sentado con la banda en la mano y bajo el isquion",
+   "Exhala e inclina estirando la banda por encima de la cabeza",
+   "Inspira y mantén",
+   "Exhala y vuelve"
+  ],
+  "cue": "Escápula estable antes de mover el brazo",
+  "errores": [
+   {
+    "error": "Flexiona la columna",
+    "corregir": "Mirada al frente"
+   },
+   {
+    "error": "Encoge el hombro",
+    "corregir": "Banda más ligera"
+   }
+  ],
+  "senal": "5 por lado con el pecho abierto"
+ },
+ "acc_rulo_sirena": {
+  "pasos": [
+   "Sentado con una mano sobre el rulo a un lado",
+   "Exhala e inclina deslizando el rulo",
+   "Inspira y mantén",
+   "Exhala y vuelve"
+  ],
+  "cue": "La mano empuja el rulo lejos",
+  "errores": [
+   {
+    "error": "Levanta el isquion",
+    "corregir": "Deslizar menos"
+   },
+   {
+    "error": "Gira el pecho",
+    "corregir": "Mirada al frente"
+   }
+  ],
+  "senal": "5 por lado con el isquion apoyado"
+ },
+ "acc_banda_side_bend_prep": {
+  "pasos": [
+   "Sentado de lado con una mano en el suelo y la banda en la otra",
+   "Inspira y eleva la pelvis inclinando sobre la mano de apoyo",
+   "Exhala y vuelve"
+  ],
+  "cue": "Empuja el suelo con la mano",
+  "errores": [
+   {
+    "error": "Hunde el hombro",
+    "corregir": "Rodillas apoyadas"
+   },
+   {
+    "error": "Flexiona la columna",
+    "corregir": "Pelvis más alta"
+   }
+  ],
+  "senal": "5 por lado con el hombro estable"
+ },
+ "acc_banda_spine_stretch": {
+  "pasos": [
+   "Sentado sobre la banda con los brazos arriba",
+   "Exhala y flexiona desde la cabeza",
+   "Inspira y mantén",
+   "Exhala y vuelve"
+  ],
+  "cue": "La pelvis se queda vertical",
+  "errores": [
+   {
+    "error": "Flexiona desde la cadera",
+    "corregir": "Sentarse sobre un cojín"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Banda más larga"
+   }
+  ],
+  "senal": "4 repeticiones con la pelvis vertical"
+ },
+ "acc_fitball_spine_stretch": {
+  "pasos": [
+   "Sentado con las piernas separadas y las manos sobre el balón",
+   "Exhala y flexiona rodando el balón",
+   "Inspira y mantén",
+   "Exhala y vuelve"
+  ],
+  "cue": "La columna se redondea, la pelvis no",
+  "errores": [
+   {
+    "error": "Levanta los talones",
+    "corregir": "Talones pesados"
+   },
+   {
+    "error": "Flexiona desde la cadera",
+    "corregir": "Sentarse sobre un cojín"
+   }
+  ],
+  "senal": "4 repeticiones articuladas"
+ },
+ "acc_fitball_descanso": {
+  "pasos": [
+   "Prono abrazando el balón con las piernas semiflexionadas",
+   "Inspira hacia la espalda",
+   "Exhala y relaja la lumbar"
+  ],
+  "cue": "Respira hacia la espalda",
+  "errores": [
+   {
+    "error": "Tensión en los hombros",
+    "corregir": "Brazos colgando"
+   },
+   {
+    "error": "Bloquea la respiración",
+    "corregir": "Respiración lenta"
+   }
+  ],
+  "senal": "4 respiraciones relajadas"
+ },
+ "acc_fitball_equilibrio": {
+  "pasos": [
+   "Sentado en el balón con las manos en las crestas ilíacas",
+   "Exhala y despega un pie",
+   "Inspira y apóyalo"
+  ],
+  "cue": "La pelvis no se inclina",
+  "errores": [
+   {
+    "error": "Se inclina hacia el lado",
+    "corregir": "Despegar solo el talón"
+   },
+   {
+    "error": "Despega de golpe",
+    "corregir": "Más lento"
+   }
+  ],
+  "senal": "6 repeticiones sin inclinarse"
+ },
+ "acc_rulo_braza_prep": {
+  "pasos": [
+   "Prono con los brazos en V y las manos sobre el rulo",
+   "Inspira y baja las escápulas",
+   "Exhala y extiende la zona dorsal atrayendo el rulo",
+   "Exhala y vuelve"
+  ],
+  "cue": "Extensión desde la cabeza hasta la zona dorsal",
+  "errores": [
+   {
+    "error": "Comprime la lumbar",
+    "corregir": "Menos altura"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Escápulas abajo primero"
+   }
+  ],
+  "senal": "4 repeticiones sin cargar la lumbar"
+ },
+ "acc_fitball_ext_toracica": {
+  "pasos": [
+   "De rodillas con el pubis contra el balón y las manos en la frente",
+   "Inspira y baja las escápulas",
+   "Exhala y extiende desde el esternón",
+   "Exhala y vuelve sobre el balón"
+  ],
+  "cue": "El pubis no se despega del balón",
+  "errores": [
+   {
+    "error": "Extiende la lumbar",
+    "corregir": "Menos altura"
+   },
+   {
+    "error": "Extiende el cuello",
+    "corregir": "Mirada al suelo"
+   }
+  ],
+  "senal": "4 repeticiones dorsales"
+ },
+ "mat_v_invertida": {
+  "pasos": [
+   "Cuadrupedia con los dedos de los pies flexionados",
+   "Inspira y lleva la pelvis arriba y atrás",
+   "Exhala y alarga la espalda"
+  ],
+  "cue": "Espalda larga antes que piernas estiradas",
+  "errores": [
+   {
+    "error": "Redondea la espalda",
+    "corregir": "Doblar las rodillas"
+   },
+   {
+    "error": "Se hunde en los hombros",
+    "corregir": "Empujar el suelo"
+   }
+  ],
+  "senal": "3 mantenimientos de 5 respiraciones"
  }
 }

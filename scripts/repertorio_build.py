@@ -6,7 +6,7 @@ Una línea por ejercicio, campos separados por ' | ':
  · enfoque: separado por ','                  · tags y movimientos: separados por espacios
  · claves, errores: separados por ';'         · variantes: 'id: descripción [-tag +tag]' separadas por ';;', o '-'
  · biomecanica: 'rod=90' (flexión de rodilla en carga), 'rodi=90' (inicial), 'hom=90' (hombro) o '-'
- · fuente: C clásico · K contemporáneo · R readaptación · A accesorios
+ · fuente: C clásico · K contemporáneo · R readaptación · A accesorios · F manual FEDA con material
 Reejecutable: borra los ejercicios con origen 'repertorio' y los vuelve a crear. Nunca pisa un ejercicio original.
 Uso: python3 scripts/repertorio_build.py src/data/pilatesbio-data.json
 """
@@ -14,7 +14,8 @@ import glob, json, os, re, sys
 
 RUTA = sys.argv[1]
 d = json.load(open(RUTA, encoding='utf-8'))
-FUENTE = {'C': 'Repertorio clásico (J. H. Pilates)', 'K': 'Repertorio contemporáneo', 'R': 'Fundamentos de readaptación', 'A': 'Pilates con accesorios'}
+FUENTE = {'C': 'Repertorio clásico (J. H. Pilates)', 'K': 'Repertorio contemporáneo', 'R': 'Fundamentos de readaptación', 'A': 'Pilates con accesorios',
+          'F': 'Manual de Pilates suelo con material (FEDA, 2008)'}
 TAGS = set(d['vocabulario_tags'])
 COLORES = {c['id'] for c in d['muelles']['colores']}
 base = [e for e in d['ejercicios'] if e.get('origen') != 'repertorio']
