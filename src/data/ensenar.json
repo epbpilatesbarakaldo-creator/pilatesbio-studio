@@ -4563,5 +4563,1012 @@
    }
   ],
   "senal": "5 repeticiones fluidas"
+ },
+ "cad_pelvic_curl_bar": {
+  "pasos": [
+   "Supino con los pies en la barra y la barra quieta",
+   "Basculación pélvica pequeña",
+   "Despega la pelvis del coxis a las escápulas y baja articulando"
+  ],
+  "cue": "La barra no se entera: la espalda hace el trabajo",
+  "errores": [
+   {
+    "error": "Empuja la barra",
+    "corregir": "Pensar en llevar las rodillas hacia los pies"
+   },
+   {
+    "error": "Arquea arriba",
+    "corregir": "Subir solo hasta la línea hombros-rodillas"
+   }
+  ],
+  "senal": "6 puentes articulados con la barra quieta"
+ },
+ "cad_arm_arcs": {
+  "pasos": [
+   "Supino con los muelles de brazos y los brazos al techo",
+   "Baja los brazos hasta la cadera exhalando",
+   "Vuelve hasta la vertical"
+  ],
+  "cue": "Las costillas se cierran mientras los brazos bajan",
+  "errores": [
+   {
+    "error": "Se abren las costillas",
+    "corregir": "Subir solo hasta la vertical"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 arcos con la espalda quieta"
+ },
+ "cad_side_rotation_bar": {
+  "pasos": [
+   "Decúbito lateral con las rodillas dobladas y la mano de arriba en la barra",
+   "Alarga el brazo con la barra",
+   "Abre el pecho girando"
+  ],
+  "cue": "Gira el esternón, no solo el brazo",
+  "errores": [
+   {
+    "error": "Separa las rodillas",
+    "corregir": "Cojín entre las rodillas"
+   },
+   {
+    "error": "Fuerza el hombro",
+    "corregir": "Recorrido más corto"
+   }
+  ],
+  "senal": "4 por lado con las rodillas juntas"
+ },
+ "cad_mermaid_bar": {
+  "pasos": [
+   "Sentado de lado a la barra con una mano en ella",
+   "Alarga y empuja la barra inclinando el tronco",
+   "Vuelve creciendo"
+  ],
+  "cue": "Alarga antes de inclinar",
+  "errores": [
+   {
+    "error": "Hunde el costado",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Gira el pecho",
+    "corregir": "Mirada al frente"
+   }
+  ],
+  "senal": "3 por lado con los isquiones apoyados"
+ },
+ "cad_hip_opener": {
+  "pasos": [
+   "Supino con los pies juntos en las correas de piernas",
+   "Abre las rodillas dejando que el muelle acompañe",
+   "Cierra"
+  ],
+  "cue": "El sacro no se mueve",
+  "errores": [
+   {
+    "error": "Despega la pelvis",
+    "corregir": "Abrir menos"
+   },
+   {
+    "error": "Fuerza la apertura",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "6 aperturas cómodas con el sacro quieto"
+ },
+ "cad_hamstring_spring": {
+  "pasos": [
+   "Supino con una pierna en la correa y la otra estirada",
+   "Deja que el muelle suba la pierna",
+   "Alarga y baja un poco"
+  ],
+  "cue": "La pelvis se queda quieta",
+  "errores": [
+   {
+    "error": "Despega la pelvis",
+    "corregir": "Menos altura"
+   },
+   {
+    "error": "Dobla la rodilla de abajo",
+    "corregir": "Pierna de abajo activa"
+   }
+  ],
+  "senal": "3 por pierna con la pelvis quieta"
+ },
+ "cad_roll_up_bar": {
+  "pasos": [
+   "Supino con la barra en las manos",
+   "Enrolla hasta sentado con la ayuda de la barra",
+   "Baja articulando"
+  ],
+  "cue": "La barra acompaña, el abdomen sube",
+  "errores": [
+   {
+    "error": "Tira con los brazos",
+    "corregir": "Más muelle"
+   },
+   {
+    "error": "Despega los talones",
+    "corregir": "Rodillas dobladas"
+   }
+  ],
+  "senal": "5 repeticiones sin tirar de la barra"
+ },
+ "cad_chest_lift_springs": {
+  "pasos": [
+   "Supino con los muelles de brazos y los brazos al techo",
+   "Baja los brazos y sube cabeza y pecho",
+   "Baja controlando"
+  ],
+  "cue": "Barbilla suave y costillas hacia la pelvis",
+  "errores": [
+   {
+    "error": "Tira del cuello",
+    "corregir": "Bajar menos"
+   },
+   {
+    "error": "Sube con impulso",
+    "corregir": "Más lento"
+   }
+  ],
+  "senal": "8 elevaciones con el cuello relajado"
+ },
+ "cad_hundred_springs": {
+  "pasos": [
+   "Domina el hundred en el suelo",
+   "Supino con los muelles de brazos y piernas en mesa",
+   "Bombea con la respiración"
+  ],
+  "cue": "El bombeo nace en la escápula",
+  "errores": [
+   {
+    "error": "Tensión cervical",
+    "corregir": "Cabeza apoyada"
+   },
+   {
+    "error": "Abomba el abdomen",
+    "corregir": "Menos series"
+   }
+  ],
+  "senal": "5 series sin tensión en el cuello"
+ },
+ "cad_oblique_roll_back": {
+  "pasos": [
+   "Domina el roll back con la barra",
+   "Rueda atrás girando hacia un lado",
+   "Vuelve al centro"
+  ],
+  "cue": "Gira las costillas, no los brazos",
+  "errores": [
+   {
+    "error": "Cae hacia atrás",
+    "corregir": "Rodar menos"
+   },
+   {
+    "error": "Tira de la barra",
+    "corregir": "Más muelle"
+   }
+  ],
+  "senal": "3 por lado sin caer"
+ },
+ "cad_leg_lowers": {
+  "pasos": [
+   "Supino con las dos piernas en los muelles a la vertical",
+   "Baja las piernas juntas",
+   "Súbelas a la vertical"
+  ],
+  "cue": "La lumbar marca el rango",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Bajar menos"
+   },
+   {
+    "error": "Dobla las rodillas",
+    "corregir": "Muelle más fuerte"
+   }
+  ],
+  "senal": "8 descensos con el sacro quieto"
+ },
+ "cad_bicycle_springs": {
+  "pasos": [
+   "Supino con las piernas en los muelles",
+   "Pedalea hacia delante",
+   "Cambia de sentido"
+  ],
+  "cue": "La pelvis no se mueve",
+  "errores": [
+   {
+    "error": "Despega el sacro",
+    "corregir": "Círculos más pequeños"
+   },
+   {
+    "error": "Va rápido",
+    "corregir": "Contar 4 tiempos por vuelta"
+   }
+  ],
+  "senal": "6 vueltas por sentido con la pelvis quieta"
+ },
+ "cad_scissors_springs": {
+  "pasos": [
+   "Supino con las piernas en los muelles a la vertical",
+   "Separa las piernas como unas tijeras",
+   "Júntalas"
+  ],
+  "cue": "Sacro pesado",
+  "errores": [
+   {
+    "error": "Despega la pelvis",
+    "corregir": "Separar menos"
+   },
+   {
+    "error": "Baja demasiado",
+    "corregir": "Piernas más altas"
+   }
+  ],
+  "senal": "8 cambios con la pelvis quieta"
+ },
+ "cad_tower_prep": {
+  "pasos": [
+   "Supino con los pies en la barra y la pelvis en el colchón",
+   "Estira las piernas empujando la barra",
+   "Dobla las rodillas sin pasar de las caderas"
+  ],
+  "cue": "Sacro pesado todo el tiempo",
+  "errores": [
+   {
+    "error": "Despega la pelvis",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Bloquea las rodillas",
+    "corregir": "Rodillas suaves"
+   }
+  ],
+  "senal": "8 repeticiones con la pelvis quieta"
+ },
+ "cad_long_spine_springs": {
+  "pasos": [
+   "Domina el rollover en el suelo y el short spine",
+   "Lleva las piernas por encima de la cabeza con los muelles",
+   "Baja articulando"
+  ],
+  "cue": "El peso en las escápulas, nunca en el cuello",
+  "errores": [
+   {
+    "error": "Carga en el cuello",
+    "corregir": "Recorrido más corto"
+   },
+   {
+    "error": "Lanza las piernas",
+    "corregir": "Más lento"
+   }
+  ],
+  "senal": "3 repeticiones controladas"
+ },
+ "cad_biceps_sitting": {
+  "pasos": [
+   "Sentado de cara a los muelles con los codos a la altura de los hombros",
+   "Flexiona los codos",
+   "Estira controlando"
+  ],
+  "cue": "Codos fijos en el aire",
+  "errores": [
+   {
+    "error": "Se echa atrás",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Bajar un poco los codos"
+   }
+  ],
+  "senal": "8 repeticiones con el tronco quieto"
+ },
+ "cad_hug_tree": {
+  "pasos": [
+   "Sentado de espaldas a los muelles con los brazos abiertos",
+   "Cierra como abrazando un árbol",
+   "Abre sin pasar los hombros"
+  ],
+  "cue": "Codos un poco doblados y fijos",
+  "errores": [
+   {
+    "error": "Se inclina",
+    "corregir": "Crecer al cerrar"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 abrazos con la columna vertical"
+ },
+ "cad_boxing": {
+  "pasos": [
+   "Sentado de espaldas a los muelles con los puños junto al pecho",
+   "Estira un brazo hacia delante",
+   "Vuelve y cambia"
+  ],
+  "cue": "El tronco no gira",
+  "errores": [
+   {
+    "error": "Gira el tronco",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Encoge el hombro",
+    "corregir": "Escápula abajo"
+   }
+  ],
+  "senal": "8 por brazo con el tronco quieto"
+ },
+ "cad_triceps_kneeling": {
+  "pasos": [
+   "Arrodillado de cara a los muelles con el tronco algo inclinado",
+   "Estira los codos hacia atrás",
+   "Vuelve sin mover los hombros"
+  ],
+  "cue": "Solo se mueve el codo",
+  "errores": [
+   {
+    "error": "Mueve el hombro",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Glúteo activo"
+   }
+  ],
+  "senal": "8 repeticiones con los codos quietos"
+ },
+ "cad_standing_pull_down": {
+  "pasos": [
+   "De pie de cara a los muelles con los brazos delante",
+   "Baja los brazos hasta la cadera",
+   "Vuelve"
+  ],
+  "cue": "Escápulas antes que manos",
+  "errores": [
+   {
+    "error": "Arquea la espalda",
+    "corregir": "Rodillas suaves"
+   },
+   {
+    "error": "Sube los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 repeticiones con las escápulas abajo"
+ },
+ "cad_lat_pull": {
+  "pasos": [
+   "Sentado bajo la barra con los brazos arriba",
+   "Baja las escápulas y luego tira de la barra",
+   "Sube controlando"
+  ],
+  "cue": "Escápulas abajo antes de tirar",
+  "errores": [
+   {
+    "error": "Arquea la espalda",
+    "corregir": "Agarre más bajo"
+   },
+   {
+    "error": "Encoge los hombros",
+    "corregir": "Muelle más ligero"
+   }
+  ],
+  "senal": "8 tirones con la columna vertical"
+ },
+ "cad_rot_ext_shoulder": {
+  "pasos": [
+   "Sentado de lado con el codo pegado al costado",
+   "Abre el antebrazo como una puerta",
+   "Vuelve despacio"
+  ],
+  "cue": "El codo no se despega",
+  "errores": [
+   {
+    "error": "Separa el codo",
+    "corregir": "Toalla entre el codo y el cuerpo"
+   },
+   {
+    "error": "Gira el tronco",
+    "corregir": "Menos recorrido"
+   }
+  ],
+  "senal": "8 rotaciones sin dolor"
+ },
+ "cad_prone_hip_ext": {
+  "pasos": [
+   "Prono con un pie en el muelle de pierna",
+   "Lleva la pierna atrás y abajo",
+   "Vuelve"
+  ],
+  "cue": "La pierna se alarga antes de bajar",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Abdomen activo y menos recorrido"
+   },
+   {
+    "error": "Rota la pelvis",
+    "corregir": "Pubis apoyado"
+   }
+  ],
+  "senal": "8 por pierna sin arquear"
+ },
+ "cad_quadruped_hip_ext": {
+  "pasos": [
+   "Cuadrupedia con un pie en el muelle",
+   "Estira la pierna hacia atrás",
+   "Vuelve"
+  ],
+  "cue": "Un vaso de agua en la espalda",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Pierna más baja"
+   },
+   {
+    "error": "Se hunde entre las escápulas",
+    "corregir": "Empujar la mesa"
+   }
+  ],
+  "senal": "8 por pierna con la pelvis quieta"
+ },
+ "cad_kneeling_abduction": {
+  "pasos": [
+   "Una rodilla y una mano en la mesa con el muelle en el pie de fuera",
+   "Sube la pierna al lado",
+   "Baja"
+  ],
+  "cue": "Tronco largo de lado",
+  "errores": [
+   {
+    "error": "Hunde la cintura",
+    "corregir": "Menos altura"
+   },
+   {
+    "error": "Lleva la pierna adelante",
+    "corregir": "Talón hacia atrás"
+   }
+  ],
+  "senal": "8 por pierna con la cintura alta"
+ },
+ "cad_bridge_bar": {
+  "pasos": [
+   "Supino con los pies en la barra",
+   "Eleva la pelvis empujando la barra hacia arriba",
+   "Baja articulando"
+  ],
+  "cue": "La barra se queda estable",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Puente más bajo"
+   },
+   {
+    "error": "Empuja con los brazos",
+    "corregir": "Brazos relajados"
+   }
+  ],
+  "senal": "6 puentes con la barra estable"
+ },
+ "cad_single_bridge_bar": {
+  "pasos": [
+   "Domina el puente con dos pies en la barra",
+   "Eleva la pelvis con un pie y la otra pierna al techo",
+   "Baja"
+  ],
+  "cue": "Pelvis nivelada",
+  "errores": [
+   {
+    "error": "Cae la pelvis",
+    "corregir": "Volver a dos pies"
+   },
+   {
+    "error": "Arquea",
+    "corregir": "Puente más bajo"
+   }
+  ],
+  "senal": "6 por pierna con la pelvis nivelada"
+ },
+ "cad_hamstring_curl_springs": {
+  "pasos": [
+   "Supino con las piernas en los muelles y rodillas sobre las caderas",
+   "Dobla las rodillas bajando los talones",
+   "Estira"
+  ],
+  "cue": "El sacro no se mueve",
+  "errores": [
+   {
+    "error": "Despega la pelvis",
+    "corregir": "Muelle más ligero"
+   },
+   {
+    "error": "Rodillas al pecho",
+    "corregir": "Rodillas fijas"
+   }
+  ],
+  "senal": "8 curls con la pelvis quieta"
+ },
+ "cad_spread_eagle": {
+  "pasos": [
+   "De pie en el borde con las manos en las barras altas",
+   "Inclínate adelante abriendo el pecho",
+   "Vuelve"
+  ],
+  "cue": "El pecho avanza, la lumbar no se pliega",
+  "errores": [
+   {
+    "error": "Bisagra lumbar",
+    "corregir": "Menos inclinación"
+   },
+   {
+    "error": "Se cuelga de los hombros",
+    "corregir": "Escápulas abajo"
+   }
+  ],
+  "senal": "3 repeticiones con el pecho abierto"
+ },
+ "cad_side_bend_standing": {
+  "pasos": [
+   "De pie de lado a los muelles con una mano en el muelle",
+   "Inclina alejándote",
+   "Vuelve"
+  ],
+  "cue": "Alarga antes de inclinar",
+  "errores": [
+   {
+    "error": "Hunde el costado",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Gira el pecho",
+    "corregir": "Mirada al frente"
+   }
+  ],
+  "senal": "3 por lado con la pelvis quieta"
+ },
+ "cad_seated_back_ext": {
+  "pasos": [
+   "Sentado de espaldas a la barra con las manos en ella",
+   "Extiende la columna llevando la barra atrás",
+   "Vuelve"
+  ],
+  "cue": "La extensión sale del esternón",
+  "errores": [
+   {
+    "error": "Bisagra lumbar",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Manos más separadas"
+   }
+  ],
+  "senal": "4 repeticiones con el cuello largo"
+ },
+ "cad_kneeling_side_stretch": {
+  "pasos": [
+   "Arrodillado de lado a la barra con una mano en ella",
+   "Inclina empujando la barra",
+   "Vuelve"
+  ],
+  "cue": "Pelvis encima de las rodillas",
+  "errores": [
+   {
+    "error": "Saca la cadera",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Gira el pecho",
+    "corregir": "Mirada al frente"
+   }
+  ],
+  "senal": "3 por lado sin sacar la cadera"
+ },
+ "sc_breathing": {
+  "pasos": [
+   "Sacro en el suelo y espalda sobre el arco",
+   "Inspira expandiendo las costillas a los lados",
+   "Exhala cerrándolas"
+  ],
+  "cue": "Las costillas se abren hacia los lados, no hacia arriba",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Arco más bajo o cojín"
+   },
+   {
+    "error": "Tensión cervical",
+    "corregir": "Cojín bajo la cabeza"
+   }
+  ],
+  "senal": "6 respiraciones sin arquear"
+ },
+ "sc_arm_circles": {
+  "pasos": [
+   "Espalda sobre el arco",
+   "Sube los brazos por encima de la cabeza",
+   "Abre y baja en círculo"
+  ],
+  "cue": "Las costillas no se abren al pasar por arriba",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Círculos más pequeños"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Brazos más bajos"
+   }
+  ],
+  "senal": "5 por sentido sin arquear"
+ },
+ "sc_thoracic_ext_seated": {
+  "pasos": [
+   "Sentado delante del arco con la zona dorsal sobre él",
+   "Manos en la nuca y extiende sobre el arco",
+   "Vuelve"
+  ],
+  "cue": "La extensión sale de la zona dorsal",
+  "errores": [
+   {
+    "error": "Bisagra lumbar",
+    "corregir": "Sentarse más cerca del arco"
+   },
+   {
+    "error": "Tira de la cabeza",
+    "corregir": "Codos abiertos"
+   }
+  ],
+  "senal": "4 extensiones sin dolor lumbar"
+ },
+ "bar_side_stretch_standing": {
+  "pasos": [
+   "De pie con la cadera en el lateral del barril",
+   "Inclina sobre el barril alargando el brazo",
+   "Vuelve"
+  ],
+  "cue": "Alarga antes de inclinar",
+  "errores": [
+   {
+    "error": "Gira el pecho",
+    "corregir": "Mirada al frente"
+   },
+   {
+    "error": "Hunde el costado",
+    "corregir": "Menos recorrido"
+   }
+  ],
+  "senal": "3 por lado con el pecho de frente"
+ },
+ "sc_roll_up": {
+  "pasos": [
+   "Espalda sobre el arco con los pies en el suelo",
+   "Enrolla hasta sentado",
+   "Baja articulando sobre el arco"
+  ],
+  "cue": "El arco recoge la espalda",
+  "errores": [
+   {
+    "error": "Sube con impulso",
+    "corregir": "Manos detrás de los muslos"
+   },
+   {
+    "error": "Despega los talones",
+    "corregir": "Rodillas dobladas"
+   }
+  ],
+  "senal": "5 repeticiones sin impulso"
+ },
+ "sc_toe_taps": {
+  "pasos": [
+   "Espalda sobre el arco con las piernas en mesa",
+   "Baja un pie hacia el suelo",
+   "Vuelve a mesa"
+  ],
+  "cue": "La pelvis no se mueve",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Bajar menos"
+   },
+   {
+    "error": "Baja las dos piernas",
+    "corregir": "Una pierna cada vez"
+   }
+  ],
+  "senal": "8 por pierna con la pelvis quieta"
+ },
+ "sc_single_leg_stretch": {
+  "pasos": [
+   "Domina single leg stretch en el suelo",
+   "Sobre el arco, cambia las piernas",
+   "Sube la cabeza si el cuello aguanta"
+  ],
+  "cue": "La pelvis se queda quieta",
+  "errores": [
+   {
+    "error": "Balancea la pelvis",
+    "corregir": "Piernas más altas"
+   },
+   {
+    "error": "Tensión cervical",
+    "corregir": "Cabeza apoyada"
+   }
+  ],
+  "senal": "8 cambios sin balanceo"
+ },
+ "sc_criss_cross": {
+  "pasos": [
+   "Domina criss cross en el suelo",
+   "Sobre el arco, gira hacia la rodilla contraria",
+   "Cambia"
+  ],
+  "cue": "Rotan las costillas",
+  "errores": [
+   {
+    "error": "Tira del cuello",
+    "corregir": "Manos sin tirar"
+   },
+   {
+    "error": "Cierra los codos",
+    "corregir": "Codos abiertos"
+   }
+  ],
+  "senal": "8 rotaciones con la pelvis quieta"
+ },
+ "sc_scissors": {
+  "pasos": [
+   "Pelvis sobre el arco y manos en las asas",
+   "Piernas al techo",
+   "Sepáralas como unas tijeras"
+  ],
+  "cue": "Las piernas se separan por igual",
+  "errores": [
+   {
+    "error": "Se hunde en los hombros",
+    "corregir": "Empujar los codos"
+   },
+   {
+    "error": "Baja demasiado",
+    "corregir": "Rango más pequeño"
+   }
+  ],
+  "senal": "8 cambios con la pelvis estable"
+ },
+ "bar_short_box_flat": {
+  "pasos": [
+   "Sentado en el barril con los pies en la escalera",
+   "Inclínate atrás con la espalda larga",
+   "Vuelve"
+  ],
+  "cue": "La espalda no cambia de forma",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Menos inclinación"
+   },
+   {
+    "error": "Apnea",
+    "corregir": "Exhalar al volver"
+   }
+  ],
+  "senal": "5 repeticiones con la espalda larga"
+ },
+ "bar_short_box_twist": {
+  "pasos": [
+   "Domina el short box plano",
+   "Gira el tronco y bisagra atrás",
+   "Vuelve al centro"
+  ],
+  "cue": "Gira primero y luego inclina",
+  "errores": [
+   {
+    "error": "Pierde altura",
+    "corregir": "Crecer antes de girar"
+   },
+   {
+    "error": "Arquea",
+    "corregir": "Menos inclinación"
+   }
+  ],
+  "senal": "3 por lado sin perder altura"
+ },
+ "bar_horseback": {
+  "pasos": [
+   "Domina el short box redondo",
+   "Sentado a horcajadas sobre el barril, redondea y despega la pelvis",
+   "Baja"
+  ],
+  "cue": "Las piernas abrazan el barril",
+  "errores": [
+   {
+    "error": "Tira con los brazos",
+    "corregir": "Menos altura"
+   },
+   {
+    "error": "Apnea",
+    "corregir": "Exhalar al subir"
+   }
+  ],
+  "senal": "4 repeticiones sin tirar"
+ },
+ "bar_side_leg_lift": {
+  "pasos": [
+   "Cadera sobre el barril con el pie de abajo en la escalera",
+   "Sube la pierna de arriba",
+   "Baja"
+  ],
+  "cue": "La pierna va un poco por detrás",
+  "errores": [
+   {
+    "error": "Rueda la pelvis",
+    "corregir": "Menos altura"
+   },
+   {
+    "error": "Pierna adelante",
+    "corregir": "Talón atrás"
+   }
+  ],
+  "senal": "8 por pierna con la pelvis apilada"
+ },
+ "bar_prone_hip_ext": {
+  "pasos": [
+   "Pelvis sobre el barril con las manos en la escalera",
+   "Sube las piernas hasta la línea del cuerpo",
+   "Baja"
+  ],
+  "cue": "Alarga antes de subir",
+  "errores": [
+   {
+    "error": "Sube de más",
+    "corregir": "Parar en la línea"
+   },
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Una pierna cada vez"
+   }
+  ],
+  "senal": "8 repeticiones sin pasar de la línea"
+ },
+ "bar_back_extension": {
+  "pasos": [
+   "Prono sobre el barril con los pies en la escalera",
+   "Baja redondeando sobre el barril",
+   "Extiende hasta la línea"
+  ],
+  "cue": "Sube alargando, no arqueando",
+  "errores": [
+   {
+    "error": "Bisagra lumbar",
+    "corregir": "Parar en la línea"
+   },
+   {
+    "error": "Tira de la cabeza",
+    "corregir": "Manos en el pecho"
+   }
+  ],
+  "senal": "5 extensiones hasta la línea"
+ },
+ "sc_bridge": {
+  "pasos": [
+   "Talones sobre el arco y rodillas a 90°",
+   "Eleva la pelvis",
+   "Baja articulando"
+  ],
+  "cue": "Sube hasta la línea hombros-rodillas",
+  "errores": [
+   {
+    "error": "Arquea arriba",
+    "corregir": "Puente más bajo"
+   },
+   {
+    "error": "Empuja con los hombros",
+    "corregir": "Brazos relajados"
+   }
+  ],
+  "senal": "8 puentes estables"
+ },
+ "sc_single_bridge": {
+  "pasos": [
+   "Domina el puente con dos pies",
+   "Eleva la pelvis con un pie y la otra pierna al techo",
+   "Baja"
+  ],
+  "cue": "Pelvis nivelada",
+  "errores": [
+   {
+    "error": "Cae la pelvis",
+    "corregir": "Volver a dos pies"
+   },
+   {
+    "error": "Arquea",
+    "corregir": "Puente más bajo"
+   }
+  ],
+  "senal": "6 por pierna con la pelvis nivelada"
+ },
+ "sc_prone_swimming": {
+  "pasos": [
+   "Pelvis sobre el arco",
+   "Alterna piernas primero",
+   "Añade los brazos"
+  ],
+  "cue": "Alarga antes de subir",
+  "errores": [
+   {
+    "error": "Comprime la lumbar",
+    "corregir": "Solo piernas"
+   },
+   {
+    "error": "Hombros arriba",
+    "corregir": "Brazos en V"
+   }
+  ],
+  "senal": "20 tiempos con la pelvis estable"
+ },
+ "sc_mermaid": {
+  "pasos": [
+   "Cadera sobre el arco con las rodillas dobladas",
+   "Alarga el costado con el brazo arriba",
+   "Vuelve"
+  ],
+  "cue": "El costado se abre como un abanico",
+  "errores": [
+   {
+    "error": "Gira el pecho",
+    "corregir": "Mirada al frente"
+   },
+   {
+    "error": "Tensión cervical",
+    "corregir": "Mano bajo la cabeza"
+   }
+  ],
+  "senal": "3 por lado cómodo"
+ },
+ "bar_ballet_stretch": {
+  "pasos": [
+   "Talón sobre el barril y pierna de apoyo estirada",
+   "Inclina el tronco desde la cadera",
+   "Vuelve"
+  ],
+  "cue": "Espalda larga",
+  "errores": [
+   {
+    "error": "Redondea",
+    "corregir": "Barril más bajo"
+   },
+   {
+    "error": "Bloquea la rodilla",
+    "corregir": "Rodilla suave"
+   }
+  ],
+  "senal": "3 por pierna con la espalda larga"
+ },
+ "bar_hip_flexor_stretch": {
+  "pasos": [
+   "Empeine o rodilla sobre el barril",
+   "Recoge la pelvis",
+   "Avanza la cadera"
+  ],
+  "cue": "La pelvis se recoge antes de avanzar",
+  "errores": [
+   {
+    "error": "Arquea la lumbar",
+    "corregir": "Menos recorrido"
+   },
+   {
+    "error": "Rodilla pasa el pie",
+    "corregir": "Pie más adelante"
+   }
+  ],
+  "senal": "3 por lado notando el estiramiento delante de la cadera"
  }
 }
