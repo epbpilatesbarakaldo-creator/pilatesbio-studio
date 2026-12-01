@@ -19,6 +19,7 @@ const reglas: [string, (e: any, t: Set<string>, m: Set<string>, n: string) => bo
   ['inversion', (e, t, m, n) => INVERSION.test(n) && !t.has('inversion') && !/prep|pendulo|pequeno|muelles de piernas/.test(n) && e.equipo !== 'silla', 'nombre de inversión sin tag inversion'],
   ['cadena cerrada', (e, t, m) => e.fisica === 'carro_empuje' && m.has('ext_rodilla') && m.has('ext_cadera') && !t.has('cadena_cerrada_mmii') && !t.has('apoyo_manos_carga_alta'), 'empuje del carro con piernas sin cadena_cerrada_mmii'],
   ['rodilla en carga', (e, t, m) => t.has('cadena_cerrada_mmii') && (m.has('ext_rodilla') || (m.has('flex_rodilla') && /^de_pie/.test(e.posicion))) && e.biomecanica?.flexion_rodilla_deg == null && e.biomecanica?.flexion_rodilla_inicial_deg == null, 'rodilla en carga sin ángulo: el motor no aplicaría el límite de flexión'],
+  ['impacto', (e, t, m, n) => /jump|salto/.test(n) && !t.has('impacto'), 'salto sin tag impacto'],
   ['tobillo', (e, t, m) => m.has('flex_plantar') && e.fisica !== 'gravedad' && !t.has('carga_tobillo') && e.posicion !== 'supino', 'flexión plantar con resistencia sin carga_tobillo'],
 ];
 for (const e of EX as any[]) {

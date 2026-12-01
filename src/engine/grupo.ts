@@ -43,6 +43,7 @@ const SENCILLO: Record<string, string> = {
   flexion_espinal: 'redondea solo la parte alta de la espalda',
   inclinacion_lateral: 'inclínate menos',
   carga_tobillo: 'sube menos de puntillas',
+  impacto: 'sin despegar: empuja la plataforma',
   flexion_cadera_profunda: 'sin acercar tanto las rodillas al pecho',
   prono: 'hazlo de lado o sentado',
   asimetrico: 'más despacio y con la pelvis quieta',

@@ -36,7 +36,8 @@
     "flexion_cadera_profunda": "Flexión de cadera por encima de 90°",
     "aduccion_cadera": "Aducción de cadera o cruce de la línea media",
     "carga_tobillo": "Carga sobre tobillo y antepié (flexión plantar con resistencia)",
-    "flexion_espinal": "Flexión de columna hasta el rango final, aunque sea sin carga"
+    "flexion_espinal": "Flexión de columna hasta el rango final, aunque sea sin carga",
+    "impacto": "Saltos y aterrizajes (jumpboard): carga de impacto en tobillo, rodilla y suelo pélvico"
   },
   "muelles": {
     "referencia": "rojo",
@@ -9380,8 +9381,8 @@
       "fisica": "carro_empuje",
       "sustitutos": [
         "ref_footwork_v",
-        "ref_footwork_prehensil",
-        "chair_supine_footwork"
+        "chair_supine_frog",
+        "ref_footwork_prehensil"
       ],
       "origen": "repertorio"
     },
@@ -9567,8 +9568,8 @@
       "fisica": "correas",
       "sustitutos": [
         "cad_arm_arcs",
-        "acc_banda_circulos",
-        "ref_supine_arms_adduction"
+        "cad_supine_arm_circles",
+        "acc_banda_circulos"
       ],
       "origen": "repertorio"
     },
@@ -9679,8 +9680,8 @@
       "fisica": "gravedad",
       "sustitutos": [
         "chair_seated_rotation",
-        "acc_fitball_aislamientos",
-        "acc_fitball_rotacion"
+        "acc_pica_rotacion",
+        "acc_fitball_aislamientos"
       ],
       "origen": "repertorio"
     },
@@ -10401,8 +10402,8 @@
       "fisica": "carro_empuje",
       "sustitutos": [
         "ref_stomach_flat",
-        "ref_short_box_flat",
-        "cad_tower_prep"
+        "ref_jump_recogidas",
+        "ref_short_box_flat"
       ],
       "origen": "repertorio"
     },
@@ -10800,9 +10801,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
+        "mat_side_plank_forearm",
         "fund_plancha_lateral",
-        "acc_pelota_doble_lateral",
-        "sc_side_circles"
+        "acc_pelota_doble_lateral"
       ],
       "origen": "repertorio"
     },
@@ -10917,8 +10918,8 @@
       "fisica": "correas",
       "sustitutos": [
         "ref_arms_supine",
-        "ref_supine_arms_adduction",
-        "cad_standing_pull_down"
+        "cad_supine_triceps",
+        "ref_supine_arms_adduction"
       ],
       "origen": "repertorio"
     },
@@ -10986,8 +10987,8 @@
       "fisica": "correas",
       "sustitutos": [
         "acc_banda_circulos",
-        "ref_arms_supine",
-        "ref_supine_arms_adduction"
+        "cad_supine_arm_circles",
+        "ref_arms_supine"
       ],
       "origen": "repertorio"
     },
@@ -11042,7 +11043,7 @@
       "sustitutos": [
         "cad_biceps_sitting",
         "cad_standing_biceps",
-        "ref_rowing"
+        "acc_banda_biceps"
       ],
       "origen": "repertorio"
     },
@@ -11099,8 +11100,8 @@
       "fisica": "correas",
       "sustitutos": [
         "cad_hug_tree",
-        "ref_rot_int_shoulder",
-        "acc_aro_press"
+        "acc_banda_press_pecho",
+        "ref_rot_int_shoulder"
       ],
       "origen": "repertorio"
     },
@@ -11383,9 +11384,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
+        "acc_banda_rot_int",
         "ref_hug_tree",
-        "ref_supine_arms_adduction",
-        "ref_rot_ext_shoulder"
+        "ref_supine_arms_adduction"
       ],
       "origen": "repertorio"
     },
@@ -11809,9 +11810,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
+        "mat_lunge_static",
         "ref_footwork_unipodal",
-        "ref_side_footwork",
-        "ref_squat"
+        "ref_side_footwork"
       ],
       "origen": "repertorio"
     },
@@ -11877,9 +11878,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
+        "ref_jump_segunda",
         "fund_sentadilla_pared",
-        "ref_footwork_unipodal",
-        "ref_side_footwork"
+        "ref_footwork_unipodal"
       ],
       "origen": "repertorio"
     },
@@ -12178,7 +12179,7 @@
       "sustitutos": [
         "ref_bridging",
         "ref_single_bridge",
-        "mat_shoulder_bridge"
+        "ref_jump_tijera"
       ],
       "origen": "repertorio"
     },
@@ -12241,8 +12242,8 @@
       "fisica": "carro_inestable",
       "sustitutos": [
         "acc_fitball_pared",
-        "ref_arms_supine",
-        "ref_triceps_supine"
+        "acc_banda_press_pecho",
+        "ref_arms_supine"
       ],
       "origen": "repertorio"
     },
@@ -12356,9 +12357,9 @@
       ],
       "fisica": "carro_inestable",
       "sustitutos": [
+        "acc_banda_isquios",
         "acc_fitball_equilibrio",
-        "bar_hip_flexor_stretch",
-        "cad_hamstring_spring"
+        "sc_hip_flexor_stretch"
       ],
       "origen": "repertorio"
     },
@@ -12728,8 +12729,8 @@
       "fisica": "pedal",
       "sustitutos": [
         "chair_supine_footwork",
-        "chair_footwork_v",
-        "ref_footwork"
+        "chair_supine_frog",
+        "chair_footwork_v"
       ],
       "origen": "repertorio"
     },
@@ -12790,8 +12791,8 @@
       "fisica": "pedal",
       "sustitutos": [
         "ref_footwork_v",
-        "ref_footwork",
-        "chair_seated_pumping"
+        "chair_supine_frog",
+        "ref_footwork"
       ],
       "origen": "repertorio"
     },
@@ -13031,8 +13032,8 @@
       "fisica": "pedal",
       "sustitutos": [
         "ref_spine_twist_seated",
-        "acc_fitball_rotacion",
-        "mat_hip_rolls"
+        "acc_pica_rotacion",
+        "acc_fitball_rotacion"
       ],
       "origen": "repertorio"
     },
@@ -13210,9 +13211,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
+        "acc_banda_pallof",
         "chair_triceps_press",
-        "mat_toe_taps",
-        "sc_toe_taps"
+        "mat_toe_taps"
       ],
       "origen": "repertorio"
     },
@@ -13403,9 +13404,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
+        "mat_side_plank_forearm",
         "fund_plancha_lateral",
-        "sc_side_kick",
-        "acc_pelota_doble_lateral"
+        "acc_banda_pallof"
       ],
       "origen": "repertorio"
     },
@@ -13604,8 +13605,8 @@
       "fisica": "pedal_asiste",
       "sustitutos": [
         "chair_supine_single_leg",
-        "chair_lateral_lunge",
-        "ref_footwork_unipodal"
+        "mat_lunge_static",
+        "chair_lateral_lunge"
       ],
       "origen": "repertorio"
     },
@@ -13673,9 +13674,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
+        "mat_lunge_static",
         "chair_supine_single_leg",
-        "chair_lateral_lunge",
-        "chair_single_leg_pump"
+        "chair_lateral_lunge"
       ],
       "origen": "repertorio"
     },
@@ -13735,9 +13736,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
-        "chair_supine_single_leg",
-        "ref_side_splits",
-        "ref_footwork_unipodal"
+        "mat_lunge_static",
+        "acc_banda_sentadilla",
+        "chair_supine_single_leg"
       ],
       "origen": "repertorio"
     },
@@ -14090,9 +14091,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
+        "acc_banda_isquios",
         "acc_fitball_equilibrio",
-        "bar_hip_flexor_stretch",
-        "cad_hamstring_spring"
+        "sc_hip_flexor_stretch"
       ],
       "origen": "repertorio"
     },
@@ -14211,9 +14212,9 @@
       ],
       "fisica": "pedal",
       "sustitutos": [
-        "chair_triceps_press",
-        "acc_fitball_equilibrio",
-        "bar_hip_flexor_stretch"
+        "acc_banda_isquios",
+        "sc_hip_flexor_stretch",
+        "mat_piriformis_stretch"
       ],
       "origen": "repertorio"
     },
@@ -14337,8 +14338,8 @@
       "fisica": "muelles_colgados",
       "sustitutos": [
         "ref_arm_arcs",
-        "acc_banda_circulos",
-        "fund_arcos_femur"
+        "cad_supine_arm_circles",
+        "acc_banda_circulos"
       ],
       "origen": "repertorio"
     },
@@ -14569,8 +14570,8 @@
       "fisica": "muelles_colgados",
       "sustitutos": [
         "ref_bridge_march",
-        "cad_pelvic_curl_bar",
-        "cad_arm_arcs"
+        "mat_heel_slides",
+        "cad_pelvic_curl_bar"
       ],
       "origen": "repertorio"
     },
@@ -15256,8 +15257,8 @@
       "fisica": "muelles_colgados",
       "sustitutos": [
         "ref_hug_tree",
-        "acc_aro_press",
-        "cad_boxing"
+        "acc_banda_press_pecho",
+        "acc_aro_press"
       ],
       "origen": "repertorio"
     },
@@ -15315,9 +15316,9 @@
       ],
       "fisica": "muelles_colgados",
       "sustitutos": [
+        "acc_banda_press_pecho",
         "acc_fitball_pared",
-        "chair_triceps_press",
-        "acc_aro_press"
+        "cad_supine_triceps"
       ],
       "origen": "repertorio"
     },
@@ -15371,9 +15372,9 @@
       ],
       "fisica": "muelles_colgados",
       "sustitutos": [
+        "cad_supine_triceps",
         "cad_standing_pull_down",
-        "ref_triceps_supine",
-        "cad_boxing"
+        "ref_triceps_supine"
       ],
       "origen": "repertorio"
     },
@@ -15430,7 +15431,7 @@
       "sustitutos": [
         "cad_arm_springs",
         "ref_arms_supine",
-        "ref_rowing"
+        "cad_supine_triceps"
       ],
       "origen": "repertorio"
     },
@@ -15670,7 +15671,7 @@
       "sustitutos": [
         "acc_fitball_puente",
         "cad_bridge_bar",
-        "cad_single_bridge_bar"
+        "mat_bridge_march"
       ],
       "origen": "repertorio"
     },
@@ -16450,7 +16451,7 @@
       "sustitutos": [
         "mat_toe_taps",
         "acc_rulo_mesa",
-        "fund_arcos_femur"
+        "acc_banda_pallof"
       ],
       "origen": "repertorio"
     },
@@ -16946,7 +16947,7 @@
       "sustitutos": [
         "chair_seated_cat",
         "chair_standing_cat",
-        "sc_bridge"
+        "acc_pica_bisagra"
       ],
       "origen": "repertorio"
     },
@@ -17217,9 +17218,9 @@
       ],
       "fisica": "barril",
       "sustitutos": [
-        "bar_hip_flexor_stretch",
-        "bar_estiramientos",
-        "acc_fitball_equilibrio"
+        "acc_banda_isquios",
+        "sc_hip_flexor_stretch",
+        "bar_hip_flexor_stretch"
       ],
       "origen": "repertorio"
     },
@@ -17267,9 +17268,9 @@
       ],
       "fisica": "barril",
       "sustitutos": [
+        "sc_hip_flexor_stretch",
         "acc_fitball_equilibrio",
-        "ref_lunge",
-        "sc_side_kick"
+        "acc_rulo_isquios"
       ],
       "origen": "repertorio"
     },
@@ -17321,7 +17322,7 @@
       "sustitutos": [
         "fund_respiracion",
         "fund_arcos_femur",
-        "fund_liberar_cadera"
+        "mat_pelvic_clock"
       ],
       "origen": "repertorio"
     },
@@ -17370,9 +17371,9 @@
       ],
       "fisica": "fitball",
       "sustitutos": [
+        "mat_pelvic_clock",
         "acc_rulo_basculacion",
-        "fund_basculacion",
-        "fund_arcos_femur"
+        "fund_basculacion"
       ],
       "origen": "repertorio"
     },
@@ -17422,9 +17423,9 @@
       ],
       "fisica": "rulo",
       "sustitutos": [
+        "mat_pelvic_clock",
         "fund_basculacion",
-        "acc_fitball_basculacion",
-        "acc_rulo_mesa"
+        "mat_heel_slides"
       ],
       "origen": "repertorio"
     },
@@ -17484,7 +17485,7 @@
       "sustitutos": [
         "chair_seated_cat",
         "chair_standing_cat",
-        "fund_wall_slide"
+        "mat_scapular_push_up"
       ],
       "origen": "repertorio"
     },
@@ -17541,7 +17542,7 @@
       "sustitutos": [
         "acc_fitball_rodar_abajo",
         "mat_roll_down_pie",
-        "cad_roll_down"
+        "mat_wall_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -17592,9 +17593,9 @@
       ],
       "fisica": "rulo",
       "sustitutos": [
+        "acc_banda_aperturas_supino",
         "acc_banda_extension_toracica",
-        "acc_banda_circulos",
-        "acc_banda_remo"
+        "acc_banda_circulos"
       ],
       "origen": "repertorio"
     },
@@ -17705,9 +17706,9 @@
       ],
       "fisica": "banda",
       "sustitutos": [
+        "cad_supine_arm_circles",
         "ref_arm_arcs",
-        "cad_arm_arcs",
-        "acc_rulo_escapulas"
+        "cad_arm_arcs"
       ],
       "origen": "repertorio"
     },
@@ -17759,7 +17760,7 @@
       "sustitutos": [
         "mat_hip_rolls",
         "fund_costal_oposicion",
-        "acc_fitball_aislamientos"
+        "acc_pica_rotacion"
       ],
       "origen": "repertorio"
     },
@@ -17925,7 +17926,7 @@
       "sustitutos": [
         "acc_fitball_gato_pie",
         "mat_roll_down_pie",
-        "cad_roll_down"
+        "mat_wall_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -18439,8 +18440,8 @@
       "fisica": "banda",
       "sustitutos": [
         "mat_roll_down_pie",
-        "cad_roll_down",
-        "chair_spine_stretch"
+        "mat_wall_roll_down",
+        "cad_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -18495,7 +18496,7 @@
       "sustitutos": [
         "chair_push_down",
         "mat_roll_down_pie",
-        "cad_roll_down"
+        "mat_wall_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -19301,8 +19302,8 @@
       "fisica": "rulo",
       "sustitutos": [
         "acc_rulo_mesa",
-        "mat_toe_taps",
-        "sc_toe_taps"
+        "acc_banda_dead_bug",
+        "acc_fitball_dead_bug"
       ],
       "origen": "repertorio"
     },
@@ -19359,7 +19360,7 @@
       "sustitutos": [
         "mat_toe_taps",
         "acc_rulo_basculacion",
-        "sc_toe_taps"
+        "mat_pelvic_clock"
       ],
       "origen": "repertorio"
     },
@@ -19706,7 +19707,7 @@
       "sustitutos": [
         "mat_shoulder_bridge",
         "sc_bridge",
-        "ref_bridging"
+        "acc_pica_bisagra"
       ],
       "origen": "repertorio"
     },
@@ -20022,7 +20023,7 @@
       "sustitutos": [
         "mat_shoulder_bridge",
         "acc_rulo_puente",
-        "mat_one_leg_circle"
+        "mat_squat"
       ],
       "origen": "repertorio"
     },
@@ -20133,8 +20134,8 @@
       "fisica": "fitball",
       "sustitutos": [
         "fund_sentadilla_pared",
-        "cad_squat_push",
-        "ref_footwork_unipodal"
+        "mat_squat",
+        "cad_squat_push"
       ],
       "origen": "repertorio"
     },
@@ -20417,8 +20418,8 @@
       "fisica": "banda",
       "sustitutos": [
         "acc_banda_remo",
-        "ref_standing_row",
-        "cad_seated_rowing"
+        "acc_banda_aperturas_supino",
+        "ref_standing_row"
       ],
       "origen": "repertorio"
     },
@@ -20528,9 +20529,9 @@
       ],
       "fisica": "fitball",
       "sustitutos": [
+        "acc_banda_press_pecho",
         "acc_aro_press",
-        "cad_boxing",
-        "chair_triceps_press"
+        "cad_boxing"
       ],
       "origen": "repertorio"
     },
@@ -20800,7 +20801,7 @@
       "sustitutos": [
         "acc_fitball_puente",
         "acc_fitball_equilibrio",
-        "acc_puente_aro"
+        "mat_heel_slides"
       ],
       "origen": "repertorio"
     },
@@ -21356,7 +21357,7 @@
       "sustitutos": [
         "acc_rulo_mesa",
         "acc_fitball_basculacion",
-        "mat_toe_taps"
+        "acc_rulo_isquios"
       ],
       "origen": "repertorio"
     },
@@ -21469,7 +21470,7 @@
       "sustitutos": [
         "chair_standing_cat",
         "chair_seated_cat",
-        "ref_rowing"
+        "mat_hip_flexor_kneeling"
       ],
       "origen": "repertorio"
     },
@@ -21530,9 +21531,9 @@
       ],
       "fisica": "gravedad",
       "sustitutos": [
+        "acc_banda_isquios",
         "chair_hamstring1",
-        "ref_hamstring_stretch",
-        "bar_ballet_stretch"
+        "ref_hamstring_stretch"
       ],
       "origen": "repertorio"
     },
@@ -21856,7 +21857,7 @@
       "sustitutos": [
         "acc_banda_circulos",
         "cad_boxing",
-        "acc_rulo_escapulas"
+        "acc_banda_press_pecho"
       ],
       "origen": "repertorio"
     },
@@ -22599,8 +22600,8 @@
       "fisica": "correas",
       "sustitutos": [
         "cad_standing_biceps",
-        "ref_biceps_seated",
-        "cad_biceps_sitting"
+        "acc_banda_biceps",
+        "ref_biceps_seated"
       ],
       "origen": "repertorio"
     },
@@ -22659,7 +22660,7 @@
       "sustitutos": [
         "ref_arms_supine",
         "ref_triceps_supine",
-        "cad_standing_pull_down"
+        "cad_supine_triceps"
       ],
       "origen": "repertorio"
     },
@@ -22717,9 +22718,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
+        "acc_banda_press_pecho",
         "acc_fitball_pared",
-        "cad_boxing",
-        "ref_hug_tree"
+        "cad_boxing"
       ],
       "origen": "repertorio"
     },
@@ -23282,7 +23283,7 @@
       "sustitutos": [
         "fund_clam",
         "cad_side_leg_springs",
-        "acc_banda_clam"
+        "cad_side_clam"
       ],
       "origen": "repertorio"
     },
@@ -23337,9 +23338,9 @@
       ],
       "fisica": "muelles_colgados",
       "sustitutos": [
+        "acc_banda_biceps",
         "cad_biceps_sitting",
-        "cad_seated_rowing",
-        "cad_arm_springs"
+        "cad_seated_rowing"
       ],
       "origen": "repertorio"
     },
@@ -23641,8 +23642,8 @@
       "fisica": "pedal",
       "sustitutos": [
         "chair_footwork_heels",
-        "ref_footwork",
-        "ref_footwork_v"
+        "chair_supine_frog",
+        "ref_footwork"
       ],
       "origen": "repertorio"
     },
@@ -23703,8 +23704,8 @@
       "fisica": "pedal",
       "sustitutos": [
         "ref_footwork_unipodal",
-        "ref_single_bridge",
-        "ref_side_footwork"
+        "mat_lunge_static",
+        "ref_single_bridge"
       ],
       "origen": "repertorio"
     },
@@ -24329,7 +24330,7 @@
       "sustitutos": [
         "acc_fitball_gato_pie",
         "acc_fitball_rodar_abajo",
-        "cad_roll_down"
+        "mat_wall_roll_down"
       ],
       "origen": "repertorio"
     },
@@ -24544,7 +24545,7 @@
       "sustitutos": [
         "mat_shoulder_bridge",
         "acc_rulo_puente",
-        "sc_bridge"
+        "acc_pica_bisagra"
       ],
       "origen": "repertorio"
     },
@@ -24659,6 +24660,4580 @@
         "acc_banda_abd_lateral",
         "fund_clam",
         "ref_side_lying_abduction"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_parallel",
+      "nombre": "Saltos en paralelo (jumpboard)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "10 saltos",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja y despega"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza suave doblando las rodillas"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "tríceps sural"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "parallel_sin_saltar",
+          "descripcion": "Empujar la plataforma sin despegar los pies",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "Pies paralelos a la anchura de caderas",
+        "Aterriza de puntas a talones con las rodillas suaves"
+      ],
+      "errores": [
+        "Aterrizar con las rodillas bloqueadas",
+        "Despegar el sacro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_v",
+        "ref_jump_segunda",
+        "ref_footwork_v"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_v",
+      "nombre": "Saltos en V (talones juntos)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "10 saltos",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja y despega con los talones juntos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza suave"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "aductores",
+        "tríceps sural"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "v_sin_saltar",
+          "descripcion": "Empujar la plataforma sin despegar los pies",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "Talones juntos en el aire y al aterrizar",
+        "Rodillas sobre los dedos"
+      ],
+      "errores": [
+        "Separar los talones",
+        "Rodillas hacia dentro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "rot_ext_cadera"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_segunda",
+        "ref_jump_parallel",
+        "ref_footwork_v"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_segunda",
+      "nombre": "Saltos en segunda posición (piernas abiertas)",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "10 saltos",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja y despega con las piernas abiertas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza suave"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "aductores",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "segunda_sin_saltar",
+          "descripcion": "Empujar la plataforma sin despegar los pies",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "Pies más anchos que las caderas y rodillas sobre los dedos",
+        "Aterriza en la misma huella"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Aterrizar sobre los talones"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "rot_ext_cadera"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_v",
+        "ref_jump_parallel",
+        "ref_footwork_v"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_open_close",
+      "nombre": "Saltos abriendo y cerrando las piernas",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "10 saltos",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "despega y abre las piernas en el aire"
+        },
+        {
+          "fase": "inhala",
+          "accion": "ciérralas y aterriza"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "glúteo medio",
+        "cuádriceps"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "abrir_sin_saltar",
+          "descripcion": "Empujar la plataforma sin despegar los pies",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "Abre y cierra mientras el carro vuela",
+        "Aterriza con los pies juntos"
+      ],
+      "errores": [
+        "Aterrizar con las piernas abiertas",
+        "Perder el neutro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "abd_cadera",
+        "add_cadera"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_v",
+        "ref_jump_segunda",
+        "ref_jump_single"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_single",
+      "nombre": "Saltos a una pierna",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja y despega con una pierna"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza suave"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "glúteo medio",
+        "tríceps sural"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "single_sin_saltar",
+          "descripcion": "Empujar con una pierna sin despegar",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "La otra pierna en mesa",
+        "Pie de apoyo en el centro de la plataforma"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Rodilla hacia dentro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_alternos",
+        "ref_jump_parallel",
+        "ref_jump_tijera"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_alternos",
+      "nombre": "Saltos alternando piernas (running)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "10 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "cambia de pierna en el aire"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza suave"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "tríceps sural"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "alternos_sin_saltar",
+          "descripcion": "Alternar las piernas sin despegar",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "Una pierna aterriza mientras la otra se recoge",
+        "La pelvis no rota"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Aterrizar con las dos a la vez"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "flex_cadera"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_single",
+        "ref_jump_tijera",
+        "ref_jump_parallel"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_tijera",
+      "nombre": "Saltos en tijera (una pierna arriba, otra abajo)",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "8 cambios",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "despega y cambia las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza suave"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "tijera_sin_saltar",
+          "descripcion": "Cambiar los pies sin despegar",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "Un pie alto y otro bajo en la plataforma",
+        "Cambia en el punto más alto del vuelo"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Aterrizar sin control"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "flex_cadera"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_alternos",
+        "ref_jump_recogidas",
+        "ref_jump_single"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_tobillos",
+      "nombre": "Saltos de tobillo con rodillas estiradas",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "10 saltos",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "despega solo con los tobillos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza en puntas"
+        }
+      ],
+      "enfoque": [
+        "tríceps sural",
+        "musculatura intrínseca del pie"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "tobillos_sin_saltar",
+          "descripcion": "Subir y bajar talones sin despegar",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "Rodillas estiradas sin bloquear",
+        "Saltos pequeños y rápidos"
+      ],
+      "errores": [
+        "Doblar las rodillas",
+        "Aterrizar sobre los talones"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_plantar"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_parallel",
+        "ref_jump_v",
+        "ref_jump_segunda"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_recogidas",
+      "nombre": "Saltos recogiendo las rodillas al pecho",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "8 saltos",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "despega y recoge las rodillas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "estira y aterriza suave"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "flexores de cadera",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "recogidas_sin_saltar",
+          "descripcion": "Empujar sin despegar",
+          "elimina_tags": [
+            "impacto",
+            "flexion_cadera_profunda"
+          ]
+        }
+      ],
+      "claves": [
+        "Recoge en el aire y estira antes de aterrizar",
+        "El sacro no se despega"
+      ],
+      "errores": [
+        "Aterrizar con las rodillas recogidas",
+        "Despegar el sacro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "flex_cadera"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_jump_alternos",
+        "ref_jump_tijera",
+        "ref_jump_parallel"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_lateral",
+      "nombre": "Saltos en decúbito lateral a una pierna",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja y despega"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza suave"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "cuádriceps",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "cadena_cerrada_mmii",
+        "impacto",
+        "carga_tobillo",
+        "asimetrico",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "lateral_sin_saltar",
+          "descripcion": "Empujar sin despegar",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "Cabeza apoyada en el brazo y pelvis apilada",
+        "Pie en el centro de la plataforma"
+      ],
+      "errores": [
+        "Rodar la pelvis",
+        "Rodilla hacia el carro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "estab_lateral"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_side_footwork",
+        "ref_jump_single",
+        "ref_jump_alternos"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_jump_chest_lift",
+      "nombre": "Saltos con chest lift",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "10 saltos",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 2
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube cabeza y pecho y salta manteniéndolos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "aterriza suave"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "cuádriceps",
+        "tríceps sural"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "impacto",
+        "carga_tobillo",
+        "cabeza_elevada",
+        "flexion_espinal_cargada"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_inicial_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "chest_lift_sin_saltar",
+          "descripcion": "Chest lift con footwork sin despegar",
+          "elimina_tags": [
+            "impacto"
+          ]
+        }
+      ],
+      "claves": [
+        "La flexión del tronco no cambia con el salto",
+        "Manos hacia los pies"
+      ],
+      "errores": [
+        "Tensión en el cuello",
+        "Bajar la cabeza al aterrizar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar",
+        "flex_tronco"
+      ],
+      "fisica": "carro_empuje",
+      "sustitutos": [
+        "ref_stomach_massage",
+        "ref_short_box_round",
+        "ref_rollback_straps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_straps_circle_single",
+      "nombre": "Círculos a una pierna con correa",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "5 por sentido",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        },
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "media vuelta"
+        },
+        {
+          "fase": "exhala",
+          "accion": "media vuelta"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "isquiotibiales",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "palanca_larga_piernas",
+        "asimetrico",
+        "aduccion_cadera"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La otra pierna en la barra o en mesa",
+        "La pelvis no rota"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Círculos grandes"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "circ_cadera"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "cad_bicycle_springs",
+        "cad_tower_prep",
+        "sc_toe_taps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "ref_kneeling_abduction",
+      "nombre": "Abducción arrodillado de lado con correa",
+      "equipo": "reformer",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "arrodillado",
+      "dosis": "8 por lado",
+      "muelles": [
+        {
+          "color": "azul",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "separa la pierna de fuera"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "oblicuos"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "gluteo_medio",
+        "asimetrico",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Una rodilla en el carro y la mano en la barra",
+        "La pelvis no se inclina"
+      ],
+      "errores": [
+        "Inclinar el tronco",
+        "Llevar la pierna adelante"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "abd_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "correas",
+      "sustitutos": [
+        "fund_plancha_lateral",
+        "sc_side_kick",
+        "acc_pelota_doble_lateral"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "cad_supine_arm_circles",
+      "nombre": "Círculos de brazos en supino con muelles de brazos",
+      "equipo": "cadillac",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "5 por sentido",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "sube los brazos al techo"
+        },
+        {
+          "fase": "exhala",
+          "accion": "ábrelos y bájalos a la cadera"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "trapecio inferior",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos largos",
+        "Las costillas no se abren"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Encoger los hombros"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_hombro",
+        "abd_hombro",
+        "ext_hombro"
+      ],
+      "fisica": "muelles_colgados",
+      "sustitutos": [
+        "cad_arm_arcs",
+        "acc_banda_circulos",
+        "ref_arm_arcs"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "cad_supine_triceps",
+      "nombre": "Tríceps en supino con muelles de brazos",
+      "equipo": "cadillac",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira los codos hacia la cadera"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "tríceps",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codos quietos junto al cuerpo",
+        "Costillas cerradas"
+      ],
+      "errores": [
+        "Mover los codos",
+        "Encoger los hombros"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_codo"
+      ],
+      "fisica": "muelles_colgados",
+      "sustitutos": [
+        "ref_triceps_supine",
+        "ref_arms_supine",
+        "cad_standing_pull_down"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "cad_kneeling_rhomboids",
+      "nombre": "Aperturas arrodillado de cara a los muelles",
+      "equipo": "cadillac",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "arrodillado",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "abre los brazos llevando las escápulas atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "romboides",
+        "trapecio medio",
+        "deltoides posterior"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos a la altura del pecho",
+        "Escápulas antes que manos"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Subir los hombros"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "abd_hombro_h",
+        "retr_escapula"
+      ],
+      "fisica": "muelles_colgados",
+      "sustitutos": [
+        "acc_banda_pull_apart",
+        "cad_seated_rowing",
+        "acc_banda_aperturas_supino"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "cad_prone_hamstring_curl",
+      "nombre": "Curl de isquios en prono con muelles de piernas",
+      "equipo": "cadillac",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "dobla las rodillas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "estíralas controlando"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales",
+        "gemelos"
+      ],
+      "tags": [
+        "prono"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "El pubis apoyado",
+        "Piernas juntas y paralelas"
+      ],
+      "errores": [
+        "Despegar la pelvis",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_rodilla",
+        "estab_lumbar"
+      ],
+      "fisica": "muelles_colgados",
+      "sustitutos": [
+        "cad_bridge_bar",
+        "cad_hamstring_curl_springs",
+        "acc_fitball_puente"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "cad_side_clam",
+      "nombre": "Almeja con muelle de pierna",
+      "equipo": "cadillac",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "10 por lado",
+      "muelles": [
+        {
+          "color": "amarillo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "abre la rodilla"
+        },
+        {
+          "fase": "inhala",
+          "accion": "cierra controlando"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "rotadores externos"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies juntos y pelvis apilada",
+        "El muelle en la rodilla de arriba"
+      ],
+      "errores": [
+        "Rodar la pelvis atrás",
+        "Hundir la cintura"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "rot_ext_cadera",
+        "abd_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "muelles_colgados",
+      "sustitutos": [
+        "mat_side_up_down",
+        "fund_clam",
+        "ref_side_lying_clam"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "chair_supine_frog",
+      "nombre": "Footwork en rana en supino con los pies en el pedal",
+      "equipo": "silla",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "10 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja el pedal estirando las piernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube controlando"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "aductores",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": "pedal_silla",
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Talones juntos y rodillas abiertas",
+        "El sacro apoyado"
+      ],
+      "errores": [
+        "Separar los talones",
+        "Despegar el sacro"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "rot_ext_cadera"
+      ],
+      "fisica": "pedal",
+      "sustitutos": [
+        "ref_footwork_v",
+        "ref_footwork_segunda",
+        "chair_supine_footwork"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "sc_hip_flexor_stretch",
+      "nombre": "Estiramiento de psoas sobre el corrector de columna",
+      "equipo": "barrel",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "supino",
+      "dosis": "3 × 20 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "abraza una rodilla"
+        },
+        {
+          "fase": "exhala",
+          "accion": "deja caer la otra pierna"
+        }
+      ],
+      "enfoque": [
+        "psoas ilíaco (alargamiento)"
+      ],
+      "tags": [
+        "supino",
+        "asimetrico",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pelvis sobre el arco",
+        "La lumbar apoyada al abrazar la rodilla"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Tirar de la rodilla"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "ext_cadera"
+      ],
+      "fisica": "barril",
+      "sustitutos": [
+        "acc_rulo_psoas",
+        "mat_piriformis_stretch",
+        "acc_banda_isquios"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "bar_ballet_lateral",
+      "nombre": "Ballet stretch lateral en el ladder barrel",
+      "equipo": "barrel",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "de_pie_unipodal",
+      "dosis": "3 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina el tronco sobre la pierna apoyada"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "aductores e isquiotibiales (alargamiento)",
+        "oblicuos"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "inclinacion_lateral",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pierna de lado apoyada en el barril",
+        "Pelvis cuadrada"
+      ],
+      "errores": [
+        "Girar la pelvis",
+        "Bloquear la rodilla de apoyo"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "abd_cadera",
+        "incl_tronco"
+      ],
+      "fisica": "barril",
+      "sustitutos": [
+        "sc_mermaid",
+        "sc_side_stretch",
+        "bar_short_box_side"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_heel_slides",
+      "nombre": "Deslizamiento de talón en supino (heel slides)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "6 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "desliza el talón alargando la pierna"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "multífidos",
+        "flexores de cadera"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La pelvis no se mueve",
+        "El talón roza el suelo"
+      ],
+      "errores": [
+        "Arquear la lumbar al estirar",
+        "Rotar la pelvis"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "flex_cadera",
+        "flex_rodilla",
+        "ext_rodilla",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_arcos_femur",
+        "fund_liberar_cadera",
+        "fund_basculacion"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_arm_arcs",
+      "nombre": "Arcos de brazos en supino",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "lleva los brazos por encima de la cabeza"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "trapecio inferior",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "control_neutro",
+        "respiracion",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "arcos_cortos",
+          "descripcion": "Solo hasta la vertical",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Las costillas no se abren",
+        "Solo hasta donde las costillas aguantan"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Encoger los hombros"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "flex_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "ref_arm_arcs",
+        "cad_arm_arcs",
+        "cad_supine_arm_circles"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_pelvic_clock",
+      "nombre": "Reloj pélvico en supino",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "2 vueltas por sentido",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "recorre medio reloj"
+        },
+        {
+          "fase": "exhala",
+          "accion": "termina la vuelta"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos",
+        "suelo pélvico",
+        "multífidos"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "respiracion"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "El ombligo son las 12 y el pubis las 6",
+        "Movimientos pequeños"
+      ],
+      "errores": [
+        "Despegar la pelvis",
+        "Mover las piernas"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "estab_pelvis",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_rulo_basculacion",
+        "fund_basculacion",
+        "acc_fitball_basculacion"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_quadruped_rocking",
+      "nombre": "Balanceo atrás en cuadrupedia (rocking)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "cuadrupedia",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "lleva la pelvis hacia los talones manteniendo el neutro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "multífidos",
+        "movilidad de cadera"
+      ],
+      "tags": [
+        "cuadrupedia",
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "control_neutro",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La columna no cambia mientras se mueve la cadera",
+        "Solo hasta donde la lumbar no se redondea"
+      ],
+      "errores": [
+        "Redondear la lumbar",
+        "Despegar las manos"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "flex_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_heel_slides",
+        "fund_liberar_cadera",
+        "fund_basculacion"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_scapular_push_up",
+      "nombre": "Push up escapular en cuadrupedia",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "cuadrupedia",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "junta las escápulas dejando bajar el pecho"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sepáralas empujando el suelo"
+        }
+      ],
+      "enfoque": [
+        "serrato anterior",
+        "trapecio medio"
+      ],
+      "tags": [
+        "cuadrupedia",
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codos estirados sin bloquear",
+        "Solo se mueven las escápulas"
+      ],
+      "errores": [
+        "Doblar los codos",
+        "Mover la columna"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "protr_escapula",
+        "retr_escapula"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_rulo_escapulas",
+        "acc_banda_aperturas_supino",
+        "acc_banda_extension_toracica"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_standing_side_bend",
+      "nombre": "Inclinación lateral de pie",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "de_pie",
+      "dosis": "4 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina con el brazo por encima de la cabeza"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "inclinacion_lateral",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pies a la anchura de caderas",
+        "Crece antes de inclinar"
+      ],
+      "errores": [
+        "Girar el pecho",
+        "Sacar la cadera"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "incl_tronco"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "ref_mermaid",
+        "chair_mermaid",
+        "mat_mermaid"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_wall_roll_down",
+      "nombre": "Roll down en la pared",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "de_pie",
+      "dosis": "4 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "enrolla separando la espalda de la pared"
+        },
+        {
+          "fase": "inhala",
+          "accion": "abajo"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube apoyando vértebra a vértebra"
+        }
+      ],
+      "enfoque": [
+        "movilidad segmentaria",
+        "transverso"
+      ],
+      "tags": [
+        "flexion_espinal"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Espalda en la pared y pies un paso por delante",
+        "La pelvis se queda en la pared"
+      ],
+      "errores": [
+        "Despegar la pelvis",
+        "Bloquear las rodillas"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_tronco"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_roll_down_pie",
+        "acc_fitball_gato_pie",
+        "acc_fitball_rodar_abajo"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_wall_arm_circles",
+      "nombre": "Círculos de brazos en la pared",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "de_pie",
+      "dosis": "5 por sentido",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "sube los brazos por delante"
+        },
+        {
+          "fase": "exhala",
+          "accion": "ábrelos y bájalos"
+        }
+      ],
+      "enfoque": [
+        "deltoides",
+        "trapecio inferior",
+        "serrato anterior"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Espalda apoyada en la pared",
+        "Las costillas no se despegan"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Encoger los hombros"
+      ],
+      "fuente": "Repertorio clásico (J. H. Pilates)",
+      "movimientos": [
+        "flex_hombro",
+        "abd_hombro"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_circulos",
+        "cad_supine_arm_circles",
+        "acc_rulo_escapulas"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_chest_lift_rotation",
+      "nombre": "Chest lift con rotación",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube y gira hacia una rodilla"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve al centro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "recto abdominal"
+      ],
+      "tags": [
+        "supino",
+        "cabeza_elevada",
+        "flexion_espinal_cargada",
+        "flexion_rotacion",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Primero sube y luego gira",
+        "La pelvis quieta"
+      ],
+      "errores": [
+        "Tirar del cuello",
+        "Girar solo el codo"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_tronco",
+        "rot_tronco"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_rulo_sls",
+        "acc_banda_oblicuos",
+        "acc_fitball_curl"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_side_plank_forearm",
+      "nombre": "Plancha lateral en antebrazo con piernas estiradas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "decubito_lateral",
+      "dosis": "3 × 15 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara"
+        },
+        {
+          "fase": "exhala",
+          "accion": "eleva la pelvis y respira manteniendo"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "glúteo medio",
+        "serrato anterior"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "apoyo_manos_carga_parcial",
+        "asimetrico",
+        "escapula_estabilidad",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "plancha_lat_rodillas",
+          "descripcion": "Rodillas flexionadas y apoyadas",
+          "elimina_tags": []
+        }
+      ],
+      "claves": [
+        "Codo debajo del hombro",
+        "Cabeza, pelvis y pies en línea"
+      ],
+      "errores": [
+        "Hundir la pelvis",
+        "Hundirse en el hombro"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "estab_lateral",
+        "abd_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_plancha_lateral",
+        "acc_pelota_doble_lateral",
+        "sc_side_circles"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_plank_shoulder_taps",
+      "nombre": "Plancha con toques de hombro",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "6 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "toca el hombro contrario"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve la mano al suelo"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos",
+        "serrato anterior"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "presion_intraabdominal_alta",
+        "escapula_estabilidad",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "toques_rodillas",
+          "descripcion": "Con las rodillas apoyadas",
+          "elimina_tags": [
+            "apoyo_manos_carga_alta"
+          ],
+          "anade_tags": [
+            "apoyo_manos_carga_parcial",
+            "rodillas_apoyo"
+          ]
+        }
+      ],
+      "claves": [
+        "Pies separados para más base",
+        "La pelvis no rota"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Hundir la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "estab_lumbar",
+        "protr_escapula"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_hover",
+        "acc_banda_pallof",
+        "fund_dead_bug"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_bridge_march",
+      "nombre": "Puente con marcha",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "6 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "despega un pie manteniendo la pelvis"
+        },
+        {
+          "fase": "inhala",
+          "accion": "apóyalo"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "glúteo medio",
+        "transverso"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pelvis a la altura del puente y nivelada",
+        "Despega el pie sin que la pelvis caiga"
+      ],
+      "errores": [
+        "Dejar caer la pelvis del lado que sube",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "flex_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_shoulder_bridge_kick",
+        "fund_puente_unipodal",
+        "chair_supine_single_leg"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_squat",
+      "nombre": "Sentadilla libre",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja llevando la cadera atrás"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii"
+      ],
+      "biomecanica": {
+        "simulador": "rodilla_sentadilla",
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "sentadilla_corta",
+          "descripcion": "Bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Rodillas sobre el segundo dedo",
+        "Columna neutra con el tronco inclinado en bloque"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Redondear la espalda abajo"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_sentadilla_pared",
+        "acc_fitball_sentadilla",
+        "cad_squat_push"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_lunge_static",
+      "nombre": "Zancada estática",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "6 por pierna",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja la rodilla de atrás"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube empujando con la pierna de delante"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "glúteo medio"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "zancada_corta",
+          "descripcion": "Bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Rodilla delantera sobre el tobillo",
+        "Pelvis nivelada y tronco vertical"
+      ],
+      "errores": [
+        "Rodilla delantera hacia dentro",
+        "Inclinar el tronco"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_sentadilla",
+        "ref_footwork_unipodal",
+        "chair_supine_single_leg"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_plie_releve",
+      "nombre": "Pliés y relevés de pie",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja en plié"
+        },
+        {
+          "fase": "exhala",
+          "accion": "estira y sube a relevé"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "tríceps sural",
+        "aductores"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 60
+      },
+      "variantes": [
+        {
+          "id": "plie_sin_releve",
+          "descripcion": "Solo plié, sin subir a puntillas",
+          "elimina_tags": [
+            "carga_tobillo"
+          ]
+        }
+      ],
+      "claves": [
+        "Rodillas sobre los dedos en primera o segunda",
+        "Pelvis neutra al bajar"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_rodilla",
+        "ext_rodilla",
+        "flex_plantar",
+        "rot_ext_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "ref_jump_v",
+        "ref_jump_segunda",
+        "fund_sentadilla_pared"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_side_scissors",
+      "nombre": "Side kick: tijeras con las dos piernas",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "6 por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "eleva las dos piernas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "tijeras adelante y atrás"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "aductores",
+        "oblicuos"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico",
+        "aduccion_cadera"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Las dos piernas a la misma altura",
+        "El tronco no rueda"
+      ],
+      "errores": [
+        "Rodar la pelvis",
+        "Bajar las piernas"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "flex_cadera",
+        "ext_cadera",
+        "abd_cadera",
+        "add_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_pelota_doble_lateral",
+        "mat_side_developpe",
+        "sc_side_kick"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_grand_rond",
+      "nombre": "Grand rond de jambe tumbado de lado",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "4 por sentido",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "lleva la pierna adelante y arriba"
+        },
+        {
+          "fase": "exhala",
+          "accion": "termina el círculo atrás"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "flexores y extensores de cadera"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Círculo amplio con la pierna larga",
+        "El tronco no rueda"
+      ],
+      "errores": [
+        "Rodar la pelvis",
+        "Arquear al ir atrás"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "circ_cadera",
+        "estab_lateral"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_side_circles",
+        "mat_side_kick",
+        "mat_side_up_down"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_prone_heel_squeeze",
+      "nombre": "Rana en prono apretando talones",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "aprieta los talones y despega un poco las rodillas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "rotadores externos"
+      ],
+      "tags": [
+        "prono"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas abiertas y talones juntos",
+        "El pubis empuja la colchoneta"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Elevar demasiado"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_cadera",
+        "rot_ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_rulo_puente",
+        "acc_pica_bisagra"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_piriformis_stretch",
+      "nombre": "Estiramiento de piramidal en supino (figura 4)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "supino",
+      "dosis": "3 × 20 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "acerca el muslo hacia el pecho"
+        },
+        {
+          "fase": "exhala",
+          "accion": "suelta tensión"
+        }
+      ],
+      "enfoque": [
+        "piramidal y rotadores externos (alargamiento)",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "supino",
+        "asimetrico",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Tobillo cruzado sobre la rodilla contraria",
+        "Sacro apoyado"
+      ],
+      "errores": [
+        "Despegar el sacro",
+        "Tirar de la rodilla"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "flex_cadera",
+        "rot_ext_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_isquios",
+        "acc_rulo_psoas",
+        "acc_banda_cintilla"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_hip_flexor_kneeling",
+      "nombre": "Estiramiento de psoas arrodillado en el suelo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "arrodillado",
+      "dosis": "3 × 20 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "crece"
+        },
+        {
+          "fase": "exhala",
+          "accion": "bascula la pelvis atrás y adelanta la cadera"
+        }
+      ],
+      "enfoque": [
+        "psoas ilíaco y recto femoral (alargamiento)",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "rodillas_apoyo",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Cojín bajo la rodilla y el otro pie delante",
+        "Retroversión antes de avanzar"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Llevar la rodilla delantera más allá del pie"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "ext_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_fitball_equilibrio",
+        "mat_piriformis_stretch",
+        "acc_rulo_isquios"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_footwork",
+      "nombre": "Footwork con banda en supino",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "10 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira las piernas contra la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "tríceps sural"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "palanca_larga_piernas",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda en los arcos de los pies y piernas a 45° o más",
+        "La pelvis no se mueve"
+      ],
+      "errores": [
+        "Arquear al estirar",
+        "Bloquear las rodillas"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_plantar"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "ref_footwork_v",
+        "ref_footwork",
+        "chair_footwork_v"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_puente_abd",
+      "nombre": "Puente con banda en las rodillas",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube la pelvis abriendo contra la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "glúteo medio"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda por encima de las rodillas",
+        "Rodillas sobre los pies"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Arquear arriba"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_cadera",
+        "abd_cadera"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_puente_aro",
+        "acc_rulo_puente"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_dead_bug",
+      "nombre": "Dead bug con banda",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "alarga brazo y pierna contrarios contra la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda de la mano a la rodilla contraria",
+        "La lumbar no se mueve"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Perder la tensión de la banda"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_cadera",
+        "flex_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_fitball_dead_bug",
+        "acc_rulo_toe_taps",
+        "mat_toe_taps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_rot_int",
+      "nombre": "Rotación interna de hombro con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "10 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva la mano hacia el abdomen"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "subescapular",
+        "pectoral mayor"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codo pegado al cuerpo con una toalla",
+        "Antebrazo paralelo al suelo"
+      ],
+      "errores": [
+        "Separar el codo",
+        "Girar el tronco"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "rot_int_hombro"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "ref_rot_int_shoulder",
+        "acc_fitball_pared",
+        "acc_aro_press"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_biceps",
+      "nombre": "Bíceps con banda de pie",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "10 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "dobla los codos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "estíralos controlando"
+        }
+      ],
+      "enfoque": [
+        "bíceps",
+        "braquial"
+      ],
+      "tags": [
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda pisada con los pies",
+        "Codos quietos junto al cuerpo"
+      ],
+      "errores": [
+        "Balancear el tronco",
+        "Adelantar los codos"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_codo"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "cad_standing_biceps",
+        "acc_fitball_pared",
+        "ref_biceps_seated"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_triceps",
+      "nombre": "Tríceps por encima de la cabeza con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "10 por brazo",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira el codo hacia el techo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "tríceps"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "overhead",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La mano de abajo sujeta la banda en la espalda",
+        "Codo cerca de la cabeza"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Abrir el codo"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_codo"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_fitball_pared",
+        "acc_banda_press_pecho",
+        "cad_boxing"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_press_pecho",
+      "nombre": "Press de pecho con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "10 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja los brazos al frente"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "pectoral mayor",
+        "serrato anterior",
+        "tríceps"
+      ],
+      "tags": [
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda por detrás de la espalda",
+        "Las escápulas acompañan al final"
+      ],
+      "errores": [
+        "Encoger los hombros",
+        "Hundir el pecho"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "add_hombro_h",
+        "ext_codo",
+        "protr_escapula"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_fitball_pared",
+        "acc_aro_press",
+        "cad_boxing"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_jalon",
+      "nombre": "Jalón al pecho con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "10 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "baja los codos abriendo la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "sube controlando"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "trapecio inferior",
+        "romboides"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda sujeta por encima de la cabeza",
+        "Escápulas abajo antes que los codos"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Adelantar la cabeza"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "add_hombro",
+        "depr_escapula",
+        "flex_codo"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "ref_supine_arms_adduction",
+        "acc_banda_remo",
+        "cad_seated_rowing"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_ext_cadera_pie",
+      "nombre": "Extensión de cadera de pie con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie_unipodal",
+      "dosis": "10 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva la pierna atrás"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "ext_banda_apoyo",
+          "descripcion": "Las dos manos en la pared",
+          "elimina_tags": [
+            "monopodal_carga"
+          ]
+        }
+      ],
+      "claves": [
+        "Banda en el tobillo anclada delante",
+        "Mano en la pared"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Inclinar el tronco"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_rulo_puente",
+        "acc_pica_bisagra"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_sentadilla",
+      "nombre": "Sentadilla con banda en las rodillas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja abriendo las rodillas contra la banda"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "glúteo medio"
+      ],
+      "tags": [
+        "cadena_cerrada_mmii",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "sentadilla_banda_corta",
+          "descripcion": "Bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Rodillas sobre el segundo dedo",
+        "Peso repartido en todo el pie"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Despegar los talones"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "abd_cadera"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_lunge_static",
+        "mat_squat",
+        "chair_lateral_lunge"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_aperturas_supino",
+      "nombre": "Aperturas de brazos en supino con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "abre los brazos estirando la banda"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "romboides",
+        "trapecio medio",
+        "deltoides posterior"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos al techo",
+        "Escápulas antes que manos"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Doblar los codos"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "abd_hombro_h",
+        "retr_escapula"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "acc_rulo_escapulas",
+        "acc_banda_extension_toracica",
+        "acc_banda_pull_apart"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_isquios",
+      "nombre": "Estiramiento de isquiotibiales en supino con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "supino",
+      "dosis": "3 × 20 s por pierna",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "acerca la pierna"
+        },
+        {
+          "fase": "exhala",
+          "accion": "suelta tensión"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales (alargamiento)"
+      ],
+      "tags": [
+        "supino",
+        "asimetrico",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda en el arco del pie",
+        "Sacro apoyado y la otra pierna larga"
+      ],
+      "errores": [
+        "Despegar el sacro",
+        "Tirar con los hombros"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_cadera"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_piriformis_stretch",
+        "acc_rulo_psoas",
+        "acc_banda_cintilla"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_aductores",
+      "nombre": "Estiramiento de aductores en supino con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "supino",
+      "dosis": "3 × 20 s por pierna",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "abre la pierna hacia el lado"
+        },
+        {
+          "fase": "exhala",
+          "accion": "suelta tensión"
+        }
+      ],
+      "enfoque": [
+        "aductores (alargamiento)"
+      ],
+      "tags": [
+        "supino",
+        "asimetrico",
+        "palanca_larga_piernas"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La pelvis no rueda hacia el lado",
+        "La banda sostiene el peso de la pierna"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Forzar el rango"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "abd_cadera"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_piriformis_stretch",
+        "acc_banda_isquios",
+        "acc_banda_cintilla"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_cintilla",
+      "nombre": "Estiramiento de la cintilla iliotibial en supino con banda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "supino",
+      "dosis": "3 × 20 s por pierna",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "cruza la pierna hacia el lado contrario"
+        },
+        {
+          "fase": "exhala",
+          "accion": "suelta tensión"
+        }
+      ],
+      "enfoque": [
+        "cintilla iliotibial",
+        "tensor de la fascia lata y glúteo medio (alargamiento)"
+      ],
+      "tags": [
+        "supino",
+        "asimetrico",
+        "aduccion_cadera"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Hombros apoyados",
+        "Cruza solo hasta que la pelvis empiece a rodar"
+      ],
+      "errores": [
+        "Despegar el hombro",
+        "Forzar el cruce"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "add_cadera",
+        "flex_cadera"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_piriformis_stretch",
+        "acc_banda_isquios",
+        "acc_rulo_psoas"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_aro_aduccion_sentado",
+      "nombre": "Aducción sentado con aro entre las rodillas",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "10 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "aprieta el aro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "suelta sin perderlo"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "suelo pélvico",
+        "transverso"
+      ],
+      "tags": [
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Sentado sobre los isquiones",
+        "Crece mientras aprietas"
+      ],
+      "errores": [
+        "Redondear la espalda",
+        "Bloquear la respiración"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "add_cadera"
+      ],
+      "fisica": "aro",
+      "sustitutos": [
+        "mat_inner_thigh",
+        "acc_puente_aro",
+        "acc_aro_aduccion_lateral"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_aro_sobre_cabeza",
+      "nombre": "Presión del aro por encima de la cabeza",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "sentado",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "aprieta el aro"
+        },
+        {
+          "fase": "inhala",
+          "accion": "suelta"
+        }
+      ],
+      "enfoque": [
+        "pectoral mayor",
+        "serrato anterior",
+        "trapecio inferior"
+      ],
+      "tags": [
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos arriba con el aro delante de la frente",
+        "Escápulas abajo"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Encoger los hombros"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "add_hombro_h"
+      ],
+      "fisica": "aro",
+      "sustitutos": [
+        "acc_banda_press_pecho",
+        "acc_rulo_aperturas",
+        "acc_aro_press"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_pase",
+      "nombre": "Pase del balón de manos a pies",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube brazos y piernas y pasa el balón"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja los dos"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "aductores"
+      ],
+      "tags": [
+        "supino",
+        "flexion_espinal_cargada",
+        "cabeza_elevada",
+        "palanca_larga_piernas",
+        "presion_intraabdominal_alta",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Las piernas solo bajan hasta donde la lumbar aguanta",
+        "El balón pasa en el punto alto"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Lanzar el balón"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_tronco",
+        "flex_cadera",
+        "flex_hombro",
+        "add_cadera"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_aro_uve_prep",
+        "mat_crab",
+        "mat_double_leg_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_dead_bug",
+      "nombre": "Dead bug sujetando el balón",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "alarga brazo y pierna contrarios sin soltar el balón"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Balón entre manos y rodillas presionando",
+        "La lumbar no se mueve"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Soltar la presión"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_cadera",
+        "flex_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "acc_banda_dead_bug",
+        "acc_rulo_toe_taps",
+        "mat_toe_taps"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_fitball_puente_unipodal",
+      "nombre": "Puente a una pierna con el pie en el balón",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "6 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube la pelvis"
+        },
+        {
+          "fase": "inhala",
+          "accion": "mantén"
+        },
+        {
+          "fase": "exhala",
+          "accion": "baja"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "glúteo medio"
+      ],
+      "tags": [
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Talón sobre el balón y la otra pierna al techo",
+        "Pelvis nivelada"
+      ],
+      "errores": [
+        "Dejar caer la pelvis",
+        "Mover el balón"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "fitball",
+      "sustitutos": [
+        "fund_puente_unipodal",
+        "mat_shoulder_bridge_kick",
+        "mat_bridge_march"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_pica_rotacion",
+      "nombre": "Rotación sentado con pica en los hombros",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "sentado",
+      "dosis": "5 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "gira el tronco"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "multífidos"
+      ],
+      "tags": [
+        "rotacion_espinal",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pica sobre los hombros con las manos abiertas",
+        "Crece antes de girar"
+      ],
+      "errores": [
+        "Girar la pelvis",
+        "Inclinar la pica"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "rot_tronco"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "ref_spine_twist_seated",
+        "chair_seated_rotation",
+        "acc_fitball_rotacion"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_pica_inclinacion",
+      "nombre": "Inclinación lateral de pie con pica",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "de_pie",
+      "dosis": "4 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "inclina con la pica arriba"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "cuadrado lumbar",
+        "dorsal ancho"
+      ],
+      "tags": [
+        "inclinacion_lateral",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pica arriba con los brazos largos",
+        "La pelvis no se desplaza"
+      ],
+      "errores": [
+        "Girar el pecho",
+        "Arquear la espalda"
+      ],
+      "fuente": "Manual de Pilates suelo con material (FEDA, 2008)",
+      "movimientos": [
+        "incl_tronco"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "ref_mermaid",
+        "chair_mermaid",
+        "mat_mermaid"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_pica_bisagra",
+      "nombre": "Bisagra de cadera con pica en la espalda",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "lleva la cadera atrás inclinando el tronco"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales",
+        "glúteo mayor",
+        "extensores"
+      ],
+      "tags": [
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "La pica toca cabeza, espalda alta y sacro",
+        "Rodillas suaves"
+      ],
+      "errores": [
+        "Perder un punto de contacto",
+        "Doblar las rodillas en vez de la cadera"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "flex_cadera",
+        "ext_cadera",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_rulo_puente",
+        "mat_squat"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_cuadriceps",
+      "nombre": "Automasaje de cuádriceps con rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "prono",
+      "dosis": "30-60 s",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "respira lento"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda despacio"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps (liberación miofascial)"
+      ],
+      "tags": [
+        "prono",
+        "apoyo_manos_carga_parcial"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo bajo los muslos y antebrazos apoyados",
+        "De la cadera hasta encima de la rodilla, nunca sobre ella"
+      ],
+      "errores": [
+        "Hundir la lumbar",
+        "Rodar sobre la rótula"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "estab_lumbar"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_isquios",
+        "acc_rulo_gemelos",
+        "acc_rulo_gluteo"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_isquios",
+      "nombre": "Automasaje de isquiotibiales con rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "30-60 s por pierna",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "respira lento"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda despacio"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales (liberación miofascial)"
+      ],
+      "tags": [
+        "apoyo_manos_carga_parcial",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Una rodilla doblada y la otra pierna estirada sobre el rulo",
+        "Para 3 s en los puntos tensos"
+      ],
+      "errores": [
+        "Encoger los hombros",
+        "Rodar sobre la rodilla"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "estab_pelvis"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_gemelos",
+        "acc_rulo_gluteo",
+        "acc_fitball_equilibrio"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_gemelos",
+      "nombre": "Automasaje de gemelos con rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "30-60 s por pierna",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "respira lento"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda despacio"
+        }
+      ],
+      "enfoque": [
+        "gemelos y sóleo (liberación miofascial)"
+      ],
+      "tags": [
+        "apoyo_manos_carga_parcial",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo bajo la pantorrilla de la pierna estirada",
+        "Rueda entre la rodilla y el tobillo"
+      ],
+      "errores": [
+        "Encoger los hombros",
+        "Rodar sobre el tendón de Aquiles"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "estab_pelvis"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_isquios",
+        "acc_rulo_gluteo",
+        "acc_fitball_equilibrio"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_cintilla",
+      "nombre": "Automasaje de la cintilla iliotibial con rulo",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "decubito_lateral",
+      "dosis": "30-60 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "respira lento"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda despacio"
+        }
+      ],
+      "enfoque": [
+        "cintilla iliotibial y vasto lateral (liberación miofascial)"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "apoyo_manos_carga_parcial",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Empieza debajo del hueso de la cadera y para antes de la rodilla",
+        "Manos y el otro pie dosifican la presión"
+      ],
+      "errores": [
+        "Rodar sobre el trocánter",
+        "Aguantar el dolor"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "estab_lateral"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_aductores",
+        "acc_rulo_isquios",
+        "acc_rulo_gemelos"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_aductores",
+      "nombre": "Automasaje de aductores con rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "decubito_lateral",
+      "dosis": "30-60 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "respira lento"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda despacio"
+        }
+      ],
+      "enfoque": [
+        "aductores (liberación miofascial)"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo entre los muslos",
+        "Presión suave dejando que la gravedad trabaje"
+      ],
+      "errores": [
+        "Apretar los muslos",
+        "Presión excesiva"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "estab_lateral"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_fitball_equilibrio",
+        "mat_piriformis_stretch",
+        "acc_banda_isquios"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_gluteo",
+      "nombre": "Automasaje de glúteo con rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "sentado",
+      "dosis": "30-60 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "respira lento"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda despacio"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor y piramidal (liberación miofascial)"
+      ],
+      "tags": [
+        "apoyo_manos_carga_parcial",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Sentado sobre el rulo inclinado hacia un lado",
+        "Movimientos cortos"
+      ],
+      "errores": [
+        "Rodar sobre el sacro",
+        "Hundir los hombros"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "estab_pelvis"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_isquios",
+        "acc_rulo_gemelos",
+        "acc_fitball_equilibrio"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_dorsal",
+      "nombre": "Automasaje del dorsal ancho con rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "decubito_lateral",
+      "dosis": "30-60 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "respira lento"
+        },
+        {
+          "fase": "exhala",
+          "accion": "rueda despacio"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho (liberación miofascial)"
+      ],
+      "tags": [
+        "decubito_lateral",
+        "overhead",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Brazo de abajo estirado por encima de la cabeza",
+        "Rulo justo debajo de la axila"
+      ],
+      "errores": [
+        "Rodar sobre las costillas",
+        "Forzar el hombro"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "estab_lateral"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_aductores",
+        "acc_fitball_equilibrio",
+        "mat_piriformis_stretch"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_sacro",
+      "nombre": "Liberación del sacro sobre el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "supino",
+      "dosis": "4-6 respiraciones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "deja caer el peso"
+        },
+        {
+          "fase": "exhala",
+          "accion": "balanceo suave de lado a lado"
+        }
+      ],
+      "enfoque": [
+        "musculatura lumbar y glútea (relajación)"
+      ],
+      "tags": [
+        "supino",
+        "flexion_cadera_profunda",
+        "respiracion"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo bajo el sacro y rodillas abrazadas al pecho",
+        "El peso se deja caer sin forzar"
+      ],
+      "errores": [
+        "Tensar el cuello",
+        "Balanceo brusco"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "flex_cadera"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "mat_piriformis_stretch",
+        "acc_banda_isquios",
+        "acc_rulo_psoas"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_psoas",
+      "nombre": "Liberación de flexores de cadera sobre el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "supino",
+      "dosis": "3 × 20 s por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "abraza una rodilla"
+        },
+        {
+          "fase": "exhala",
+          "accion": "alarga la otra pierna"
+        }
+      ],
+      "enfoque": [
+        "psoas ilíaco (alargamiento)"
+      ],
+      "tags": [
+        "supino",
+        "asimetrico",
+        "flexion_cadera_profunda"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo bajo el sacro",
+        "La pierna larga cae hacia el suelo"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Tirar de la rodilla"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "flex_cadera",
+        "ext_cadera"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "sc_hip_flexor_stretch",
+        "mat_piriformis_stretch",
+        "acc_banda_isquios"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_pecho",
+      "nombre": "Apertura de pecho en prono sobre el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "5 × 5 s",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara"
+        },
+        {
+          "fase": "exhala",
+          "accion": "eleva los brazos en T unos centímetros"
+        }
+      ],
+      "enfoque": [
+        "trapecio medio e inferior",
+        "romboides",
+        "pectoral (alargamiento)"
+      ],
+      "tags": [
+        "prono",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo a lo largo bajo el esternón y puntas de los pies en el suelo",
+        "Abdomen activo"
+      ],
+      "errores": [
+        "Arquear la lumbar",
+        "Subir los hombros"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "abd_hombro_h",
+        "retr_escapula"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_banda_pull_apart",
+        "acc_banda_remo",
+        "ref_standing_row"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_iyt",
+      "nombre": "I, Y y T en supino sobre el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "5 por posición",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara"
+        },
+        {
+          "fase": "exhala",
+          "accion": "lleva los brazos a la I, la Y o la T"
+        }
+      ],
+      "enfoque": [
+        "trapecio inferior",
+        "serrato anterior",
+        "deltoides"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "control_neutro",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "iyt_sin_i",
+          "descripcion": "Solo la T",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Rulo a lo largo de la columna",
+        "Las costillas no se abren"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Perder el equilibrio"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "flex_hombro",
+        "abd_hombro",
+        "abd_hombro_h"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_rulo_aperturas",
+        "acc_banda_circulos",
+        "ref_supine_arms_adduction"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_aperturas",
+      "nombre": "Aperturas de brazos en supino sobre el rulo",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "abre los brazos"
+        },
+        {
+          "fase": "exhala",
+          "accion": "ciérralos al techo"
+        }
+      ],
+      "enfoque": [
+        "pectoral mayor",
+        "serrato anterior"
+      ],
+      "tags": [
+        "supino",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo a lo largo de la columna y codos suaves",
+        "Abrir solo hasta la altura del cuerpo"
+      ],
+      "errores": [
+        "Arquear la espalda",
+        "Bajar los brazos por debajo del rulo"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "add_hombro_h",
+        "abd_hombro_h"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_banda_press_pecho",
+        "acc_aro_press",
+        "acc_fitball_pared"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_plancha",
+      "nombre": "Plancha con las piernas sobre el rulo",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "3 × 15 s",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara"
+        },
+        {
+          "fase": "exhala",
+          "accion": "mantén la plancha respirando"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "serrato anterior",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "presion_intraabdominal_alta",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rulo bajo las espinillas",
+        "Manos bajo los hombros"
+      ],
+      "errores": [
+        "Hundir la lumbar",
+        "Hundirse entre las escápulas"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "estab_lumbar",
+        "protr_escapula"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "fund_hover",
+        "ref_knee_stretch_flat",
+        "fund_superman"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_rulo_pike",
+      "nombre": "Plank to pike con los pies sobre el rulo",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "plancha",
+      "dosis": "5 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube la pelvis rodando el rulo hacia las manos"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a plancha"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "recto abdominal",
+        "serrato anterior"
+      ],
+      "tags": [
+        "apoyo_manos_carga_alta",
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta",
+        "inversion",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Hombros encima de las manos",
+        "Piernas largas"
+      ],
+      "errores": [
+        "Echar los hombros atrás",
+        "Doblar las rodillas"
+      ],
+      "fuente": "Foam Roller Workbook (Karl Knopf)",
+      "movimientos": [
+        "flex_cadera",
+        "protr_escapula",
+        "estab_lumbar"
+      ],
+      "fisica": "rulo",
+      "sustitutos": [
+        "acc_fitball_knee_tuck",
+        "acc_fitball_rollout",
+        "acc_fitball_walkout"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_unipodal_bisagra",
+      "nombre": "Bisagra de cadera a una pierna",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie_unipodal",
+      "dosis": "6 por pierna",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "inclina el tronco llevando la pierna libre atrás"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales",
+        "glúteo mayor",
+        "glúteo medio"
+      ],
+      "tags": [
+        "monopodal_carga",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "bisagra_pared",
+          "descripcion": "Una mano en la pared",
+          "elimina_tags": [
+            "monopodal_carga"
+          ]
+        }
+      ],
+      "claves": [
+        "Tronco y pierna libre en una línea",
+        "Pelvis cuadrada hacia el suelo"
+      ],
+      "errores": [
+        "Abrir la cadera de la pierna libre",
+        "Redondear la espalda"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "flex_cadera",
+        "ext_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_shoulder_bridge_kick",
+        "mat_bridge_march",
+        "fund_puente_unipodal"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "mat_prone_y",
+      "nombre": "Y en prono (trapecio inferior)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara"
+        },
+        {
+          "fase": "exhala",
+          "accion": "eleva los brazos en Y unos centímetros"
+        }
+      ],
+      "enfoque": [
+        "trapecio inferior",
+        "serrato anterior"
+      ],
+      "tags": [
+        "prono",
+        "escapula_estabilidad",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Frente apoyada en una toalla",
+        "Pulgares hacia el techo y escápulas abajo"
+      ],
+      "errores": [
+        "Elevar el pecho",
+        "Encoger los hombros"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "flex_hombro",
+        "depr_escapula"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_y",
+        "acc_rulo_iyt",
+        "acc_aro_sobre_cabeza"
+      ],
+      "origen": "repertorio"
+    },
+    {
+      "id": "acc_banda_pallof",
+      "nombre": "Press Pallof con banda (antirrotación)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "core",
+      "posicion": "de_pie",
+      "dosis": "8 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira los brazos al frente sin dejar girar el tronco"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "oblicuos",
+        "transverso",
+        "glúteo medio"
+      ],
+      "tags": [
+        "asimetrico",
+        "control_neutro",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Banda anclada de lado a la altura del pecho",
+        "Pelvis y pecho miran al frente"
+      ],
+      "errores": [
+        "Dejarse girar por la banda",
+        "Arquear la lumbar"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "estab_lumbar",
+        "ext_codo"
+      ],
+      "fisica": "banda",
+      "sustitutos": [
+        "mat_toe_taps",
+        "acc_rulo_mesa",
+        "sc_toe_taps"
       ],
       "origen": "repertorio"
     }
@@ -25556,6 +30131,12 @@
             "monopodal_carga"
           ],
           "modificacion": "Con apoyo"
+        },
+        {
+          "tags": [
+            "impacto"
+          ],
+          "modificacion": "Saltos bajos y sin dolor; si molesta, empujar la plataforma sin despegar"
         }
       ],
       "limites": {
@@ -25665,9 +30246,10 @@
       "excluir": {
         "tags": [
           "flexion_cadera_profunda",
-          "aduccion_cadera"
+          "aduccion_cadera",
+          "impacto"
         ],
-        "motivo": "Riesgo de luxación con flexión de más de 90° y aducción (abordaje posterior)"
+        "motivo": "Riesgo de luxación con flexión de más de 90° y aducción (abordaje posterior); las actividades de impacto se desaconsejan para proteger el implante"
       },
       "precaucion": [
         {
@@ -25760,9 +30342,10 @@
       ],
       "excluir": {
         "tags": [
-          "flexion_rodilla_profunda_carga"
+          "flexion_rodilla_profunda_carga",
+          "impacto"
         ],
-        "motivo": "El estrés femoropatelar aumenta con la flexión bajo carga en cadena cerrada"
+        "motivo": "El estrés femoropatelar aumenta con la flexión bajo carga en cadena cerrada; cada aterrizaje multiplica la carga femoropatelar"
       },
       "precaucion": [
         {
@@ -25843,9 +30426,10 @@
       ],
       "excluir": {
         "tags": [
-          "flexion_rodilla_profunda_carga"
+          "flexion_rodilla_profunda_carga",
+          "impacto"
         ],
-        "motivo": "La flexión profunda con carga comprime el cuerno posterior"
+        "motivo": "La flexión profunda con carga comprime el cuerno posterior; el aterrizaje comprime el menisco en carga"
       },
       "precaucion": [
         {
@@ -25887,9 +30471,10 @@
       "excluir": {
         "tags": [
           "rodillas_apoyo",
-          "flexion_rodilla_profunda_carga"
+          "flexion_rodilla_profunda_carga",
+          "impacto"
         ],
-        "motivo": "Arrodillarse suele ser doloroso y la flexión profunda con carga no se recomienda"
+        "motivo": "Arrodillarse suele ser doloroso y la flexión profunda con carga no se recomienda; las actividades de impacto se desaconsejan para proteger el implante"
       },
       "precaucion": [
         {
@@ -25923,8 +30508,10 @@
         "Fallos o inestabilidad"
       ],
       "excluir": {
-        "tags": [],
-        "motivo": "Las restricciones dependen de la fase postquirúrgica"
+        "tags": [
+          "impacto"
+        ],
+        "motivo": "Las restricciones dependen de la fase postquirúrgica; los saltos solo al final de la readaptación y con criterios de vuelta al deporte"
       },
       "precaucion": [
         {
@@ -26006,8 +30593,10 @@
         "Dolor óseo a la palpación (descartar fractura)"
       ],
       "excluir": {
-        "tags": [],
-        "motivo": "Sin exclusiones en fase subaguda"
+        "tags": [
+          "impacto"
+        ],
+        "motivo": "Solo se excluyen los saltos: el aterrizaje exige al tobillo una estabilidad que aún no ha recuperado"
       },
       "precaucion": [
         {
@@ -26046,8 +30635,10 @@
         "Chasquido y pérdida de fuerza (posible rotura)"
       ],
       "excluir": {
-        "tags": [],
-        "motivo": "Sin exclusiones generales: se gestiona la carga"
+        "tags": [
+          "impacto"
+        ],
+        "motivo": "Solo se excluyen los saltos: el salto carga el tendón de forma explosiva (ciclo estiramiento-acortamiento)"
       },
       "precaucion": [
         {
@@ -26085,8 +30676,10 @@
         "Dolor nocturno o parestesias en el pie"
       ],
       "excluir": {
-        "tags": [],
-        "motivo": "Sin exclusiones generales"
+        "tags": [
+          "impacto"
+        ],
+        "motivo": "Solo se excluyen los saltos: cada aterrizaje tensa la fascia plantar"
       },
       "precaucion": [
         {
@@ -26171,9 +30764,10 @@
           "inversion",
           "flexion_espinal_cargada",
           "presion_intraabdominal_alta",
-          "rodar_columna"
+          "rodar_columna",
+          "impacto"
         ],
-        "motivo": "Compresión abdominal, riesgo de diástasis y cambios del centro de gravedad"
+        "motivo": "Compresión abdominal, riesgo de diástasis y cambios del centro de gravedad; el impacto carga el suelo pélvico, que ya soporta más peso y laxitud ligamentosa"
       },
       "precaucion": [
         {
@@ -26317,6 +30911,12 @@
             "monopodal_carga"
           ],
           "modificacion": "Con apoyo: riesgo de caída"
+        },
+        {
+          "tags": [
+            "impacto"
+          ],
+          "modificacion": "Saltos bajos y aterrizaje suave, solo sin fracturas vertebrales previas: el impacto progresivo es estímulo para el hueso"
         }
       ],
       "limites": {
@@ -26489,9 +31089,10 @@
           "flexion_espinal_cargada",
           "presion_intraabdominal_alta",
           "inversion",
-          "rodar_columna"
+          "rodar_columna",
+          "impacto"
         ],
-        "motivo": "Línea alba y suelo pélvico aún en recuperación"
+        "motivo": "Línea alba y suelo pélvico aún en recuperación; sin saltos hasta recuperar el suelo pélvico (referencia habitual: no antes de las 12 semanas y tras valoración)"
       },
       "precaucion": [
         {
@@ -26540,9 +31141,10 @@
       ],
       "excluir": {
         "tags": [
-          "presion_intraabdominal_alta"
+          "presion_intraabdominal_alta",
+          "impacto"
         ],
-        "motivo": "El aumento brusco de presión empuja el suelo pélvico hacia abajo"
+        "motivo": "El aumento brusco de presión empuja el suelo pélvico hacia abajo; el impacto aumenta de golpe la presión sobre el suelo pélvico y provoca escapes"
       },
       "precaucion": [
         {
@@ -26742,6 +31344,12 @@
             "flexion_rotacion"
           ],
           "modificacion": "Sin buscar el rango final"
+        },
+        {
+          "tags": [
+            "impacto"
+          ],
+          "modificacion": "Aterriza con las rodillas suaves, sin hiperextenderlas, y saltos bajos"
         }
       ],
       "limites": {

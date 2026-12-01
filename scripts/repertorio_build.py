@@ -15,7 +15,8 @@ import glob, json, os, re, sys
 RUTA = sys.argv[1]
 d = json.load(open(RUTA, encoding='utf-8'))
 FUENTE = {'C': 'Repertorio clásico (J. H. Pilates)', 'K': 'Repertorio contemporáneo', 'R': 'Fundamentos de readaptación', 'A': 'Pilates con accesorios',
-          'F': 'Manual de Pilates suelo con material (FEDA, 2008)'}
+          'F': 'Manual de Pilates suelo con material (FEDA, 2008)',
+          'W': 'Foam Roller Workbook (Karl Knopf)'}
 TAGS = set(d['vocabulario_tags'])
 COLORES = {c['id'] for c in d['muelles']['colores']}
 base = [e for e in d['ejercicios'] if e.get('origen') != 'repertorio']
