@@ -3,6 +3,8 @@ import { ChevronLeft, ChevronRight, Maximize, Minus, Pause, Play, Plus, RotateCc
 import { COLORES, EQUIPOS, exById } from '../data';
 import { cx } from '../components/ui';
 import { ensenarDe } from '../engine/ensenar';
+import { efectivo } from '../engine/rules';
+import { EscapeDirecto } from '../components/Escapes';
 import { AjusteClase, ajusteClase } from '../engine/comparar';
 import type { Global } from '../App';
 
@@ -166,6 +168,7 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
           {ex.claves?.length > 0 && <ul className="mt-6 space-y-2 text-lg text-slate-200">
             {ex.claves.slice(0, 3).map((c: string) => <li key={c} className="flex gap-3"><span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-cobalt-500" />{c}</li>)}
           </ul>}
+          <EscapeDirecto ex={{ ...ex, tags: efectivo(ex, it.variante).tags }} />
           {ex.errores?.length > 0 && <p className="mt-4 text-sm text-slate-400"><b className="text-slate-300">Vigila:</b> {ex.errores.slice(0, 2).join(' · ')}</p>}
         </section>
 

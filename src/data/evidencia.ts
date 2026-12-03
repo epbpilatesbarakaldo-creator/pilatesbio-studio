@@ -61,6 +61,12 @@ export const REFS: Record<string, Referencia> = {
   lucado2022: R('36453071', 'Lucado AM et al.', 2022, 'J Orthop Sports Phys Ther', 'Guía clínica (APTA)', 'Lateral elbow pain and muscle function impairments', '10.2519/jospt.2022.0302'),
   dickerson2017: R('27697824', 'Dickerson SM et al.', 2017, 'Clin Rehabil', 'Revisión sistemática y metaanálisis', 'The effectiveness of exercise therapy for temporomandibular dysfunction: a systematic review and meta-analysis', '10.1177/0269215516672275'),
   mazzocca2007: R('17251175', 'Mazzocca AD et al.', 2007, 'Am J Sports Med', 'Revisión', 'Evaluation and treatment of acromioclavicular joint injuries', '10.1177/0363546506298022'),
+  // Escapes de movimiento (flexibilidad relativa). Verificadas en Europe PMC el 03/12/2026.
+  vandillen2021: R('33369625', 'van Dillen LR et al.', 2021, 'JAMA Neurol', 'Ensayo clínico aleatorizado', 'Effect of Motor Skill Training in Functional Activities vs Strength and Flexibility Exercise on Function in People With Chronic Low Back Pain: A Randomized Clinical Trial', '10.1001/jamaneurol.2020.4821'),
+  scholtes2010: R('20627798', 'Scholtes SA et al.', 2010, 'Man Ther', 'Estudio experimental', 'The effect of within-session instruction on lumbopelvic motion during a lower limb movement in people with and people without low back pain', '10.1016/j.math.2010.05.003'),
+  vandillen2001: R('11508611', 'Van Dillen LR et al.', 2001, 'J Orthop Sports Phys Ther', 'Estudio clínico', 'Effect of active limb movements on symptoms in patients with low back pain', '10.2519/jospt.2001.31.8.402'),
+  li1996: R('8710963', 'Li Y et al.', 1996, 'Phys Ther', 'Estudio experimental', 'The effect of hamstring muscle stretching on standing posture and on lumbar and hip motions during forward bending', '10.1093/ptj/76.8.836'),
+  esola1996: R('9122766', 'Esola MA et al.', 1996, 'Spine (Phila Pa 1976)', 'Estudio clínico', 'Analysis of lumbar spine and hip motion during forward bending in subjects with and without a history of low back pain', '10.1097/00007632-199601010-00017'),
 };
 
 /** Referencias por patología (ids de pilatesbio-data.json) */

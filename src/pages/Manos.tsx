@@ -3,6 +3,7 @@ import { Hand, Info, Search } from 'lucide-react';
 import { EQUIPOS, EX, exById } from '../data';
 import { PUNTOS, CONTACTOS } from '../data/clase';
 import { Badge, Card, Titulo, cx } from '../components/ui';
+import { Escapes } from '../components/Escapes';
 import type { Global } from '../App';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -25,7 +26,7 @@ export default function Manos({ g, setG }: { g: Global; setG: (p: Partial<Global
 
   return (
     <div>
-      <Titulo icon={Hand} sub="Dónde y cómo colocar las manos en cada ejercicio, y cómo palpar paso a paso los 28 puntos óseos de referencia.">Guiar con las manos</Titulo>
+      <Titulo icon={Hand} sub="Qué se escapa en cada ejercicio, dónde colocar las manos y en qué orden corregir, y cómo palpar paso a paso los 28 puntos óseos de referencia.">Guiar con las manos</Titulo>
       <div className="mb-4 flex rounded-xl bg-slate-100 p-1 sm:w-fit">
         {[['ejercicio', 'Por ejercicio'], ['puntos', 'Puntos óseos (28)']].map(([k, l]) => <button key={k} onClick={() => { setTab(k as any); setQ(''); }} aria-pressed={tab === k} className={cx('min-h-[40px] flex-1 rounded-lg px-5 text-sm font-medium', tab === k ? 'bg-white shadow' : 'text-slate-600')}>{l}</button>)}
       </div>
@@ -48,7 +49,10 @@ export default function Manos({ g, setG }: { g: Global; setG: (p: Partial<Global
           <Card>
             <h2 className="font-display text-2xl font-bold">{ex.nombre}</h2>
             <div className="mt-1 flex flex-wrap gap-1.5"><Badge tono="azul">{EQUIPOS[ex.equipo]}</Badge></div>
-            <ol className="mt-4 space-y-3">{cont.map((c, i) => {
+            <h3 className="mb-2 mt-4 text-sm font-semibold">Qué se escapa</h3>
+            <Escapes ex={ex} onPunto={(id) => { setPunto(id); setTab('puntos'); }} />
+            <h3 className="mb-2 mt-5 text-sm font-semibold">Otros contactos</h3>
+            <ol className="space-y-3">{cont.map((c, i) => {
               const pt = PUNTOS.find((x) => x.id === c.punto)!;
               return (
                 <li key={i} className="grid grid-cols-[auto_minmax(0,1fr)] gap-3 rounded-xl bg-slate-50 p-3">
