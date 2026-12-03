@@ -22,9 +22,13 @@ export const TIPOS: TipoClase[] = [
 export const DIAS = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
 
 // ---------------- Sesión de valoración ----------------
+export interface LecturaTest { id: string; l: string; txt: string; impulsar: string[]; evitar: string[]; consejo: string }
 export interface TestValoracion {
   id: string; nombre: string; estructura: string; procedimiento: string; normal: string; alterado: string;
   impulsar: string[]; evitar: string[]; consejo: string;
+  /** Si el resultado está alterado, cómo leerlo (p. ej., corto frente a rígido) */
+  lecturas?: LecturaTest[];
+  refs?: string[];
 }
 export const TESTS: TestValoracion[] = [
   { id: 'resp', nombre: 'Respiración costal lateral', estructura: 'diafragma', procedimiento: 'En supino con rodillas flexionadas, manos en las costillas inferiores. Pide 3 respiraciones profundas.',
@@ -69,7 +73,37 @@ export const TESTS: TestValoracion[] = [
   { id: 'talon', nombre: 'Elevaciones de talón a una pierna', estructura: 'triceps_sural', procedimiento: 'De pie sobre una pierna, elevaciones de talón al ritmo de un metrónomo hasta la fatiga; compara lados.',
     normal: 'Número parecido entre lados y sin dolor en el tendón.', alterado: 'Diferencia clara entre lados o dolor en el Aquiles.',
     impulsar: ['carga_tobillo'], evitar: [], consejo: 'Footwork sobre metatarsos con carga progresiva.' },
+  // Pruebas de flexibilidad relativa: separan corto de rígido y localizan qué segmento cede
+  { id: 'rodilla_prono', nombre: 'Flexión de rodilla en prono: ¿corto o rígido?', estructura: 'recto_femoral',
+    procedimiento: 'En prono, dobla su rodilla despacio y mira la pelvis. Repite sujetando el sacro con la palma para que la pelvis no se mueva.',
+    normal: 'La rodilla pasa de 120° sin que la pelvis bascule ni la lumbar se arquee.', alterado: 'La pelvis bascula o la lumbar se arquea antes de terminar, o la rodilla se queda corta.',
+    impulsar: ['control_neutro'], evitar: [], consejo: 'Elige la lectura tras repetir con la pelvis sujeta.', refs: ['vandillen2001'],
+    lecturas: [
+      { id: 'rigido', l: 'Rígido, no corto', txt: 'Con la pelvis sujeta, la rodilla llega lejos: el músculo tiene longitud, pero arrastra la pelvis antes de que la frene el abdomen.', impulsar: ['control_neutro'], evitar: [], consejo: 'Estirar más no lo arregla: flexiones de rodilla en prono con el pubis pesado y rango corto.' },
+      { id: 'corto', l: 'Corto', txt: 'Con la pelvis sujeta, la rodilla se queda corta: falta longitud.', impulsar: ['control_neutro', 'rodillas_apoyo'], evitar: [], consejo: 'Alarga el recto femoral con la pelvis fijada (thigh stretch, psoas arrodillado con retroversión) y añade el control en prono.' },
+      { id: 'ambos', l: 'Corto y rígido', txt: 'La pelvis se va pronto y, sujetándola, la rodilla tampoco llega.', impulsar: ['control_neutro', 'rodillas_apoyo'], evitar: [], consejo: 'Primero el control con rango corto; después, alargar con la pelvis fijada.' },
+    ] },
+  { id: 'bisagra', nombre: 'Bisagra de cadera con pica', estructura: 'columna_lumbar',
+    procedimiento: 'De pie, una pica a lo largo de la espalda tocando cabeza, zona dorsal y sacro. Pide inclinar el tronco llevando la cadera atrás con las rodillas suaves.',
+    normal: 'Mantiene los tres contactos hasta inclinar el tronco unos 45° o más.', alterado: 'Pierde el contacto del sacro o de la zona dorsal antes de inclinarse, o aparece dolor.',
+    impulsar: ['control_neutro'], evitar: [], consejo: 'Elige qué contacto se pierde.', refs: ['esola1996', 'li1996'],
+    lecturas: [
+      { id: 'lumbar', l: 'Se despega la lumbar', txt: 'La lumbar flexiona antes de que la cadera termine: la cadera es el segmento rígido y la lumbar el que cede.', impulsar: ['control_neutro', 'cadena_cerrada_mmii'], evitar: [], consejo: 'Bisagra con pica en cada clase y flexión de cadera con columna neutra (rocking en cuadrupedia).' },
+      { id: 'dorsal', l: 'Se despega la zona dorsal', txt: 'La cabeza o la zona dorsal se adelantan: cede la columna torácica.', impulsar: ['extension_espinal', 'escapula_estabilidad'], evitar: [], consejo: 'Extensión torácica y escápulas abajo durante la bisagra.' },
+    ] },
+  { id: 'slr_neural', nombre: 'Pierna recta con el tobillo: ¿músculo o nervio?', estructura: 'isquiosurales',
+    procedimiento: 'Eleva su pierna recta hasta que note tensión. Sin mover la cadera, lleva el pie hacia flexión dorsal y luego relájalo.',
+    normal: 'La sensación no cambia al mover el tobillo: la tensión es muscular.', alterado: 'La sensación aumenta con el pie flexionado y baja al relajarlo: hay un componente neural.',
+    impulsar: [], evitar: ['palanca_larga_piernas'], consejo: 'No estires los isquios en tensión máxima ni con rebotes; palancas de piernas con rodillas flexionadas. Si hay hormigueo, adormecimiento o pérdida de fuerza, deriva.' },
+  { id: 'asistencia_escapular', nombre: 'Test de asistencia escapular', estructura: 'serrato',
+    procedimiento: 'De pie, pide elevar el brazo por delante hasta donde moleste o llegue. Repite ayudando a la escápula: una mano empuja el ángulo inferior hacia fuera y arriba y la otra estabiliza su borde superior.',
+    normal: 'No hay diferencia: sin dolor en ninguno de los dos intentos.', alterado: 'Con tu ayuda duele menos o sube más: la escápula forma parte del problema.',
+    impulsar: ['escapula_estabilidad'], evitar: ['overhead'], consejo: 'Serrato y trapecio inferior (rotación superior de la escápula) antes de cargar por encima de la cabeza; brazos arriba solo sin dolor.', refs: ['kibler2013'] },
 ];
+
+/** Gravedad de un resultado para comparar valoraciones (re-test) */
+export const GRAVEDAD: Record<string, number> = { normal: 0, alterado: 1, dolor: 2 };
+export const DIAS_RETEST = 28;
 
 // ---------------- Palpación ----------------
 export interface PuntoOseo { id: string; nombre: string; region: string; pasos: string[]; uso: string }
