@@ -1,16 +1,17 @@
 import { EX, PATS, exById } from '../src/data';
-import { fases, contraindicaciones, escalera, equivalencias, planos } from '../src/engine/fichas';
+import { fases, contraindicaciones, planos } from '../src/engine/fichas';
+import { escaleraDe, equivalentes as equivalencias } from '../src/engine/escaleras';
 import { generar } from '../src/engine/session';
 import { responder } from '../src/engine/tutor';
 for (const id of ['mat_roll_up', 'ref_footwork', 'chair_going_up_front', 'cad_leg_springs', 'mat_side_kick', 'ref_pulling_straps']) {
   const ex = exById(id);
-  const c = contraindicaciones(ex), e = escalera(ex);
+  const c = contraindicaciones(ex), e = escaleraDe(ex);
   console.log(`\n## ${ex.nombre}`);
   console.log(' fases:', fases(ex).map((f) => f.tipo[0] + ':' + f.accion.slice(0, 30)).join(' | '));
   console.log(' planos:', planos(ex).map((p) => p.n + '/' + p.plano).join(', '));
   console.log(' excl:', c.excl.map((x) => x.p.nombre).join(', '));
   console.log(' sust:', c.sust.map((x) => x.p.nombre + '→' + x.por).join(', '));
-  console.log(' prog:', e.progresiones.map((x) => x.nombre).join(', '), '| regr:', e.regresiones.map((x) => x.nombre).join(', '));
+  console.log(' escalera:', e.peldanos.map((x, i) => (i === e.base ? '*' : '') + x.nombre.slice(0, 28)).join(' → '));
   console.log(' equiv:', equivalencias(ex).map((x) => x.eq + ':' + x.o.nombre).join(', '));
 }
 let vacias = 0;

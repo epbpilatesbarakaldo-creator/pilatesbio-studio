@@ -87,35 +87,6 @@ export function contraindicaciones(ex: any) {
   return { excl, sust, prec };
 }
 
-export function escalera(ex: any) {
-  const regresiones = [
-    ...(ex.variantes || []).filter((v: any) => (v.elimina_tags || []).length).map((v: any) => ({ id: ex.id, nombre: v.descripcion, variante: true, nivel: ex.nivel })),
-    ...(ex.sustitutos || []).map((id: string) => exById(id)).filter(Boolean).map((o: any) => ({ id: o.id, nombre: o.nombre, variante: false, nivel: o.nivel })),
-  ];
-  const enRegresion = new Set(regresiones.map((r: any) => r.id));
-  const progresiones = EX.filter((o) => o.id !== ex.id && !enRegresion.has(o.id) && (o.sustitutos || []).includes(ex.id) && o.nivel >= ex.nivel)
-    .sort((a, b) => a.nivel - b.nivel).slice(0, 4).map((o) => ({ id: o.id, nombre: o.nombre, variante: false, nivel: o.nivel }));
-  return { regresiones, progresiones };
-}
-
-const norm = (s: string) => s.toLowerCase();
-export function equivalencias(ex: any) {
-  const out: { eq: string; o: any; score: number }[] = [];
-  for (const eq of Object.keys(EQUIPOS)) {
-    if (eq === ex.equipo) continue;
-    let best: any = null, bs = 0;
-    for (const o of EX.filter((x) => x.equipo === eq && Math.abs(x.nivel - ex.nivel) <= 1
-      && (x.movimientos || []).includes((ex.movimientos || [])[0]) && (ex.movimientos || []).includes((x.movimientos || [])[0]))) {
-      const s = 2 * (o.bloque === ex.bloque ? 1 : 0)
-        + 1.5 * (o.movimientos || []).filter((m: string) => (ex.movimientos || []).includes(m) && !m.startsWith('estab')).length
-        + 1 * o.enfoque.filter((f: string) => ex.enfoque.map(norm).includes(norm(f))).length
-        + 0.5 * (o.posicion === ex.posicion ? 1 : 0) - 0.5 * Math.abs(o.nivel - ex.nivel)
-        + 2 * ['cadena_cerrada_mmii', 'monopodal_carga', 'apoyo_manos_carga_alta', 'prono', 'decubito_lateral'].filter((t) => o.tags.includes(t) && ex.tags.includes(t)).length;
-      if (s > bs) { bs = s; best = o; }
-    }
-    if (best && bs >= 3) out.push({ eq, o: best, score: bs });
-  }
-  return out.sort((a, b) => b.score - a.score);
-}
+// Escaleras de progresión y equivalencias entre aparatos: ver engine/escaleras.ts
 
 export const etiquetasRiesgo = (ex: any) => ex.tags.filter((t: string) => TAGS[t]).map((t: string) => TAGS[t]);

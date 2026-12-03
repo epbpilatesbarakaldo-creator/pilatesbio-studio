@@ -1,7 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import { Activity, ArrowDown, ArrowUp, Microscope, Search, GraduationCap, Target, SlidersHorizontal, Calculator, PlayCircle, Youtube, Link2 } from 'lucide-react';
-import { BLOQUES, COLORES, EQUIPOS, EX, NIVELES, exById } from '../data';
-import { fases, planos, contraindicaciones, escalera, equivalencias, FISICA } from '../engine/fichas';
+import { BLOQUES, COLORES, EQUIPOS, EX, NIVELES, PATS, exById } from '../data';
+import { fases, planos, contraindicaciones, FISICA } from '../engine/fichas';
+import { aptoPeldano, equivalentes, escaleraDe } from '../engine/escaleras';
+import { FASES } from '../engine/escapes';
 import { Badge, Card, Titulo, cx } from '../components/ui';
 import { cadenasDe } from '../data/cadenas';
 import { ensenarDe, fundamentosDe, fundById } from '../engine/ensenar';
@@ -24,8 +26,9 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
   const ex = exById(g.exFicha) || EX[0];
   const lista = EX.filter((e) => (eq === 'todos' || e.equipo === eq) && (!q || norm(e.nombre + ' ' + e.enfoque.join(' ')).includes(norm(q))));
   const ci = useMemo(() => contraindicaciones(ex), [ex]);
-  const esc = useMemo(() => escalera(ex), [ex]);
-  const eqv = useMemo(() => equivalencias(ex), [ex]);
+  const esc = useMemo(() => escaleraDe(ex), [ex]);
+  const eqv = useMemo(() => equivalentes(ex), [ex]);
+  const pats = PATS.filter((p) => g.pats.includes(p.id));
   const abrir = (id: string) => { setG({ exFicha: id }); setTimeout(() => { if (window.innerWidth < 1024) document.getElementById('ficha')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50); };
   const hex = (c: string) => COLORES.find((x) => x.id === c)?.hex;
 
@@ -154,18 +157,40 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
             </div>
           )}
           {tab === 7 && (
-            <div className="space-y-2">
-              {esc.progresiones.slice().reverse().map((x) => <button key={x.id} onClick={() => abrir(x.id)} className="flex min-h-[44px] w-full items-center gap-2 rounded-xl border border-slate-200 px-3 text-left text-sm hover:border-cobalt-500"><ArrowUp className="h-4 w-4 text-emerald-600" />{x.nombre}<span className="ml-auto text-xs text-slate-500">{NIVELES[x.nivel]}</span></button>)}
-              <div className="rounded-xl bg-slate-900 px-3 py-2.5 text-sm font-semibold text-white">{ex.nombre}</div>
-              {esc.regresiones.map((x, i) => <button key={x.id + i} onClick={() => !x.variante && abrir(x.id)} className="flex min-h-[44px] w-full items-center gap-2 rounded-xl border border-slate-200 px-3 text-left text-sm hover:border-cobalt-500"><ArrowDown className="h-4 w-4 text-amber-600" />{x.variante ? `Variante: ${x.nombre}` : x.nombre}<span className="ml-auto text-xs text-slate-500">{NIVELES[x.nivel]}</span></button>)}
-              <p className="text-xs text-slate-500">Arriba, progresiones (ejercicios para los que este es la alternativa segura). Abajo, regresiones con menos factores de riesgo.</p>
+            <div>
+              <p className="mb-3 text-sm text-slate-600">De más difícil (arriba) a más fácil (abajo), sin cambiar la dirección del movimiento de la columna. Antes de cambiar de ejercicio, prueba los ajustes del mismo ejercicio.{pats.length ? ` Marcado según: ${pats.map((p) => p.nombre.split(' y ')[0]).join(', ')}.` : ''}</p>
+              <ol className="space-y-1.5">
+                {esc.peldanos.map((pl, i) => ({ pl, i })).reverse().map(({ pl, i }) => {
+                  const apto = aptoPeldano(pl, pats);
+                  const esBase = pl.tipo === 'base';
+                  const otro = pl.tipo === 'ejercicio';
+                  return (
+                    <li key={pl.tipo + pl.id + (pl.variante || '') + i}>
+                      <button onClick={() => otro && abrir(pl.id)} disabled={!otro} className={cx('flex min-h-[48px] w-full items-center gap-3 rounded-xl px-3 py-2 text-left text-sm',
+                        esBase ? 'bg-slate-900 text-white' : 'border border-slate-200', otro && 'hover:border-cobalt-500', !apto && 'opacity-60')}>
+                        <span className={cx('grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-bold', esBase ? 'bg-white text-slate-900' : i > esc.base ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800')}>{i + 1}</span>
+                        <span className="min-w-0 flex-1">
+                          <span className="block font-medium">{pl.tipo === 'variante' ? `Variante: ${pl.nombre}` : pl.tipo === 'ajuste' ? pl.nombre : pl.nombre}</span>
+                          <span className={cx('block text-xs', esBase ? 'text-slate-300' : 'text-slate-500')}>
+                            {pl.tipo === 'ajuste' ? `Ajuste de ${pl.fase ? FASES[pl.fase].toLowerCase() : 'variable'}: ${pl.cambia.toLowerCase()}` : pl.cambia}
+                            {pl.tipo === 'ejercicio' && ` · ${NIVELES[pl.nivel]}`}</span>
+                        </span>
+                        {!apto && <Badge tono="rojo">No apto</Badge>}
+                        {otro && pl.equipo !== ex.equipo && <Badge>{EQUIPOS[pl.equipo]}</Badge>}
+                        {i > esc.base ? <ArrowUp className="h-4 w-4 shrink-0 text-emerald-600" /> : i < esc.base ? <ArrowDown className="h-4 w-4 shrink-0 text-amber-600" /> : null}
+                      </button>
+                    </li>
+                  );
+                })}
+              </ol>
+              <p className="mt-2 text-xs text-slate-500">Verde: progresiones (conservan toda la carga del ejercicio y añaden más). Ámbar: regresiones (menos carga o menos nivel). Los ajustes salen de la pestaña Modificar.</p>
             </div>
           )}
           {tab === 8 && (
             eqv.length ? <ul className="space-y-2">{eqv.map(({ eq: e2, o }) => (
-              <li key={e2}><button onClick={() => abrir(o.id)} className="flex min-h-[52px] w-full items-center justify-between gap-2 rounded-xl border border-slate-200 px-3 text-left hover:border-cobalt-500">
+              <li key={o.id}><button onClick={() => abrir(o.id)} className="flex min-h-[52px] w-full items-center justify-between gap-2 rounded-xl border border-slate-200 px-3 text-left hover:border-cobalt-500">
                 <span><span className="block text-xs text-slate-500">{EQUIPOS[e2]}</span><span className="text-sm font-medium">{o.nombre}</span></span><Badge>{NIVELES[o.nivel]}</Badge></button></li>
-            ))}</ul> : <p className="text-sm text-slate-500">No hay un equivalente claro en otros aparatos.</p>
+            ))}<li className="pt-1 text-xs text-slate-500">Mismo patrón de columna, mismo gesto principal y misma familia de posición; hasta dos por aparato, para cuando uno está ocupado.</li></ul> : <p className="text-sm text-slate-500">No hay un equivalente claro en otros aparatos.</p>
           )}
         </Card>
       </div>
