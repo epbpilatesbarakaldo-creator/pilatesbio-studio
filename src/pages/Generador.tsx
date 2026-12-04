@@ -43,7 +43,7 @@ function Tarjeta({ r, n, cfg, sesion, onCambiar, onFicha, onAB }: { r: Resuelto;
           <h3 className="font-display text-lg font-semibold leading-tight">{r.nombre}</h3>
           <div className="mt-1.5 flex flex-wrap gap-1.5">
             <Badge tono="azul">{EQUIPOS[b.equipo]}</Badge><Badge>{NIVELES[b.nivel]}</Badge><Badge>{BLOQUES[b.bloque]}</Badge>
-            {b.fuente && <Badge tono="verde"><BookOpen className="h-3 w-3" />Manual del estudio</Badge>}
+            {/EPB/.test(b.fuente || '') && <Badge tono="verde"><BookOpen className="h-3 w-3" />Manual del estudio</Badge>}
             {r.sustituidoDe && <Badge tono="azul"><Repeat className="h-3 w-3" />Sustituye a {r.sustituidoDe}</Badge>}
             {!r.sustituidoDe && !r.precauciones.length && cfg.pats.length > 0 && <Badge tono="verde"><ShieldCheck className="h-3 w-3" />Seguro</Badge>}
           </div>

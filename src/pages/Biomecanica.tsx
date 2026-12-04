@@ -60,7 +60,7 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
           <div className="mt-2 flex flex-wrap gap-1.5">
             <Badge tono="azul">{EQUIPOS[ex.equipo]}</Badge><Badge>{NIVELES[ex.nivel]}</Badge><Badge>{BLOQUES[ex.bloque]}</Badge><Badge>{POS[ex.posicion] || ex.posicion}</Badge>
             {ex.muelles && ex.muelles.map((m: any, i: number) => <Badge key={i}><span className="h-2.5 w-2.5 rounded-full" style={{ background: hex(m.color) }} />{m.n} {m.color}</Badge>)}
-            {ex.fuente && <Badge tono={ex.fuente.startsWith('Manual') ? 'verde' : 'gris'}>{ex.fuente.startsWith('Manual') ? 'Manual del estudio' : ex.fuente}</Badge>}
+            {ex.fuente && <Badge tono={/EPB/.test(ex.fuente) ? 'verde' : 'gris'}>{/EPB/.test(ex.fuente) ? 'Manual del estudio' : ex.fuente}</Badge>}
           </div>
           <p className="mt-2 text-sm text-slate-600"><b>Dosis:</b> {ex.dosis} · <b>Enfoque:</b> {ex.enfoque.join(', ')}</p>
           <div className="mt-2 flex flex-wrap items-center gap-2">
