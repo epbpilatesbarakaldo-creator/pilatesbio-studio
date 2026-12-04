@@ -6,3 +6,14 @@ La app lo llama al abrirse en estudiopilatesbarakaldo.es. Cada 5 minutos como mu
 
 Forzar la comprobación: `https://estudiopilatesbarakaldo.es/_deploy/actualizar.php?ya`
 Registro: `pilatesbio-actualizar.log` en la raíz de la suscripción.
+
+## Acceso con contraseña (despliegue/acceso)
+
+`scripts/publicar.sh` empaqueta la rama `deploy` así: la app va dentro de `app.php` (responde 403 si se pide directamente), `index.php` comprueba el acceso y `index.html` solo redirige a `index.php` (el actualizador exige que exista).
+
+- Contraseña compartida para los monitores que cambia sola cada 15 días; al cambiar, todas las sesiones caducan.
+- Panel de administración: `https://estudiopilatesbarakaldo.es/app-pilates/index.php?admin` (contraseña actual, la siguiente para enviarla antes del cambio, «Renovar ahora», aviso por email y cambio de contraseña de administrador).
+- Alta inicial, una sola vez: se pide un código de alta que no está en el repositorio (solo su SHA-256 en `index.php`).
+- Configuración guardada fuera de la web: `private/pilatesbio-acceso.json` (o la raíz de la suscripción). Si no se puede escribir en ninguna de las dos, la app no se abre.
+- 8 intentos fallidos por IP en 15 minutos bloquean el acceso durante ese tiempo.
+- Si alguna vez se pierde la contraseña de administrador: borra `pilatesbio-acceso.json` desde el gestor de archivos de Plesk y vuelve a hacer el alta con el código.
