@@ -9,13 +9,16 @@ import { ordenar } from '../engine/session';
 import { resolver } from '../engine/rules';
 import { Badge, Card, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
+import { PRACTICA_FRASES, REFS_PRACTICA } from '../data/sahrmann';
+import { CasoClaseEscapes } from '../components/Sahrmann';
+import { Evidencia } from '../components/Evidencia';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 function Test({ id, preguntas, onNota }: { id: string; preguntas: Pregunta[]; onNota: (n: number) => void }) {
   const [resp, setResp] = useState<Record<number, string>>({});
   const [corregido, setCorregido] = useState(false);
-  const ops = useMemo(() => preguntas.map((p) => barajar(p.op, id + p.q)), [preguntas, id]);
+  const ops = useMemo(() => preguntas.map((p) => (p.fijas ? p.op : barajar(p.op, id + p.q))), [preguntas, id]);
   const aciertos = preguntas.filter((p, i) => resp[i] === p.op[p.ok]).length;
   return (
     <div className="space-y-4">
@@ -137,9 +140,18 @@ export default function Evaluacion({ g, setG }: { g: Global; setG: (p: Partial<G
     <div>
       <Titulo icon={GraduationCap} sub="Tests por ruta y de músculos con nota, y casos clínicos donde localizas la estructura, decides qué ejercicios están permitidos y montas la clase. Todo se corrige con las mismas reglas del generador.">Tests y casos clínicos</Titulo>
       <div className="mb-4 flex rounded-xl bg-slate-100 p-1 sm:w-fit">
-        {[['tests', 'Tests'], ['casos', 'Casos clínicos']].map(([k, l]) => <button key={k} onClick={() => setG({ evalTab: k })} aria-pressed={tab === k} className={cx('min-h-[40px] flex-1 rounded-lg px-5 text-sm font-medium', tab === k ? 'bg-white shadow' : 'text-slate-600')}>{l}</button>)}
+        {[['tests', 'Tests'], ['casos', 'Casos clínicos'], ['escapes', 'Por dónde se escapa']].map(([k, l]) => <button key={k} onClick={() => setG({ evalTab: k })} aria-pressed={tab === k} className={cx('min-h-[40px] flex-1 rounded-lg px-5 text-sm font-medium', tab === k ? 'bg-white shadow' : 'text-slate-600')}>{l}</button>)}
       </div>
-      {tab === 'tests' ? (
+      {tab === 'escapes' ? (
+        <div className="grid gap-5 xl:grid-cols-2">
+          <Card><h2 className="font-display text-xl font-semibold">¿Verdad, falso o depende?</h2>
+            <p className="mb-3 mt-1 text-sm text-slate-600">Frases que se oyen en cualquier estudio, contrastadas con Sahrmann y con los estudios.{g.notas.escapes_frases !== undefined && <> Tu mejor nota: <b>{g.notas.escapes_frases} %</b>.</>}</p>
+            <Test id="escapes_frases" preguntas={PRACTICA_FRASES} onNota={(n) => guardar('escapes_frases', n)} />
+            <Evidencia ids={REFS_PRACTICA} className="mt-4" /></Card>
+          <Card><CasoClaseEscapes onNota={(n) => guardar('escapes_caso', n)} />
+            {g.notas.escapes_caso !== undefined && <p className="mt-3 text-sm text-slate-600">Tu mejor nota en el caso: <b>{g.notas.escapes_caso} %</b>.</p>}</Card>
+        </div>
+      ) : tab === 'tests' ? (
         <div className="grid gap-5 lg:grid-cols-[300px_minmax(0,1fr)]">
           <Card className="h-fit"><div className="space-y-1">
             {[...RUTAS.map((r) => ({ id: r.id, l: r.titulo })), { id: 'musculos', l: 'Músculos (aleatorio)' }].map((t) => (

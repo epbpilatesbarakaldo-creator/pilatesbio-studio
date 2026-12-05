@@ -5,6 +5,7 @@ import { ESTRUCTURAS } from '../src/data/anatomy';
 import { REFS, EVIDENCIA_PAT, EVIDENCIA_ART, refsDe } from '../src/data/evidencia';
 import { fichaPorId } from '../src/engine/tutorIA';
 import { ESCAPES, REFS_REGLAS } from '../src/engine/escapes';
+import { DIRECCIONES, REFS_PRACTICA } from '../src/data/sahrmann';
 
 let mal = 0;
 const fallo = (...m: unknown[]) => { console.log(...m); mal++; };
@@ -40,7 +41,7 @@ const p0 = PATS[0];
 if (!fichaPorId(p0.id)?.includes(`PMID ${refsDe(EVIDENCIA_PAT[p0.id])[0].pmid}`)) fallo('La ficha de patología del tutor no incluye la evidencia');
 if (!fichaPorId(arts[0].id)?.includes('PMID')) fallo('La ficha de articulación del tutor no incluye la evidencia');
 
-const usadas = new Set([...Object.values(EVIDENCIA_PAT), ...Object.values(EVIDENCIA_ART), ...ESCAPES.map((x) => x.refs || []), REFS_REGLAS].flat());
+const usadas = new Set([...Object.values(EVIDENCIA_PAT), ...Object.values(EVIDENCIA_ART), ...ESCAPES.map((x) => x.refs || []), REFS_REGLAS, ...DIRECCIONES.map((d) => d.refs), REFS_PRACTICA].flat());
 const sinUso = Object.keys(REFS).filter((k) => !usadas.has(k));
 console.log('referencias', Object.keys(REFS).length, '· patologías', PATS.length, '· articulaciones', arts.length, '· sin usar', sinUso.join(', ') || 0, '· problemas', mal);
 if (mal) process.exit(1);

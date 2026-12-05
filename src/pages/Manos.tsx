@@ -4,6 +4,7 @@ import { EQUIPOS, EX, exById } from '../data';
 import { PUNTOS, CONTACTOS } from '../data/clase';
 import { Badge, Card, Titulo, cx } from '../components/ui';
 import { Escapes } from '../components/Escapes';
+import { PreguntasCorregir } from '../components/Sahrmann';
 import type { Global } from '../App';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -49,6 +50,7 @@ export default function Manos({ g, setG }: { g: Global; setG: (p: Partial<Global
           <Card>
             <h2 className="font-display text-2xl font-bold">{ex.nombre}</h2>
             <div className="mt-1 flex flex-wrap gap-1.5"><Badge tono="azul">{EQUIPOS[ex.equipo]}</Badge></div>
+            <div className="mt-4"><PreguntasCorregir /></div>
             <h3 className="mb-2 mt-4 text-sm font-semibold">Qué se escapa</h3>
             <Escapes ex={ex} onPunto={(id) => { setPunto(id); setTab('puntos'); }} />
             <h3 className="mb-2 mt-5 text-sm font-semibold">Otros contactos</h3>

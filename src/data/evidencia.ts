@@ -67,14 +67,24 @@ export const REFS: Record<string, Referencia> = {
   vandillen2001: R('11508611', 'Van Dillen LR et al.', 2001, 'J Orthop Sports Phys Ther', 'Estudio clínico', 'Effect of active limb movements on symptoms in patients with low back pain', '10.2519/jospt.2001.31.8.402'),
   li1996: R('8710963', 'Li Y et al.', 1996, 'Phys Ther', 'Estudio experimental', 'The effect of hamstring muscle stretching on standing posture and on lumbar and hip motions during forward bending', '10.1093/ptj/76.8.836'),
   esola1996: R('9122766', 'Esola MA et al.', 1996, 'Spine (Phila Pa 1976)', 'Estudio clínico', 'Analysis of lumbar spine and hip motion during forward bending in subjects with and without a history of low back pain', '10.1097/00007632-199601010-00017'),
+  // Cuaderno Xtensal sobre Sahrmann (flexibilidad relativa, fiabilidad y ensayos de clasificación). PMID comprobados el 05/12/2026.
+  tafazzoli1996: R('11415594', 'Tafazzoli F, Lamontagne M', 1996, 'Clin Biomech (Bristol)', 'Estudio transversal', 'Mechanical behaviour of hamstring muscles in low-back pain patients and control subjects', '10.1016/0268-0033(95)00038-0'),
+  hasebe2014: R('27439005', 'Hasebe K et al.', 2014, 'Eur J Orthop Surg Traumatol', 'Estudio transversal', 'Spino-pelvic-rhythm with forward trunk bending in normal subjects without low back pain', '10.1007/s00590-013-1303-1'),
+  harrishayes2009: R('19627885', 'Harris-Hayes M, Van Dillen LR', 2009, 'PM R', 'Estudio de fiabilidad', 'The inter-tester reliability of physical therapists classifying low back pain problems based on the movement system impairment classification system', '10.1016/j.pmrj.2008.08.001'),
+  henry2014: R('24662210', 'Henry SM et al.', 2014, 'Spine J', 'Ensayo clínico aleatorizado', 'Outcomes are not different for patient-matched versus nonmatched treatment in subjects with chronic recurrent low back pain: a randomized clinical trial', '10.1016/j.spinee.2014.03.024'),
+  vandillen2016: R('27317505', 'Van Dillen LR et al.', 2016, 'Man Ther', 'Ensayo clínico aleatorizado', 'Efficacy of classification-specific treatment and adherence on outcomes in people with chronic low back pain. A one-year follow-up, prospective, randomized, controlled clinical trial', '10.1016/j.math.2016.04.003'),
+  azevedo2018: R('29077963', 'Azevedo DC et al.', 2018, 'Phys Ther', 'Ensayo clínico aleatorizado', 'Movement system impairment-based classification treatment versus general exercises for chronic low back pain: randomized controlled trial', '10.1093/ptj/pzx094'),
+  inufusa1996: R('8923625', 'Inufusa A et al.', 1996, 'Spine (Phila Pa 1976)', 'Estudio en cadáver', 'Anatomic changes of the spinal canal and intervertebral foramen associated with flexion-extension movement', '10.1097/00007632-199611010-00002'),
+  kalichman2009: R('19139672', 'Kalichman L et al.', 2009, 'Spine (Phila Pa 1976)', 'Estudio transversal', 'Spondylolysis and spondylolisthesis: prevalence and association with low back pain in the adult community-based population', '10.1097/BRS.0b013e31818edcfd'),
+  pieters2020: R('31726927', 'Pieters L et al.', 2020, 'J Orthop Sports Phys Ther', 'Revisión de revisiones', 'An update of systematic reviews examining the effectiveness of conservative physical therapy interventions for subacromial shoulder pain', '10.2519/jospt.2020.8498'),
 };
 
 /** Referencias por patología (ids de pilatesbio-data.json) */
 export const EVIDENCIA_PAT: Record<string, string[]> = {
   hernia_lumbar: ['kreiner2014', 'yamato2015', 'wilke1999'],
   protrusion_prolapso: ['kreiner2014', 'wilke1999', 'hayden2021'],
-  espondilolistesis: ['matz2016', 'foster2018'],
-  estenosis: ['kreiner2013', 'foster2018'],
+  espondilolistesis: ['matz2016', 'foster2018', 'kalichman2009'],
+  estenosis: ['kreiner2013', 'foster2018', 'inufusa1996'],
   ciatica_piramidal: ['hopayian2010'],
   hiperlordosis: ['chun2017', 'wells2013'],
   espondilitis: ['ramiro2023', 'regnaux2019'],
@@ -84,7 +94,7 @@ export const EVIDENCIA_PAT: Record<string, string[]> = {
   artrosis_cervical: ['blanpied2017'],
   latigazo: ['blanpied2017'],
   alteraciones_cervicales: ['blanpied2017'],
-  manguito_subacromial: ['diercks2014', 'kibler2013'],
+  manguito_subacromial: ['diercks2014', 'kibler2013', 'pieters2020'],
   inestabilidad_escapular: ['kibler2013'],
   cancer_mama: ['campbell2019'],
   oncologico: ['campbell2019'],

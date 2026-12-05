@@ -10,6 +10,7 @@ import { EVIDENCIA_PAT } from '../data/evidencia';
 import { mejorEjemplo } from '../engine/comparar';
 import { Badge, BotonCopiar, Card, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
+import { DireccionesPat } from '../components/Sahrmann';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
@@ -81,6 +82,7 @@ function Detalle({ c, g, setG }: { c: CasoResuelto; g: Global; setG: (p: Partial
         </div>
         {!!pat?.banderas_rojas?.length && <div className="mt-3 flex gap-2 rounded-xl bg-red-50 p-3 text-sm text-red-800"><AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
           <div><b>Derivar al médico si aparece:</b> {pat.banderas_rojas.join(' · ')}</div></div>}
+        <DireccionesPat patIds={[c.pat]} className="mt-3" />
         <EjemploAB c={c} setG={setG} />
         <Evidencia ids={EVIDENCIA_PAT[c.pat]} className="mt-3" />
       </Card>

@@ -5,6 +5,7 @@ import { cx } from '../components/ui';
 import { ensenarDe } from '../engine/ensenar';
 import { efectivo } from '../engine/rules';
 import { EscapeDirecto } from '../components/Escapes';
+import { PreguntasCorregir } from '../components/Sahrmann';
 import { vecino } from '../engine/escaleras';
 import { AjusteClase, ajusteClase } from '../engine/comparar';
 import type { Global } from '../App';
@@ -170,6 +171,7 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
             {ex.claves.slice(0, 3).map((c: string) => <li key={c} className="flex gap-3"><span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-cobalt-500" />{c}</li>)}
           </ul>}
           <EscapeDirecto ex={{ ...ex, tags: efectivo(ex, it.variante).tags }} />
+          <PreguntasCorregir oscuro />
           {(() => {
             const pats = PATS.filter((p) => g.pats.includes(p.id));
             const baja = vecino(ex, -1, pats), sube = vecino(ex, 1, pats);

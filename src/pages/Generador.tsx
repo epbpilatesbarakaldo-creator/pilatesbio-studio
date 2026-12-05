@@ -9,6 +9,7 @@ import { Resuelto } from '../engine/rules';
 import { claseDesde } from './Directo';
 import { AjusteClase, ajusteClase } from '../engine/comparar';
 import { Badge, BotonCopiar, Card, Etiqueta, Segmentado, Titulo, cx } from '../components/ui';
+import { DireccionesPat } from '../components/Sahrmann';
 import type { Global } from '../App';
 
 const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
@@ -189,6 +190,7 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
               <ul className="list-disc pl-5">{pats.map((p) => <li key={p.id}><b>{p.nombre}:</b> {p.banderas_rojas.join(', ')}</li>)}</ul>
             </div>
           )}
+          <DireccionesPat patIds={g.pats} />
           {(g.extraPrior.length > 0 || g.extraEvitar.length > 0) && (
             <div className="flex flex-wrap items-start justify-between gap-3 rounded-2xl border border-cobalt-100 bg-cobalt-50 p-4 text-sm">
               <div><b>Valoración aplicada{g.valoracionNombre ? `: ${g.valoracionNombre}` : ''}.</b>

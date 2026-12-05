@@ -1,4 +1,4 @@
-export interface Pregunta { q: string; op: string[]; ok: number; exp: string }
+export interface Pregunta { q: string; op: string[]; ok: number; exp: string; fijas?: boolean }  // fijas: opciones sin barajar (verdad/falso/depende)
 export interface Ruta {
   id: string; titulo: string; resumen: string;
   anatomia: { estructuras: string[]; ideas: string[] };
