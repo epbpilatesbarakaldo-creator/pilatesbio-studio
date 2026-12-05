@@ -18,6 +18,7 @@ const MAX_FALLOS = 8;            // intentos fallidos por IP…
 const VENTANA_FALLOS = 900;      // …en 15 minutos
 const SESION_ADMIN = 7200;       // 2 horas
 // SHA-256 del código de alta (el código no está en el repositorio)
+const REPO = 'epbpilatesbarakaldo-creator/pilatesbio-studio';
 const ALTA_SHA256 = 'e2a5b8b0debb118f59f0dd25121decab4f68030a8e5e91fe8c964d29adc2b948';
 
 // Carpeta privada de Plesk (fuera de httpdocs) o, si no existe, la raíz de la suscripción. Nunca la carpeta pública.
@@ -26,6 +27,8 @@ $BASE = '';
 foreach ([$RAIZ . '/private', $RAIZ] as $d) if (@is_dir($d) && @is_writable($d)) { $BASE = $d; break; }
 $CONF = $BASE . '/pilatesbio-acceso.json';
 $FALLOS = $BASE . '/pilatesbio-acceso-intentos.json';
+$GITHUB = $BASE . '/pilatesbio-github.json';                       // token para el repositorio privado (lo lee el actualizador)
+$ACT_INSTALADO = dirname(__DIR__) . '/_deploy/actualizar.php';     // el actualizador que llama la app
 $HTTPS = (($_SERVER['HTTPS'] ?? '') !== '' && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
 
 header('X-Robots-Tag: noindex, nofollow');
@@ -97,6 +100,21 @@ function avisar(array &$c): void {
     . "Puedes ver y renovar las contraseñas en https://$host/app-pilates/index.php?admin\n";
   $ok = @mail((string)$c['email'], $asunto, $cuerpo, "From: PilatesBio Studio <no-reply@$host>\r\nContent-Type: text/plain; charset=UTF-8");
   $c['ultimo_aviso'] = ['fecha' => time(), 'ok' => $ok];
+}
+
+/** Consulta a la API de GitHub con el token guardado */
+function github(string $ruta, string $token): array {
+  $ch = curl_init('https://api.github.com' . $ruta);
+  curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_USERAGENT => 'pilatesbio-admin',
+    CURLOPT_HTTPHEADER => ['Authorization: Bearer ' . $token, 'Accept: application/vnd.github+json', 'X-GitHub-Api-Version: 2022-11-28']]);
+  $cuerpo = (string)curl_exec($ch); $http = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
+  return [$http, json_decode($cuerpo, true) ?: []];
+}
+/** Código del actualizador que trae esta versión (empaquetado en actualizador.php) */
+function actualizadorNuevo(): string {
+  if (!is_file(__DIR__ . '/actualizador.php')) return '';
+  if (!defined('PB_OK')) define('PB_OK', true);
+  return (string)(require __DIR__ . '/actualizador.php');
 }
 
 function firma(array $c, int $fin): string { return hash_hmac('sha256', 'monitor|' . $fin, (string)$c['secreto']); }
@@ -198,6 +216,33 @@ if (isset($_GET['admin'])) {
       if ($accion === 'renovar') { rotar($c, true); avisar($c); $msg = 'Contraseñas renovadas. Todas las sesiones se han cerrado.'; }
       elseif ($accion === 'email') { $c['email'] = trim((string)($_POST['email'] ?? '')); $msg = 'Email guardado.'; }
       elseif ($accion === 'probar') { avisar($c); $msg = !empty($c['ultimo_aviso']['ok']) ? 'Email de prueba enviado.' : 'El servidor no pudo enviar el email.'; }
+      elseif ($accion === 'token') {
+        $t = trim((string)($_POST['token'] ?? ''));
+        if (!preg_match('/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/', $t)) $err = 'Eso no parece un token de GitHub (empieza por github_pat_).';
+        elseif (!guardar($GITHUB, ['token' => $t, 'guardado' => time()])) $err = 'No se pudo guardar el token.';
+        else {
+          [$http, $j] = github('/repos/' . REPO, $t);
+          $msg = $http === 200 ? 'Token guardado: puede leer el repositorio (' . (!empty($j['private']) ? 'privado' : 'todavía público') . ').'
+            : "Token guardado, pero GitHub responde $http: revisa que tenga acceso de lectura a Contents en pilatesbio-studio.";
+        }
+      }
+      elseif ($accion === 'quitar_token') { @unlink($GITHUB); $msg = 'Token borrado. El actualizador solo funcionará si el repositorio es público.'; }
+      elseif ($accion === 'probar_github') {
+        $t = (string)(leer($GITHUB)['token'] ?? '');
+        if (!$t) $err = 'No hay token guardado.';
+        else { [$http, $j] = github('/repos/' . REPO, $t);
+          if ($http === 200) $msg = 'GitHub OK: el token lee el repositorio, que es ' . (!empty($j['private']) ? 'privado.' : 'todavía público.');
+          else $err = "GitHub responde $http con este token."; }
+      }
+      elseif ($accion === 'instalar_act') {
+        $nuevo = actualizadorNuevo();
+        if ($nuevo === '') $err = 'Esta versión no trae actualizador.';
+        else {
+          if (is_file($ACT_INSTALADO)) @copy($ACT_INSTALADO, $BASE . '/actualizar.php.anterior');
+          $ok = @file_put_contents($ACT_INSTALADO . '.tmp', $nuevo, LOCK_EX) !== false && @rename($ACT_INSTALADO . '.tmp', $ACT_INSTALADO);
+          $ok ? $msg = 'Actualizador instalado.' : $err = 'No se pudo escribir en _deploy/actualizar.php.';
+        }
+      }
       elseif ($accion === 'admin') {
         $n = (string)($_POST['nueva'] ?? '');
         if (!password_verify((string)($_POST['actual'] ?? ''), (string)$c['admin'])) $err = 'La contraseña de administrador actual no es correcta.';
@@ -219,6 +264,18 @@ if (isset($_GET['admin'])) {
   $whatsSig = "Contraseña de la app PilatesBio desde el " . date('d/m', $fin) . ": " . $c['siguiente'];
   $aviso = isset($c['ultimo_aviso']) ? ('Último email: ' . fecha((int)$c['ultimo_aviso']['fecha']) . (empty($c['ultimo_aviso']['ok']) ? ' (no se pudo enviar)' : ' (enviado)')) : 'Aún no se ha enviado ningún email.';
   $csrf = '<input type="hidden" name="csrf" value="' . h($_SESSION['csrf']) . '">';
+  $tok = (string)(leer($GITHUB)['token'] ?? '');
+  $nuevoAct = actualizadorNuevo();
+  $actAlDia = $nuevoAct !== '' && is_file($ACT_INSTALADO) && hash('sha256', (string)file_get_contents($ACT_INSTALADO)) === hash('sha256', $nuevoAct);
+  $bloqueGit = '<div class="bloque"><h1 style="font-size:18px">Repositorio privado en GitHub</h1>'
+    . '<p>Para que el código de la app no sea público, el repositorio debe ser privado y el servidor necesita un token de solo lectura para seguir actualizándose.</p>'
+    . '<p>Actualizador: <b>' . ($actAlDia ? 'al día' : 'hay una versión nueva') . '</b> · Token: <b>' . ($tok ? 'guardado (…' . h(substr($tok, -4)) . ')' : 'sin guardar') . '</b></p>'
+    . ($actAlDia ? '' : '<form method="post">' . $csrf . '<input type="hidden" name="accion" value="instalar_act"><div class="fila"><button class="primario" style="width:auto">Instalar el actualizador nuevo</button></div></form>')
+    . '<form method="post">' . $csrf . '<input type="hidden" name="accion" value="token"><label for="token">Token de GitHub (empieza por github_pat_)</label>'
+    . '<input id="token" name="token" type="password" autocomplete="off" required><div class="fila"><button class="secundario">Guardar y comprobar token</button></div></form>'
+    . ($tok ? '<div class="fila"><form method="post">' . $csrf . '<input type="hidden" name="accion" value="probar_github"><button class="secundario">Comprobar acceso</button></form>'
+      . '<form method="post" onsubmit="return confirm(\'¿Borrar el token?\')">' . $csrf . '<input type="hidden" name="accion" value="quitar_token"><button class="secundario">Borrar token</button></form></div>' : '')
+    . '</div>';
   pagina('Administración', '<div data-ancha></div><h1>Acceso de monitores</h1>'
     . ($msg ? '<div class="ok">' . h($msg) . '</div>' : '') . ($err ? '<div class="error">' . h($err) . '</div>' : '')
     . '<p>Contraseña actual, válida hasta el <b>' . h(fecha($fin)) . '</b>:</p><div class="clave">' . h($c['clave']) . '</div>'
@@ -229,6 +286,7 @@ if (isset($_GET['admin'])) {
     . '<div class="bloque"><h1 style="font-size:18px">Aviso por email</h1><p>Cada vez que cambie la contraseña te llega un email con la nueva y la siguiente. ' . h($aviso) . '</p>'
     . '<form method="post">' . $csrf . '<input type="hidden" name="accion" value="email"><label for="email">Email</label><input id="email" name="email" type="email" value="' . h((string)($c['email'] ?? '')) . '"><div class="fila"><button class="secundario">Guardar email</button></div></form>'
     . '<form method="post">' . $csrf . '<input type="hidden" name="accion" value="probar"><div class="fila"><button class="secundario"' . (empty($c['email']) ? ' disabled' : '') . '>Enviar email de prueba</button></div></form></div>'
+    . $bloqueGit
     . '<div class="bloque"><h1 style="font-size:18px">Tu contraseña de administrador</h1><form method="post">' . $csrf . '<input type="hidden" name="accion" value="admin">'
     . '<label for="actual">Actual</label><input id="actual" name="actual" type="password" autocomplete="current-password" required>'
     . '<label for="nueva">Nueva (mínimo 10 caracteres)</label><input id="nueva" name="nueva" type="password" autocomplete="new-password" required><div class="fila"><button class="secundario">Cambiar</button></div></form></div>'
