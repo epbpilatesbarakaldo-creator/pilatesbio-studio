@@ -12,69 +12,22 @@
  * - La app (app.php) solo se sirve tras comprobar el acceso.
  */
 declare(strict_types=1);
-date_default_timezone_set('Europe/Madrid');
+require __DIR__ . '/comun.php';   // $BASE, $HTTPS, h, leer, guardar, nuevaClave, límite de intentos y cuentas de monitores
 
 const DIAS = 15;
-const MAX_FALLOS = 8;            // intentos fallidos por IP…
-const VENTANA_FALLOS = 900;      // …en 15 minutos
 const SESION_ADMIN = 7200;       // 2 horas
 // SHA-256 del código de alta (el código no está en el repositorio)
 const REPO = 'epbpilatesbarakaldo-creator/pilatesbio-studio';
 const ALTA_SHA256 = 'e2a5b8b0debb118f59f0dd25121decab4f68030a8e5e91fe8c964d29adc2b948';
 
-// Carpeta privada de Plesk (fuera de httpdocs) o, si no existe, la raíz de la suscripción. Nunca la carpeta pública.
-$RAIZ = dirname(__DIR__, 2);
-$BASE = '';
-foreach ([$RAIZ . '/private', $RAIZ] as $d) if (@is_dir($d) && @is_writable($d)) { $BASE = $d; break; }
 $CONF = $BASE . '/pilatesbio-acceso.json';
 $FALLOS = $BASE . '/pilatesbio-acceso-intentos.json';
 $GITHUB = $BASE . '/pilatesbio-github.json';                       // token para el repositorio privado (lo lee el actualizador)
 $ACT_INSTALADO = dirname(__DIR__) . '/_deploy/actualizar.php';     // el actualizador que llama la app
-$HTTPS = (($_SERVER['HTTPS'] ?? '') !== '' && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
 
 header('X-Robots-Tag: noindex, nofollow');
 header('X-Frame-Options: SAMEORIGIN');
 header('Referrer-Policy: same-origin');
-
-// ---------- utilidades ----------
-function h(string $s): string { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
-function fecha(int $t): string { return date('d/m/Y H:i', $t); }
-
-function leer(string $ruta): array {
-  if (!is_file($ruta)) return [];
-  $j = json_decode((string)file_get_contents($ruta), true);
-  return is_array($j) ? $j : [];
-}
-function guardar(string $ruta, array $datos): bool {
-  $tmp = $ruta . '.tmp';
-  if (@file_put_contents($tmp, json_encode($datos, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX) === false) return false;
-  @chmod($tmp, 0600);
-  return @rename($tmp, $ruta);
-}
-
-const PALABRAS = ['sirena', 'teaser', 'muelle', 'carro', 'barril', 'cadillac', 'reformer', 'silla', 'rulo', 'aro', 'banda', 'balon', 'puente', 'plancha',
-  'cisne', 'sierra', 'foca', 'cangrejo', 'tijera', 'bicicleta', 'circulo', 'espiral', 'centro', 'control', 'fluidez', 'precision', 'respira', 'columna',
-  'escapula', 'pelvis', 'costilla', 'esternon', 'sacro', 'talon', 'empeine', 'rodilla', 'cadera', 'hombro', 'nuca', 'ombligo', 'eje', 'arco', 'ola',
-  'roble', 'pino', 'olivo', 'nube', 'brisa', 'marea', 'faro', 'puerto', 'ria', 'monte', 'ladera', 'cima', 'valle', 'rio', 'lago', 'playa', 'duna'];
-function nuevaClave(): string {
-  $p = [];
-  for ($i = 0; $i < 3; $i++) $p[] = PALABRAS[random_int(0, count(PALABRAS) - 1)];
-  return implode('-', $p) . '-' . str_pad((string)random_int(0, 99), 2, '0', STR_PAD_LEFT);
-}
-function normaliza(string $s): string { return strtolower(trim(preg_replace('/\s+/', '-', $s) ?? '')); }
-
-function ip(): string { return (string)($_SERVER['REMOTE_ADDR'] ?? '0'); }
-function bloqueado(string $ruta): bool {
-  $f = leer($ruta); $ahora = time();
-  $mios = array_filter($f[ip()] ?? [], fn($t) => $ahora - (int)$t < VENTANA_FALLOS);
-  return count($mios) >= MAX_FALLOS;
-}
-function fallo(string $ruta): void {
-  $f = leer($ruta); $ahora = time();
-  foreach ($f as $k => $v) { $f[$k] = array_values(array_filter((array)$v, fn($t) => $ahora - (int)$t < VENTANA_FALLOS)); if (!$f[$k]) unset($f[$k]); }
-  $f[ip()][] = $ahora;
-  guardar($ruta, $f);
-}
 
 /** Avanza los periodos vencidos: la siguiente pasa a actual y se genera otra; las sesiones caducan. */
 function rotar(array &$c, bool $forzar = false): bool {
@@ -154,7 +107,8 @@ function pagina(string $titulo, string $cuerpo): void {
     . '.error{background:#FEE2E2;color:#991B1B;border-radius:12px;padding:10px 14px;margin-top:14px}.ok{background:#DCFCE7;color:#166534;border-radius:12px;padding:10px 14px;margin-top:14px}'
     . '.clave{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:22px;font-weight:700;background:#fff;border:1px dashed #1F47D6;border-radius:12px;padding:12px 14px;margin:6px 0;word-break:break-all}'
     . '.bloque{border-top:1px solid #E2E8F0;margin-top:22px;padding-top:6px}.fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}textarea{width:100%;box-sizing:border-box;min-height:96px;border:1px solid #CBD5E1;border-radius:12px;padding:10px;font:inherit}'
-    . 'small{color:#64748B}</style></head><body><main class="caja' . (str_contains($cuerpo, 'data-ancha') ? ' ancha' : '') . '">'
+    . 'small{color:#64748B}.monitor{background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:12px 14px;margin-top:10px}.monitor .fila{margin-top:8px}'
+    . 'code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#EEF2FF;border-radius:6px;padding:1px 6px}</style></head><body><main class="caja' . (str_contains($cuerpo, 'data-ancha') ? ' ancha' : '') . '">'
     . '<div class="marca">Estudio Pilates Barakaldo</div>' . $cuerpo . '</main></body></html>';
   exit;
 }
@@ -217,7 +171,7 @@ if (rotar($c)) { avisar($c); guardar($CONF, $c); }
 // ---------- panel de administración ----------
 if (isset($_GET['admin'])) {
   adminSesion($HTTPS);
-  $msg = ''; $err = '';
+  $msg = ''; $err = ''; $alta = null;
   if (isset($_GET['salir'])) { $_SESSION = []; session_destroy(); header('Location: index.php?admin'); exit; }
   if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (!csrfOk()) $err = 'La página ha caducado. Vuelve a intentarlo.';
@@ -259,6 +213,47 @@ if (isset($_GET['admin'])) {
           $ok ? $msg = 'Actualizador instalado.' : $err = 'No se pudo escribir en _deploy/actualizar.php.';
         }
       }
+      elseif ($accion === 'monitor_alta') {
+        $nombre = trim((string)($_POST['nombre'] ?? ''));
+        $u = strtolower(trim((string)($_POST['usuario'] ?? ''))) ?: usuarioDe($nombre);
+        if ($nombre === '' || largo($nombre) > 60) $err = 'Escribe el nombre del monitor.';
+        elseif (!usuarioValido($u)) $err = 'El usuario solo puede llevar letras sin tilde, números y guiones (de 2 a 30).';
+        else {
+          $clave = nuevaClave(); $existe = false;
+          conCuentas($BASE, function (array &$cc) use ($u, $nombre, $clave, &$existe) {
+            if (isset($cc['monitores'][$u])) { $existe = true; return false; }
+            $cc['monitores'][$u] = ['nombre' => $nombre, 'hash' => password_hash($clave, PASSWORD_DEFAULT), 'ver' => 1, 'creado' => time()];
+            return true;
+          });
+          if ($existe) $err = "Ya existe el usuario $u: elige otro.";
+          else { $alta = [$u, $nombre, $clave]; $msg = "Cuenta creada para $nombre."; }
+        }
+      }
+      elseif ($accion === 'monitor_clave') {
+        $u = (string)($_POST['usuario'] ?? ''); $clave = nuevaClave(); $nombre = '';
+        conCuentas($BASE, function (array &$cc) use ($u, $clave, &$nombre) {
+          if (!isset($cc['monitores'][$u])) return false;
+          $cc['monitores'][$u]['hash'] = password_hash($clave, PASSWORD_DEFAULT);
+          $cc['monitores'][$u]['ver'] = (int)($cc['monitores'][$u]['ver'] ?? 1) + 1;   // cierra sus sesiones abiertas
+          $nombre = (string)$cc['monitores'][$u]['nombre'];
+          return true;
+        });
+        if ($nombre === '') $err = 'Ese monitor no existe.';
+        else { $alta = [$u, $nombre, $clave]; $msg = "Contraseña nueva para $nombre. Sus sesiones abiertas se han cerrado; sus datos siguen intactos."; }
+      }
+      elseif ($accion === 'monitor_baja') {
+        $u = (string)($_POST['usuario'] ?? ''); $nombre = '';
+        if (!usuarioValido($u)) $err = 'Ese monitor no existe.';
+        else {
+          conCuentas($BASE, function (array &$cc) use ($u, &$nombre) {
+            if (!isset($cc['monitores'][$u])) return false;
+            $nombre = (string)$cc['monitores'][$u]['nombre']; unset($cc['monitores'][$u]);
+            return true;
+          });
+          if ($nombre === '') $err = 'Ese monitor no existe.';
+          else { borrarDatos($BASE, $u); $msg = "Cuenta de $nombre borrada, con todos sus datos."; }
+        }
+      }
       elseif ($accion === 'admin') {
         $n = (string)($_POST['nueva'] ?? '');
         if (!password_verify((string)($_POST['actual'] ?? ''), (string)$c['admin'])) $err = 'La contraseña de administrador actual no es correcta.';
@@ -292,6 +287,30 @@ if (isset($_GET['admin'])) {
     . ($tok ? '<div class="fila"><form method="post">' . $csrf . '<input type="hidden" name="accion" value="probar_github"><button class="secundario">Comprobar acceso</button></form>'
       . '<form method="post" onsubmit="return confirm(\'¿Borrar el token?\')">' . $csrf . '<input type="hidden" name="accion" value="quitar_token"><button class="secundario">Borrar token</button></form></div>' : '')
     . '</div>';
+  $cs = cuentas($BASE);
+  $host = preg_replace('/^www\./', '', (string)($_SERVER['HTTP_HOST'] ?? 'estudiopilatesbarakaldo.es'));
+  $filas = '';
+  foreach ($cs['monitores'] as $u => $m) {
+    $ruta = rutaDatos($BASE, (string)$u);
+    $datosTxt = is_file($ruta) ? 'datos guardados el ' . fecha((int)filemtime($ruta)) . ' (' . max(1, (int)round(filesize($ruta) / 1024)) . ' KB)' : 'sin datos todavía';
+    $oculto = $csrf . '<input type="hidden" name="usuario" value="' . h((string)$u) . '">';
+    $filas .= '<div class="monitor"><b>' . h((string)$m['nombre']) . '</b> · usuario <code>' . h((string)$u) . '</code><br><small>Último acceso: '
+      . (empty($m['ultimo']) ? 'todavía no ha entrado' : h(fecha((int)$m['ultimo']))) . ' · ' . h($datosTxt) . '</small><div class="fila">'
+      . '<form method="post" onsubmit="return confirm(\'¿Crear una contraseña nueva? Se cerrarán sus sesiones abiertas.\')">' . $oculto . '<input type="hidden" name="accion" value="monitor_clave"><button class="secundario">Contraseña nueva</button></form>'
+      . '<form method="post" onsubmit="return confirm(\'¿Borrar esta cuenta y TODOS sus datos (clientes, valoraciones, planes, grupos)? No se puede deshacer.\')">' . $oculto
+      . '<input type="hidden" name="accion" value="monitor_baja"><button class="peligro">Borrar cuenta</button></form></div></div>';
+  }
+  $mensajeAlta = $alta ? "Tu cuenta de PilatesBio Studio:\nUsuario: {$alta[0]}\nContraseña: {$alta[2]}\nEntra en https://$host/app-pilates/ y pulsa «Mi cuenta». Desde ahí puedes cambiar la contraseña." : '';
+  $bloqueMonitores = '<div class="bloque" style="border-top:0;margin-top:8px"><h1 style="font-size:18px">Cuentas de monitores</h1>'
+    . '<p>Cada monitor entra con su usuario en «Mi cuenta» y guarda sus clientes, valoraciones, planes y grupos para recuperarlos en cualquier dispositivo. '
+    . 'Se guardan cifrados en la carpeta privada del servidor (no en la web ni en GitHub); desde aquí no se ven sus datos. Sin cuenta, la app guarda todo solo en el navegador.</p>'
+    . ($alta ? '<div class="ok"><b>Usuario y contraseña de ' . h($alta[1]) . '</b> (solo se muestran ahora):<div class="clave">' . h($alta[0]) . '<br>' . h($alta[2]) . '</div>'
+      . '<label for="msjalta">Mensaje para enviárselo</label><textarea id="msjalta" readonly>' . h($mensajeAlta) . '</textarea></div>' : '')
+    . ($filas ?: '<p><small>Todavía no hay ninguna cuenta.</small></p>')
+    . '<form method="post">' . $csrf . '<input type="hidden" name="accion" value="monitor_alta"><label for="nombre">Dar de alta a un monitor: nombre</label>'
+    . '<input id="nombre" name="nombre" maxlength="60" autocomplete="off" required><label for="usuario">Usuario (opcional; si lo dejas vacío se crea a partir del nombre)</label>'
+    . '<input id="usuario" name="usuario" maxlength="30" autocomplete="off" autocapitalize="none" pattern="[a-z0-9][a-z0-9_\-]{1,29}" placeholder="por ejemplo, maria">'
+    . '<div class="fila"><button class="primario" style="width:auto">Crear cuenta y contraseña</button></div></form></div>';
   $activo = !empty($c['activo']);
   $interruptor = '<div class="' . ($activo ? 'ok' : 'error') . '" style="margin-top:8px"><b>Contraseña para monitores: ' . ($activo ? 'ACTIVADA' : 'DESACTIVADA') . '</b><br>'
     . ($activo ? 'La app pide la contraseña y la cambia sola cada 15 días.' : 'La app se abre sin contraseña. Al activarla empieza un periodo de 15 días con una contraseña nueva.') . '</div>'
@@ -299,10 +318,12 @@ if (isset($_GET['admin'])) {
     . '<input type="hidden" name="accion" value="' . ($activo ? 'desactivar' : 'activar') . '"><div class="fila"><button class="' . ($activo ? 'secundario' : 'primario') . '" style="width:auto">'
     . ($activo ? 'Desactivar la contraseña' : 'Activar la contraseña') . '</button></div></form>';
   pagina('Administración', '<div data-ancha></div><h1>Acceso de monitores</h1>'
-    . ($msg ? '<div class="ok">' . h($msg) . '</div>' : '') . ($err ? '<div class="error">' . h($err) . '</div>' : '') . $interruptor
+    . ($msg ? '<div class="ok">' . h($msg) . '</div>' : '') . ($err ? '<div class="error">' . h($err) . '</div>' : '') . $bloqueMonitores
+    . '<div class="bloque"><h1 style="font-size:18px">Contraseña común para abrir la app</h1>' . $interruptor
     . '<p>Contraseña actual, válida hasta el <b>' . h(fecha($fin)) . '</b>:</p><div class="clave">' . h($c['clave']) . '</div>'
     . '<p>Próxima contraseña, desde el <b>' . h(fecha($fin)) . '</b>. Puedes enviarla al equipo antes del cambio:</p><div class="clave">' . h($c['siguiente']) . '</div>'
     . '<label for="msj">Mensaje para el grupo</label><textarea id="msj" readonly>' . h($whatsapp . "\n" . $whatsSig) . '</textarea>'
+    . '</div>'
     . '<div class="bloque"><h1 style="font-size:18px">Renovar ahora</h1><p>Úsalo si alguien deja el equipo o la contraseña ha circulado: cambia la actual y la próxima y cierra todas las sesiones.</p>'
     . '<form method="post" onsubmit="return confirm(\'¿Renovar ahora? Todos tendrán que entrar con la nueva contraseña.\')">' . $csrf . '<input type="hidden" name="accion" value="renovar"><button class="peligro">Renovar ahora</button></form></div>'
     . '<div class="bloque"><h1 style="font-size:18px">Aviso por email</h1><p>Cada vez que cambie la contraseña te llega un email con la nueva y la siguiente. ' . h($aviso) . '</p>'
