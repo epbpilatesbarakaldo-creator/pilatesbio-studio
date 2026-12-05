@@ -2,6 +2,7 @@
 /**
  * PilatesBio Studio · acceso con contraseña para monitores
  *
+ * - La contraseña está DESACTIVADA hasta que el administrador la active en ?admin (interruptor).
  * - Una contraseña compartida para el equipo que cambia sola cada 15 días.
  *   El administrador ve la actual y la siguiente (para enviarla antes del cambio).
  * - Al cambiar, todas las sesiones caducan y hay que entrar con la nueva.
@@ -163,12 +164,24 @@ function cerrado(string $motivo): void {
   pagina('No disponible', '<h1>La app no está disponible</h1><p>' . h($motivo) . '</p>');
 }
 
+/** Sirve la app. Con $sesion, la app muestra «Cerrar sesión». */
+function servirApp(bool $sesion): void {
+  if (!defined('PB_OK')) define('PB_OK', true);
+  header('Content-Type: text/html; charset=utf-8');
+  header('Cache-Control: private, no-cache');
+  $html = (string)(require __DIR__ . '/app.php');
+  echo $sesion ? preg_replace('/<head>/i', '<head><script>window.PB_ACCESO=1</script>', $html, 1) : $html;
+  exit;
+}
+
 // ---------- carga de la configuración ----------
+if ($BASE === '' && !isset($_GET['admin'])) servirApp(false);   // sin almacén privado no puede haber contraseña
 if ($BASE === '') cerrado('No se puede guardar la configuración de acceso fuera de la carpeta pública del servidor. Avisa al administrador.');
 $c = leer($CONF);
 $configurado = isset($c['admin'], $c['clave'], $c['siguiente'], $c['inicio'], $c['secreto']);
 
-// ---------- alta inicial (solo una vez, con el código de alta) ----------
+// ---------- alta inicial (solo una vez, con el código de alta, desde ?admin) ----------
+if (!$configurado && !isset($_GET['admin'])) servirApp(false);
 if (!$configurado) {
   adminSesion($HTTPS);
   $err = '';
@@ -181,6 +194,7 @@ if (!$configurado) {
     else {
       $c = ['admin' => password_hash((string)$_POST['admin1'], PASSWORD_DEFAULT), 'clave' => nuevaClave(), 'siguiente' => nuevaClave(),
         'inicio' => time(), 'secreto' => bin2hex(random_bytes(32)), 'email' => trim((string)($_POST['email'] ?? '')), 'creado' => time()];
+      $c['activo'] = false;   // se activa a mano desde el panel
       if (!guardar($CONF, $c)) cerrado('No se pudo guardar la configuración.');
       session_regenerate_id(true);
       $_SESSION['admin'] = time();
@@ -213,7 +227,9 @@ if (isset($_GET['admin'])) {
       else { fallo($FALLOS); $err = 'Contraseña de administrador incorrecta.'; }
     } else {
       $accion = (string)($_POST['accion'] ?? '');
-      if ($accion === 'renovar') { rotar($c, true); avisar($c); $msg = 'Contraseñas renovadas. Todas las sesiones se han cerrado.'; }
+      if ($accion === 'activar') { rotar($c, true); $c['activo'] = true; avisar($c); $msg = 'Contraseña activada: desde ahora la app la pide. Empieza un periodo de 15 días.'; }
+      elseif ($accion === 'desactivar') { $c['activo'] = false; $msg = 'Contraseña desactivada: la app se abre sin pedirla.'; }
+      elseif ($accion === 'renovar') { rotar($c, true); avisar($c); $msg = 'Contraseñas renovadas. Todas las sesiones se han cerrado.'; }
       elseif ($accion === 'email') { $c['email'] = trim((string)($_POST['email'] ?? '')); $msg = 'Email guardado.'; }
       elseif ($accion === 'probar') { avisar($c); $msg = !empty($c['ultimo_aviso']['ok']) ? 'Email de prueba enviado.' : 'El servidor no pudo enviar el email.'; }
       elseif ($accion === 'token') {
@@ -276,8 +292,14 @@ if (isset($_GET['admin'])) {
     . ($tok ? '<div class="fila"><form method="post">' . $csrf . '<input type="hidden" name="accion" value="probar_github"><button class="secundario">Comprobar acceso</button></form>'
       . '<form method="post" onsubmit="return confirm(\'¿Borrar el token?\')">' . $csrf . '<input type="hidden" name="accion" value="quitar_token"><button class="secundario">Borrar token</button></form></div>' : '')
     . '</div>';
+  $activo = !empty($c['activo']);
+  $interruptor = '<div class="' . ($activo ? 'ok' : 'error') . '" style="margin-top:8px"><b>Contraseña para monitores: ' . ($activo ? 'ACTIVADA' : 'DESACTIVADA') . '</b><br>'
+    . ($activo ? 'La app pide la contraseña y la cambia sola cada 15 días.' : 'La app se abre sin contraseña. Al activarla empieza un periodo de 15 días con una contraseña nueva.') . '</div>'
+    . '<form method="post"' . ($activo ? ' onsubmit="return confirm(\'¿Desactivar? La app se abrirá sin contraseña.\')"' : '') . '>' . $csrf
+    . '<input type="hidden" name="accion" value="' . ($activo ? 'desactivar' : 'activar') . '"><div class="fila"><button class="' . ($activo ? 'secundario' : 'primario') . '" style="width:auto">'
+    . ($activo ? 'Desactivar la contraseña' : 'Activar la contraseña') . '</button></div></form>';
   pagina('Administración', '<div data-ancha></div><h1>Acceso de monitores</h1>'
-    . ($msg ? '<div class="ok">' . h($msg) . '</div>' : '') . ($err ? '<div class="error">' . h($err) . '</div>' : '')
+    . ($msg ? '<div class="ok">' . h($msg) . '</div>' : '') . ($err ? '<div class="error">' . h($err) . '</div>' : '') . $interruptor
     . '<p>Contraseña actual, válida hasta el <b>' . h(fecha($fin)) . '</b>:</p><div class="clave">' . h($c['clave']) . '</div>'
     . '<p>Próxima contraseña, desde el <b>' . h(fecha($fin)) . '</b>. Puedes enviarla al equipo antes del cambio:</p><div class="clave">' . h($c['siguiente']) . '</div>'
     . '<label for="msj">Mensaje para el grupo</label><textarea id="msj" readonly>' . h($whatsapp . "\n" . $whatsSig) . '</textarea>'
@@ -294,6 +316,10 @@ if (isset($_GET['admin'])) {
 }
 
 // ---------- monitores ----------
+if (empty($c['activo'])) {
+  if (isset($_GET['salir'])) { header('Location: index.php'); exit; }
+  servirApp(false);
+}
 if (isset($_GET['salir'])) {
   setcookie('pb_acceso', '', ['expires' => 1, 'path' => '/', 'secure' => $HTTPS, 'httponly' => true, 'samesite' => 'Lax']);
   header('Location: index.php'); exit;
@@ -312,7 +338,4 @@ if (!monitorDentro($c)) {
 }
 
 // ---------- la app ----------
-define('PB_OK', true);
-header('Content-Type: text/html; charset=utf-8');
-header('Cache-Control: private, no-cache');
-echo require __DIR__ . '/app.php';
+servirApp(true);
