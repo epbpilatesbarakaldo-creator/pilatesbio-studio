@@ -13,6 +13,7 @@ Registro: `pilatesbio-actualizar.log` en la raíz de la suscripción.
 
 `scripts/publicar.sh` empaqueta la rama `deploy` así: la app va dentro de `app.php` (responde 403 si se pide directamente), `index.php` comprueba el acceso y `index.html` solo redirige a `index.php` (el actualizador exige que exista).
 
+- **Interruptor:** la contraseña está desactivada hasta que el administrador la activa en el panel («Activar la contraseña»); mientras tanto la app se abre sin pedirla. Al activarla empieza un periodo de 15 días con una contraseña nueva.
 - Contraseña compartida para los monitores que cambia sola cada 15 días; al cambiar, todas las sesiones caducan.
 - Panel de administración: `https://estudiopilatesbarakaldo.es/app-pilates/index.php?admin` (contraseña actual, la siguiente para enviarla antes del cambio, «Renovar ahora», aviso por email y cambio de contraseña de administrador).
 - Alta inicial, una sola vez: se pide un código de alta que no está en el repositorio (solo su SHA-256 en `index.php`).

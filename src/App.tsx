@@ -71,7 +71,7 @@ export default function App() {
           ))}
         </nav>
         <div className="mt-auto text-xs text-slate-400">Estudio Pilates Barakaldo · herramienta de estudio<br />Versión {__VERSION__}
-          {/\/app-pilates/.test(location.pathname) && <a href="index.php?salir" className="mt-2 block font-medium text-slate-300 underline">Cerrar sesión</a>}</div>
+          {(window as any).PB_ACCESO && <a href="index.php?salir" className="mt-2 block font-medium text-slate-300 underline">Cerrar sesión</a>}</div>
       </aside>
 
       <div className="min-w-0 flex-1">
@@ -95,7 +95,7 @@ export default function App() {
           {vista === 'tutor' && <Tutor g={g} setG={setG} />}
           <footer className="mt-10 border-t border-slate-200 pt-4 text-xs text-slate-500 print:hidden">
             <b>Aviso legal:</b> PilatesBio Studio es una herramienta de apoyo profesional para instructores. No sustituye el diagnóstico ni la prescripción de un médico o fisioterapeuta. Los cálculos biomecánicos son modelos simplificados con fines formativos.
-            <span className="mt-1 block">Versión {__VERSION__}{/\/app-pilates/.test(location.pathname) && <> · <a href="index.php?salir" className="font-medium underline">Cerrar sesión</a></>}</span>
+            <span className="mt-1 block">Versión {__VERSION__}{(window as any).PB_ACCESO && <> · <a href="index.php?salir" className="font-medium underline">Cerrar sesión</a></>}</span>
           </footer>
         </main>
       </div>
