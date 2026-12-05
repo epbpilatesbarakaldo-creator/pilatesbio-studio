@@ -17,11 +17,16 @@ if re.search(rf'^\s*{FIN}(?![A-Za-z0-9_])', html, re.M):
     '<meta http-equiv="refresh" content="0; url=index.php"><title>PilatesBio Studio</title>'
     '<script>location.replace("index.php" + location.hash)</script></head>'
     '<body><a href="index.php">Entrar en PilatesBio Studio</a></body></html>\n', encoding='utf-8')
+act = (raiz / 'despliegue' / 'actualizar.php').read_text(encoding='utf-8')
+FIN2 = 'PB_ACT_FIN_R3M8'
+if re.search(rf'^\s*{FIN2}(?![A-Za-z0-9_])', act, re.M): sys.exit('Marcador de fin dentro del actualizador')
+(dest / 'actualizador.php').write_text(  # lo instala el panel de administración en _deploy/actualizar.php
+    "<?php\nif (!defined('PB_OK')) { http_response_code(403); exit; }\nreturn <<<'" + FIN2 + "'\n" + act + "\n" + FIN2 + ";\n", encoding='utf-8')
 for f in ('index.php', '.htaccess'):
     shutil.copy(raiz / 'despliegue' / 'acceso' / f, dest / f)
 import shutil as _s, subprocess
 if _s.which('php'):
-    for f in ('index.php', 'app.php'):
+    for f in ('index.php', 'app.php', 'actualizador.php'):
         r = subprocess.run(['php', '-l', str(dest / f)], capture_output=True, text=True)
         if r.returncode: sys.exit(f'Error de PHP en {f}: {r.stdout}{r.stderr}')
 print('Acceso por contraseña empaquetado:', ', '.join(sorted(p.name for p in dest.iterdir())))

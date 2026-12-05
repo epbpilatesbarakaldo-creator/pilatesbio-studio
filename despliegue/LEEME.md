@@ -1,6 +1,8 @@
 # Despliegue en Plesk sin la extensión Git
 
-`actualizar.php` va en `httpdocs/_deploy/actualizar.php`. No necesita configuración ni token (el repositorio es público).
+`actualizar.php` va en `httpdocs/_deploy/actualizar.php`. Se instala y actualiza desde el panel de administración de la app (botón «Instalar el actualizador nuevo»), que lo trae empaquetado en `app-pilates/actualizador.php` (403 si se pide directamente).
+
+Repositorio privado: el actualizador usa el token de GitHub guardado en `private/pilatesbio-github.json` (se pega en el panel de administración; token *fine-grained* de solo lectura de Contents, solo para `pilatesbio-studio`). Sin token, funciona solo si el repositorio es público. La respuesta de `?ya` dice `"via":"api"` cuando usa el token.
 
 La app lo llama al abrirse en estudiopilatesbarakaldo.es. Cada 5 minutos como mucho, consulta el último commit de la rama `deploy`; si es nuevo, descarga el zip, lo instala en `httpdocs/app-pilates/` y deja la versión anterior en `httpdocs/app-pilates.anterior/`. La app muestra entonces «Nueva versión · Recargar».
 
