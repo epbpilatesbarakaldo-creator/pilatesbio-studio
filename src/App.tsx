@@ -16,6 +16,9 @@ import Grupo from './pages/Grupo';
 import Plan from './pages/Plan';
 import Directo, { ClaseDirecto } from './pages/Directo';
 import { cx } from './components/ui';
+import { BotonCuenta, PanelCuenta } from './components/Cuenta';
+import { useCuenta } from './useCuenta';
+import { describirDatos } from './cuenta';
 
 export interface Global { equipos: string[]; nivel: number; duracion: number; pats: string[]; trimestre: number; altura: number; peso: number; fref: number; exFicha: string; simEx: string; simModo: 'uno' | 'ab'; simPat: string; recientes: string[];
   atlasSel: string; rutaSel: string; etapaSel: number; progreso: Record<string, number[]>; notas: Record<string, number>; testSel: string; evalTab: string;
@@ -24,7 +27,6 @@ export interface Global { equipos: string[]; nivel: number; duracion: number; pa
 const INICIAL: Global = { equipos: ['mat', 'reformer', 'cadillac', 'silla', 'barrel'], nivel: 2, duracion: 45, pats: [], trimestre: 2, altura: 170, peso: 68, fref: FREF_DEFAULT, exFicha: 'mat_hundred', simEx: 'ref_footwork', simModo: 'uno', simPat: '', recientes: [],
   atlasSel: 'gluteo_medio', rutaSel: '', etapaSel: 0, progreso: {}, notas: {}, testSel: '', evalTab: 'tests',
   tipoClase: 'general', modoGen: 'sesion', diasSemana: { Lunes: 'general', 'Miércoles': 'core', Viernes: 'movilidad' }, extraPrior: [], extraEvitar: [], valoracionNombre: '', valoraciones: [], cadenaSel: 'lps', atlasModo: 'estructuras', casoResSel: '', directo: null, fundSel: 'respiracion', fundHechos: [], videos: {}, grupoAlumnos: [], grupoClase: [], plan: null };
-const CLAVE = 'pilatesbio-studio-v5';
 
 const VISTAS = [
   { id: 'laboratorio', l: 'Laboratorio', largo: 'Laboratorio de rutas', icon: Map },
@@ -44,11 +46,11 @@ const VISTAS = [
 const vistaDeHash = () => (VISTAS.some((v) => v.id === location.hash.slice(1)) || location.hash === '#directo' ? location.hash.slice(1) : 'laboratorio');
 
 export default function App() {
-  const [g, setGState] = useState<Global>(() => {
-    try { return { ...INICIAL, ...JSON.parse(localStorage.getItem(CLAVE) || '{}') }; } catch { return INICIAL; }
-  });
-  const setG = (p: Partial<Global>) => setGState((s) => ({ ...s, ...p }));
-  useEffect(() => { try { localStorage.setItem(CLAVE, JSON.stringify(g)); } catch { /* sin almacenamiento */ } }, [g]);
+  // Datos de la app: en el navegador y, si el monitor entra en «Mi cuenta», también en el servidor del estudio
+  const cuenta = useCuenta<Global>(INICIAL, describirDatos);
+  const { g, setG } = cuenta;
+  const [verCuenta, setVerCuenta] = useState(false);
+  useEffect(() => { if (cuenta.pasar) setVerCuenta(true); }, [cuenta.pasar]);
 
   const [vista, setVista] = useState(vistaDeHash);
   // En la web del estudio, comprueba si hay versión nueva publicada en GitHub
@@ -70,12 +72,15 @@ export default function App() {
               <v.icon className="h-5 w-5" />{v.largo}</a>
           ))}
         </nav>
-        <div className="mt-auto text-xs text-slate-400">Estudio Pilates Barakaldo · herramienta de estudio<br />Versión {__VERSION__}
+        <BotonCuenta c={cuenta} onClick={() => setVerCuenta(true)} className="mt-auto mb-3 w-full text-slate-200 hover:bg-slate-800" />
+        <div className={cx('text-xs text-slate-400', !(cuenta.disponible || cuenta.cuenta) && 'mt-auto')}>Estudio Pilates Barakaldo · herramienta de estudio<br />Versión {__VERSION__}
           {(window as any).PB_ACCESO && <a href="index.php?salir" className="mt-2 block font-medium text-slate-300 underline">Cerrar sesión</a>}</div>
       </aside>
 
       <div className="min-w-0 flex-1">
-        <header className="flex items-center gap-2 bg-slate-900 px-4 py-3 font-display font-bold text-white lg:hidden print:hidden"><Dumbbell className="h-5 w-5 text-cobalt-500" />PilatesBio Studio</header>
+        <header className="flex items-center gap-2 bg-slate-900 px-4 py-2 font-display font-bold text-white lg:hidden print:hidden"><Dumbbell className="h-5 w-5 text-cobalt-500" />PilatesBio Studio
+          <BotonCuenta c={cuenta} onClick={() => setVerCuenta(true)} className="-mr-2 ml-auto font-sans text-slate-200 hover:bg-slate-800" /></header>
+        <PanelCuenta c={cuenta} abierto={verCuenta} onCerrar={() => setVerCuenta(false)} />
         {nueva && <div role="status" className="sticky top-0 z-20 flex items-center justify-center gap-3 bg-emerald-600 print:hidden px-4 py-2 text-sm font-medium text-white">Hay una versión nueva de la app
           <button onClick={() => location.reload()} className="min-h-[36px] rounded-lg bg-white/20 px-3 hover:bg-white/30">Recargar</button></div>}
         <main className="mx-auto max-w-7xl px-4 pb-28 pt-6 sm:px-6 lg:pb-10">
