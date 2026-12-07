@@ -37,7 +37,8 @@
     "aduccion_cadera": "Aducción de cadera o cruce de la línea media",
     "carga_tobillo": "Carga sobre tobillo y antepié (flexión plantar con resistencia)",
     "flexion_espinal": "Flexión de columna hasta el rango final, aunque sea sin carga",
-    "impacto": "Saltos y aterrizajes (jumpboard): carga de impacto en tobillo, rodilla y suelo pélvico"
+    "impacto": "Saltos y aterrizajes (jumpboard): carga de impacto en tobillo, rodilla y suelo pélvico",
+    "extension_cadera_final": "Extensión de cadera por detrás de la línea del cuerpo (zancadas, splits y estiramientos de psoas)"
   },
   "muelles": {
     "referencia": "rojo",
@@ -3209,7 +3210,8 @@
         "asimetrico",
         "cadena_cerrada_mmii",
         "apoyo_manos_carga_parcial",
-        "carga_tobillo"
+        "carga_tobillo",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null,
@@ -8281,7 +8283,8 @@
       ],
       "tags": [
         "cadena_cerrada_mmii",
-        "asimetrico"
+        "asimetrico",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null,
@@ -8398,7 +8401,8 @@
         "cadena_cerrada_mmii",
         "monopodal_carga",
         "flexion_rodilla_profunda_carga",
-        "asimetrico"
+        "asimetrico",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null,
@@ -11826,7 +11830,8 @@
       "tags": [
         "cadena_cerrada_mmii",
         "asimetrico",
-        "monopodal_carga"
+        "monopodal_carga",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null,
@@ -11967,7 +11972,8 @@
         "cadena_cerrada_mmii",
         "gluteo_medio",
         "asimetrico",
-        "apoyo_manos_carga_parcial"
+        "apoyo_manos_carga_parcial",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null
@@ -12327,7 +12333,8 @@
       ],
       "tags": [
         "rodillas_apoyo",
-        "asimetrico"
+        "asimetrico",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null
@@ -13706,7 +13713,8 @@
       "tags": [
         "cadena_cerrada_mmii",
         "asimetrico",
-        "monopodal_carga"
+        "monopodal_carga",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null,
@@ -17312,7 +17320,8 @@
         "cuádriceps (alargamiento)"
       ],
       "tags": [
-        "asimetrico"
+        "asimetrico",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null
@@ -26069,7 +26078,8 @@
       "tags": [
         "supino",
         "asimetrico",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null
@@ -26914,7 +26924,8 @@
       ],
       "tags": [
         "cadena_cerrada_mmii",
-        "asimetrico"
+        "asimetrico",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null,
@@ -27255,7 +27266,8 @@
       "tags": [
         "rodillas_apoyo",
         "asimetrico",
-        "control_neutro"
+        "control_neutro",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null
@@ -28873,7 +28885,8 @@
       "tags": [
         "supino",
         "asimetrico",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "extension_cadera_final"
       ],
       "biomecanica": {
         "simulador": null
@@ -30400,9 +30413,9 @@
     },
     {
       "id": "protesis_cadera",
-      "nombre": "Prótesis de cadera",
+      "nombre": "Prótesis de cadera (abordaje posterior)",
       "region": "Cadera",
-      "perfil": "Precauciones según el abordaje quirúrgico (posterior habitual)",
+      "perfil": "Precauciones del abordaje posterior: flexión de más de 90°, aducción y rotación interna. Seguir siempre lo que indique el cirujano: si no pone restricciones (la evidencia no muestra más luxaciones sin ellas), trabajar como artrosis de cadera con carga progresiva",
       "banderas_rojas": [
         "Dolor brusco o sensación de luxación",
         "Signos de infección o trombosis"
@@ -30447,7 +30460,111 @@
       "progresion": "Respetar las precauciones del cirujano → fuerza → equilibrio",
       "alias": [
         "protesis de cadera",
-        "artroplastia de cadera"
+        "artroplastia de cadera",
+        "protesis de cadera posterior",
+        "abordaje posterior"
+      ]
+    },
+    {
+      "id": "protesis_cadera_anterior",
+      "nombre": "Prótesis de cadera (abordaje anterior)",
+      "region": "Cadera",
+      "perfil": "Precauciones del abordaje anterior: extensión de cadera por detrás del cuerpo combinada con rotación externa. Seguir siempre lo que indique el cirujano: si no pone restricciones, trabajar como artrosis de cadera con carga progresiva",
+      "banderas_rojas": [
+        "Dolor brusco o sensación de luxación",
+        "Signos de infección o trombosis",
+        "Hormigueo en la cara anterior del muslo que no mejora"
+      ],
+      "excluir": {
+        "tags": [
+          "extension_cadera_final",
+          "impacto"
+        ],
+        "motivo": "Riesgo de luxación anterior con la extensión de cadera por detrás del cuerpo y rotación externa (zancadas, splits, estiramientos de psoas) en las primeras semanas o mientras el cirujano lo indique; las actividades de impacto se desaconsejan para proteger el implante"
+      },
+      "precaucion": [
+        {
+          "tags": [
+            "monopodal_carga"
+          ],
+          "modificacion": "Con apoyo"
+        },
+        {
+          "tags": [
+            "prono"
+          ],
+          "modificacion": "Sin rotación externa de la pierna operada al extender la cadera"
+        },
+        {
+          "tags": [
+            "rodar_columna"
+          ],
+          "modificacion": "Evitar (manual del estudio)"
+        }
+      ],
+      "limites": {
+        "dolor_max_eva": 3
+      },
+      "sustituciones": {
+        "ref_lunge": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "ref_hip_flexor_kneeling": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "bar_hip_flexor_stretch": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "sc_hip_flexor_stretch": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "mat_hip_flexor_kneeling": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "acc_rulo_psoas": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "ref_arabesque": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "ref_scooter": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "ref_front_splits": {
+          "por": "fund_sentadilla_pared",
+          "tipo": "ejercicio"
+        },
+        "ref_reverse_lunge": {
+          "por": "fund_sentadilla_pared",
+          "tipo": "ejercicio"
+        },
+        "chair_lunge_pedal": {
+          "por": "fund_sentadilla_pared",
+          "tipo": "ejercicio"
+        },
+        "mat_lunge_static": {
+          "por": "fund_sentadilla_pared",
+          "tipo": "ejercicio"
+        }
+      },
+      "priorizar": [
+        "gluteo_medio",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "progresion": "Respetar las precauciones del cirujano → fuerza de glúteo y cuádriceps → extensión de cadera hasta la línea del cuerpo → equilibrio",
+      "alias": [
+        "protesis de cadera anterior",
+        "abordaje anterior",
+        "artroplastia de cadera anterior"
       ]
     },
     {

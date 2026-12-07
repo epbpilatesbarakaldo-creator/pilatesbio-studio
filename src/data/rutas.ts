@@ -89,8 +89,8 @@ export const RUTAS: Ruta[] = [
     biomecanica: { ejercicios: ['fund_arcos_femur', 'mat_one_leg_circle', 'mat_side_up_down', 'ref_feet_in_straps'],
       ideas: ['Disociación: mover el fémur sin mover la pelvis es la base de Arcos de fémur y One Leg Circle.',
         'La aducción comprime el tendón glúteo contra el trocánter.', 'La flexión profunda con aducción y rotación interna provoca el choque femoroacetabular.'] },
-    patologia: { pats: ['artrosis_cadera', 'bursitis_trocanterea', 'choque_femoroacetabular', 'protesis_cadera', 'pubalgia'],
-      ideas: ['En prótesis con abordaje posterior: nada de flexión por encima de 90° ni aducción.', 'En tendinopatía glútea, no tumbarse sobre el lado afectado.'] },
+    patologia: { pats: ['artrosis_cadera', 'bursitis_trocanterea', 'choque_femoroacetabular', 'protesis_cadera', 'protesis_cadera_anterior', 'pubalgia'],
+      ideas: ['En prótesis con abordaje posterior: nada de flexión por encima de 90° ni aducción; con abordaje anterior: nada de extensión por detrás del cuerpo con rotación externa. Manda siempre lo que indique el cirujano.', 'En tendinopatía glútea, no tumbarse sobre el lado afectado.'] },
     clase: { pats: ['protesis_cadera'], consejos: ['Sin flexión de más de 90° ni cruzar la línea media', 'Cojín entre rodillas en decúbito lateral', 'Glúteo medio antes que carga monopodal'] },
     test: [
       Q('¿Qué músculo nivela la pelvis en apoyo monopodal?', ['Glúteo medio', 'Psoas ilíaco', 'Isquiosurales', 'Recto femoral'], 'Si falla, cae la pelvis contraria (Trendelenburg).'),

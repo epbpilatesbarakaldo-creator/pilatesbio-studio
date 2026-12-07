@@ -107,6 +107,7 @@ export const EVIDENCIA_PAT: Record<string, string[]> = {
   bursitis_trocanterea: ['mellor2018', 'grimaldi2015'],
   choque_femoroacetabular: ['griffin2016'],
   protesis_cadera: ['minnslowe2009', 'korfitsen2023'],
+  protesis_cadera_anterior: ['minnslowe2009'],
   pubalgia: ['weir2015'],
   femoropatelar: ['willy2019'],
   menisco: ['logerstedt2018'],
