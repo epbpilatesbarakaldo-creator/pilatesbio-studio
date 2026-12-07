@@ -7,6 +7,8 @@ import { efectivo } from '../engine/rules';
 import { EscapeDirecto } from '../components/Escapes';
 import { PreguntasCorregir } from '../components/Sahrmann';
 import { vecino } from '../engine/escaleras';
+import { limiteDolor } from '../engine/dolor';
+import { SemaforoDolor } from '../components/SemaforoDolor';
 import { AjusteClase, ajusteClase } from '../engine/comparar';
 import type { Global } from '../App';
 
@@ -57,6 +59,7 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
   const [corre, setCorre] = useState(false);
   const [voz, setVoz] = useState(false);
   const [auto, setAuto] = useState(false);
+  const [dolor, setDolor] = useState<Record<number, number>>({});
   const lock = useRef<any>(null);
   const salir = () => { window.speechSynthesis?.cancel(); if (document.fullscreenElement) document.exitFullscreen?.(); location.hash = clase?.volver || 'generador'; };
 
@@ -175,11 +178,17 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
           {(() => {
             const pats = PATS.filter((p) => g.pats.includes(p.id));
             const baja = vecino(ex, -1, pats), sube = vecino(ex, 1, pats);
-            if (!baja && !sube) return null;
-            return <div className="mt-4 grid gap-2 text-base sm:grid-cols-2">
-              {baja && <p className="rounded-xl bg-white/5 p-3"><b className="text-amber-300">Si cuesta:</b> {baja.nombre}</p>}
-              {sube && <p className="rounded-xl bg-white/5 p-3"><b className="text-emerald-300">Si le sobra:</b> {sube.nombre}</p>}
-            </div>;
+            return <>
+              {(baja || sube) && <div className="mt-4 grid gap-2 text-base sm:grid-cols-2">
+                {baja && <p className="rounded-xl bg-white/5 p-3"><b className="text-amber-300">Si cuesta:</b> {baja.nombre}</p>}
+                {sube && <p className="rounded-xl bg-white/5 p-3"><b className="text-emerald-300">Si le sobra:</b> {sube.nombre}</p>}
+              </div>}
+              <details className="mt-3 rounded-xl bg-white/5 p-3" open={dolor[i] !== undefined}>
+                <summary className="cursor-pointer text-base font-medium">Semáforo de dolor</summary>
+                <SemaforoDolor oscuro limite={limiteDolor(pats)} durante={dolor[i]} bajar={baja?.nombre}
+                  onDurante={(n) => setDolor((d) => { const c = { ...d }; if (n === undefined) delete c[i]; else c[i] = n; return c; })} />
+              </details>
+            </>;
           })()}
           {ex.errores?.length > 0 && <p className="mt-4 text-sm text-slate-400"><b className="text-slate-300">Vigila:</b> {ex.errores.slice(0, 2).join(' · ')}</p>}
         </section>

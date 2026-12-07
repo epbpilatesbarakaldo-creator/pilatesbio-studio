@@ -5,9 +5,12 @@ import { resolver, type Resuelto } from '../engine/rules';
 import { planMensual, patsPorIds, SEMANAS } from '../engine/plan';
 import { TIPOS } from '../data/clase';
 import { BotonCopiar, Card, Titulo, cx } from '../components/ui';
+import { limiteDolor, semaforo, type Despues } from '../engine/dolor';
+import { SemaforoDolor } from '../components/SemaforoDolor';
 import type { Global } from '../App';
 
-export type Registro = { estado: 'hecha' | 'molestia' | 'dolor'; nota?: string };
+export type Registro = { estado: 'hecha' | 'molestia' | 'dolor'; nota?: string; dolor?: number; a24h?: Despues };
+const ESTADO_COLOR = { verde: 'hecha', ambar: 'molestia', rojo: 'dolor' } as const;
 export interface PlanGuardado {
   para: string; pats: string[]; trimestre: number; dias: number; nivel: number; duracion: number; tipo: string; creado: string;
   semanas: { sesiones: { lista: { id: string; variante?: string }[]; notas: Record<string, string>; repetidos: string[]; registro?: Registro }[] }[];
@@ -47,8 +50,12 @@ export default function Plan({ g, setG }: { g: Global; setG: (p: Partial<Global>
   const avisos = useMemo(() => {
     if (!plan) return [] as string[];
     const out: string[] = [];
+    const lim = limiteDolor(patsPorIds(plan.pats));
     plan.semanas.forEach((s, i) => s.sesiones.forEach((x, j) => {
-      if (x.registro?.estado === 'dolor') out.push(`Semana ${i + 1}, sesión ${j + 1}: dolor. No avances: repite la semana ${Math.max(1, i)} con la versión fácil y, si persiste, deriva al médico o fisioterapeuta.`);
+      if (x.registro?.dolor !== undefined) {
+        const sm = semaforo(x.registro.dolor, x.registro.a24h, lim);
+        if (sm.accion !== 'subir' && (sm.color !== 'verde')) out.push(`Semana ${i + 1}, sesión ${j + 1}: ${sm.titulo.toLowerCase()}. ${sm.texto}`);
+      } else if (x.registro?.estado === 'dolor') out.push(`Semana ${i + 1}, sesión ${j + 1}: dolor. No avances: repite la semana ${Math.max(1, i)} con la versión fácil y, si persiste, deriva al médico o fisioterapeuta.`);
       else if (x.registro?.estado === 'molestia') out.push(`Semana ${i + 1}, sesión ${j + 1}: molestia. Mantén esta semana una sesión más antes de avanzar.`);
     }));
     return out;
@@ -127,6 +134,17 @@ export default function Plan({ g, setG }: { g: Global; setG: (p: Partial<Global>
                         <button key={e} onClick={() => registrar(i, j, act ? undefined : { estado: e, nota: ses.registro?.nota })} aria-pressed={act}
                           className={cx('inline-flex min-h-[40px] items-center gap-1 rounded-lg px-3 text-sm', act ? R.c : 'border border-slate-200 hover:border-slate-400')}><R.I className="h-4 w-4" />{R.t}</button>); })}
                     </div>
+                    <SemaforoDolor limite={limiteDolor(patsPorIds(plan.pats))} durante={ses.registro?.dolor} despues={ses.registro?.a24h}
+                      onDurante={(n) => {
+                        const r = { ...(ses.registro || { estado: 'hecha' as const }), dolor: n };
+                        if (n !== undefined) r.estado = ESTADO_COLOR[semaforo(n, r.a24h, limiteDolor(patsPorIds(plan.pats))).color];
+                        registrar(i, j, r);
+                      }}
+                      onDespues={(d) => {
+                        const r = { ...(ses.registro || { estado: 'hecha' as const }), a24h: d };
+                        if (r.dolor !== undefined) r.estado = ESTADO_COLOR[semaforo(r.dolor, d, limiteDolor(patsPorIds(plan.pats))).color];
+                        registrar(i, j, r);
+                      }} />
                     {ses.registro && <label className="mt-2 block"><span className="sr-only">Nota de la sesión</span>
                       <input value={ses.registro.nota || ''} onChange={(e) => registrar(i, j, { ...ses.registro!, nota: e.target.value.slice(0, 160) })} placeholder="Nota breve (qué molestó, qué progresar…)" className="min-h-[44px] w-full rounded-lg border border-slate-200 px-3 text-base" /></label>}
                   </div>}
@@ -134,7 +152,7 @@ export default function Plan({ g, setG }: { g: Global; setG: (p: Partial<Global>
             })}</div>
           </Card></li>
         ))}</ol>
-        <p className="mt-4 text-xs text-slate-500">El plan y los registros se guardan solo en este dispositivo. Usa iniciales o alias.</p>
+        <p className="mt-4 text-xs text-slate-500">El plan y los registros se guardan en este dispositivo y, si has entrado con tu cuenta de monitor, cifrados en el servidor del estudio. Usa iniciales o alias.</p>
       </>}
     </div>
   );
