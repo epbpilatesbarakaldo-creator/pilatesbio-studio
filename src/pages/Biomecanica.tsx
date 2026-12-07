@@ -153,7 +153,7 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
                 <ul className="space-y-1 text-sm">{ci.sust.map(({ p, por }) => <li key={p.id}><b>{p.nombre}</b> <span className="text-slate-500">→ {por}</span></li>)}</ul></section>
               <section><h3 className="mb-2 font-semibold text-amber-700">Con precaución en {ci.prec.length}</h3>
                 <ul className="space-y-1 text-sm">{ci.prec.map(({ p, txt }) => <li key={p.id}><b>{p.nombre}</b> <span className="text-slate-500">· {txt}</span></li>)}</ul></section>
-              <p className="text-xs text-slate-500">Seguro en las {42 - ci.excl.length - ci.sust.length - ci.prec.length} patologías restantes según las reglas actuales.</p>
+              <p className="text-xs text-slate-500">Seguro en las {PATS.length - ci.excl.length - ci.sust.length - ci.prec.length} patologías restantes según las reglas actuales.</p>
             </div>
           )}
           {tab === 7 && (

@@ -1,3 +1,5 @@
+import { EX, PATS } from '../data';
+import { CASOS_RESUELTOS } from '../data/casosResueltos';
 import React, { useEffect, useRef, useState } from 'react';
 import { Bot, Send, User, Sparkles, Square, BookOpen, Cpu, RotateCcw } from 'lucide-react';
 import { responder, SUGERENCIAS } from '../engine/tutor';
@@ -137,7 +139,7 @@ export default function Tutor({ g, setG }: { g: Global; setG: (p: Partial<Global
   };
 
   const sub = sample === undefined ? 'Comprobando si Claude está disponible…'
-    : sample ? 'Responde con Claude usando las fichas de la app (159 ejercicios, 42 patologías, 42 casos resueltos, atlas y cadenas) y el motor de reglas. Siempre en tres partes.'
+    : sample ? `Responde con Claude usando las fichas de la app (${EX.length} ejercicios, ${PATS.length} patologías, ${CASOS_RESUELTOS.length} casos resueltos, atlas y cadenas) y el motor de reglas. Siempre en tres partes.`
     : 'Responde con reglas locales sobre los ejercicios y patologías de la base. La IA funciona cuando abres la app dentro de Claude.';
 
   return (

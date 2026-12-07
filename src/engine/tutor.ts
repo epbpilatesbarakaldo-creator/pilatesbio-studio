@@ -95,7 +95,7 @@ export function responder(pregunta: string): Respuesta {
   if (best && bestScore > 0) return best;
   return {
     titulo: 'No tengo una respuesta específica',
-    analisis: 'Puedo razonar sobre los 159 ejercicios y las 42 patologías y poblaciones de la base (Mat del manual del estudio, Reformer, Cadillac, Silla y Barrel) y sobre hernia discal, escoliosis, síndrome femoropatelar, inestabilidad escapular y embarazo.',
+    analisis: `Puedo razonar sobre los ${EX.length} ejercicios y las ${PATS.length} patologías y poblaciones de la base (Mat del manual del estudio, Reformer, Cadillac, Silla y Barrel) y sobre hernia discal, escoliosis, síndrome femoropatelar, inestabilidad escapular y embarazo.`,
     riesgo: 'Fuera de la base no doy recomendaciones clínicas para no inventar.',
     adaptacion: 'Prueba con un ejercicio y una patología, por ejemplo: “¿Puedo hacer Swimming en embarazo?”.',
   };
