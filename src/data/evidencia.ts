@@ -1,5 +1,5 @@
 // Referencias científicas de patologías y articulaciones.
-// Cada PMID se ha comprobado en PubMed (autor, año, revista y título) el 30/11/2026.
+// Cada PMID se ha comprobado en PubMed (autor, año, revista y título) el 30/11/2026; las añadidas en la revisión de diciembre, el 07/12/2026.
 // Si se añade una referencia nueva, verificarla antes en https://pubmed.ncbi.nlm.nih.gov/<PMID>/
 
 export interface Referencia { pmid: string; autor: string; ano: number; revista: string; titulo: string; tipo: string; doi?: string }
@@ -53,6 +53,11 @@ export const REFS: Record<string, Referencia> = {
   macfarlane2017: R('27377815', 'Macfarlane GJ et al.', 2017, 'Ann Rheum Dis', 'Recomendaciones EULAR', 'EULAR revised recommendations for the management of fibromyalgia'),
   engelbert2017: R('28306230', 'Engelbert RH et al.', 2017, 'Am J Med Genet C Semin Med Genet', 'Revisión', 'The evidence-based rationale for physical therapy treatment of children, adolescents, and adults diagnosed with joint hypermobility syndrome/hypermobile Ehlers Danlos syndrome'),
   cook2009: R('18812414', 'Cook JL, Purdam CR', 2009, 'Br J Sports Med', 'Modelo teórico', 'Is tendon pathology a continuum? A pathology model to explain the clinical presentation of load-induced tendinopathy'),
+  korfitsen2023: R('37039064', 'Korfitsen CB et al.', 2023, 'Acta Orthop', 'Revisión sistemática y metaanálisis', 'Hip precautions after posterior-approach total hip arthroplasty among patients with primary hip osteoarthritis do not influence early recovery: a systematic review and meta-analysis of randomized and non-randomized studies with 8,835 patients', '10.2340/17453674.2023.11958'),
+  panther2026: R('41186026', 'Freddie Fu Panther Symposium Expert Group', 2026, 'Knee Surg Sports Traumatol Arthrosc', 'Consenso de expertos', 'Freddie Fu Panther Symposium Expert Group 2024: Rehabilitation and return to sport after anterior cruciate ligament reconstruction Part 1: Early and intermediate phases of rehabilitation'),
+  oneill2019: R('29974171', "O'Neill S et al.", 2019, 'Knee Surg Sports Traumatol Arthrosc', 'Estudio de cohorte', 'Acute sensory and motor response to 45-s heavy isometric holds for the plantar flexors in patients with Achilles tendinopathy', '10.1007/s00167-018-5050-z'),
+  silbernagel2007: R('17307888', 'Silbernagel KG et al.', 2007, 'Am J Sports Med', 'Ensayo clínico aleatorizado', 'Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy: a randomized controlled study', '10.1177/0363546506298279'),
+  brookewavell2022: R('35577538', 'Brooke-Wavell K et al.', 2022, 'Br J Sports Med', 'Consenso (Royal Osteoporosis Society)', 'Strong, steady and straight: UK consensus statement on physical activity and exercise for osteoporosis'),
   rio2015: R('25979840', 'Rio E et al.', 2015, 'Br J Sports Med', 'Ensayo clínico', 'Isometric exercise induces analgesia and reduces inhibition in patellar tendinopathy'),
   wilke2016: R('26281953', 'Wilke J et al.', 2016, 'Arch Phys Med Rehabil', 'Revisión sistemática', 'What is evidence-based about myofascial chains: a systematic review'),
   wilke1999: R('10222525', 'Wilke HJ et al.', 1999, 'Spine (Phila Pa 1976)', 'Estudio in vivo', 'New in vivo measurements of pressures in the intervertebral disc in daily life'),
@@ -101,27 +106,27 @@ export const EVIDENCIA_PAT: Record<string, string[]> = {
   artrosis_cadera: ['bannuru2019', 'kolasinski2020'],
   bursitis_trocanterea: ['mellor2018', 'grimaldi2015'],
   choque_femoroacetabular: ['griffin2016'],
-  protesis_cadera: ['minnslowe2009'],
+  protesis_cadera: ['minnslowe2009', 'korfitsen2023'],
   pubalgia: ['weir2015'],
   femoropatelar: ['willy2019'],
   menisco: ['logerstedt2018'],
   protesis_rodilla: ['jette2020'],
-  lca: ['vanmelick2016'],
+  lca: ['vanmelick2016', 'panther2026'],
   cintilla_iliotibial: ['sanchez2024'],
   esguince_tobillo: ['vuurberg2018'],
-  tendinopatia_aquilea: ['martin2018', 'cook2009'],
+  tendinopatia_aquilea: ['martin2018', 'cook2009', 'silbernagel2007', 'oneill2019'],
   fascitis_plantar: ['martin2014', 'mckeon2015'],
   hallux_valgus: ['nix2010', 'mckeon2015'],
   embarazo: ['mottola2018', 'acog2020'],
   posparto: ['acog2020', 'benjamin2014', 'dumoulin2018'],
   suelo_pelvico: ['dumoulin2018'],
-  osteoporosis: ['giangregorio2014', 'watson2018'],
+  osteoporosis: ['giangregorio2014', 'watson2018', 'brookewavell2022'],
   sarcopenia: ['cruzjentoft2019'],
   menopausia: ['watson2018', 'giangregorio2014'],
   dolor_cronico: ['geneen2017', 'hayden2021', 'wells2013'],
   fibromialgia: ['macfarlane2017'],
   hipermovilidad: ['engelbert2017'],
-  tendinopatias: ['cook2009', 'rio2015'],
+  tendinopatias: ['cook2009', 'rio2015', 'oneill2019', 'silbernagel2007'],
   fascia: ['wilke2016'],
 };
 
