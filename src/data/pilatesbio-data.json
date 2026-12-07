@@ -526,12 +526,21 @@
         "gluteo_medio",
         "asimetrico",
         "control_neutro",
-        "decubito_lateral"
+        "decubito_lateral",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "mat_side_kick_90",
+          "descripcion": "Patada adelante solo hasta 90° de flexión de cadera",
+          "elimina_tags": [
+            "flexion_cadera_profunda"
+          ]
+        }
+      ],
       "claves": [
         "Pelvis apilada",
         "Cintura despegada del suelo"
@@ -931,6 +940,13 @@
           "anade_tags": [
             "asimetrico"
           ]
+        },
+        {
+          "id": "chair_seated_pumping_rango_corto",
+          "descripcion": "Rango corto: el pedal no sube del todo (flexión de rodilla ≤60°)",
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
         }
       ],
       "claves": [
@@ -3371,14 +3387,23 @@
       "tags": [
         "supino",
         "control_neutro",
-        "palanca_larga_piernas"
+        "palanca_larga_piernas",
+        "aduccion_cadera"
       ],
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 60,
         "flexion_rodilla_deg": 0
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "leg_springs_sin_cruzar",
+          "descripcion": "Círculos sin cruzar la línea media",
+          "elimina_tags": [
+            "aduccion_cadera"
+          ]
+        }
+      ],
       "claves": [
         "Sacro pesado"
       ],
@@ -7284,7 +7309,15 @@
         "flexion_rodilla_inicial_deg": 90,
         "flexion_rodilla_final_deg": 0
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "ref_footwork_unipodal_rango_corto",
+          "descripcion": "Tope alto: flexión inicial ≤60°",
+          "parametros": {
+            "flexion_rodilla_inicial_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Pelvis nivelada",
         "Rodilla alineada con el segundo dedo"
@@ -9297,7 +9330,15 @@
         "flexion_rodilla_inicial_deg": 90,
         "pie": "dedos"
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "ref_footwork_v_rango_corto",
+          "descripcion": "Tope alto: flexión inicial ≤60°",
+          "parametros": {
+            "flexion_rodilla_inicial_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Talones juntos y rodillas sobre los dedos",
         "Empuja desde los isquios sin perder el neutro"
@@ -9363,7 +9404,15 @@
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "ref_footwork_segunda_rango_corto",
+          "descripcion": "Tope alto: flexión inicial ≤60°",
+          "parametros": {
+            "flexion_rodilla_inicial_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Rodillas en la dirección de los dedos",
         "Sacro pesado sobre el carro"
@@ -12712,7 +12761,15 @@
         "simulador": "pedal_silla",
         "flexion_rodilla_deg": 90
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "chair_footwork_heels_rango_corto",
+          "descripcion": "Rango corto: el pedal no sube del todo (flexión de rodilla ≤60°)",
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Sentado en el borde con la columna vertical",
         "Rodillas sobre el segundo dedo"
@@ -12772,7 +12829,15 @@
         "simulador": "pedal_silla",
         "flexion_rodilla_deg": 90
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "chair_footwork_v_rango_corto",
+          "descripcion": "Rango corto: el pedal no sube del todo (flexión de rodilla ≤60°)",
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Talones juntos y dedos separados",
         "El tronco crece mientras el pedal baja"
@@ -20723,12 +20788,21 @@
         "decubito_lateral",
         "gluteo_medio",
         "asimetrico",
-        "control_neutro"
+        "control_neutro",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "mat_side_kick_pedaleo_90",
+          "descripcion": "Patada adelante solo hasta 90° de flexión de cadera",
+          "elimina_tags": [
+            "flexion_cadera_profunda"
+          ]
+        }
+      ],
       "claves": [
         "La pierna se mantiene a la altura de la cadera",
         "El tronco no rueda"
@@ -21579,7 +21653,15 @@
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "ref_footwork_prehensil_rango_corto",
+          "descripcion": "Tope alto: flexión inicial ≤60°",
+          "parametros": {
+            "flexion_rodilla_inicial_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Los dedos rodean la barra sin agarrotarse",
         "El tobillo no se mueve"
@@ -23625,7 +23707,15 @@
         "simulador": "pedal_silla",
         "flexion_rodilla_deg": 90
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "chair_supine_footwork_rango_corto",
+          "descripcion": "Rango corto: el pedal no sube del todo (flexión de rodilla ≤60°)",
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Tumbado en el suelo frente a la Silla",
         "El sacro no se despega"
@@ -23686,7 +23776,15 @@
         "simulador": "pedal_silla",
         "flexion_rodilla_deg": 90
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "chair_supine_single_leg_rango_corto",
+          "descripcion": "Rango corto: el pedal no sube del todo (flexión de rodilla ≤60°)",
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
       "claves": [
         "La otra pierna en mesa",
         "La pelvis no rota"
@@ -25916,7 +26014,15 @@
         "simulador": "pedal_silla",
         "flexion_rodilla_deg": 90
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "chair_supine_frog_rango_corto",
+          "descripcion": "Rango corto: el pedal no sube del todo (flexión de rodilla ≤60°)",
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        }
+      ],
       "claves": [
         "Talones juntos y rodillas abiertas",
         "El sacro apoyado"
@@ -29280,7 +29386,7 @@
           "tags": [
             "rotacion_espinal"
           ],
-          "modificacion": "Rotar con elongación axial: el disco queda en descompresión y suele tolerarse sin dolor"
+          "modificacion": "Rotar con elongación axial y rango corto; suele tolerarse si no reproduce síntomas"
         },
         {
           "tags": [
@@ -29384,6 +29490,18 @@
         },
         "mat_single_straight_leg": {
           "por": "fund_dead_bug",
+          "tipo": "ejercicio"
+        },
+        "mat_seal": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "cad_short_spine": {
+          "por": "cad_bridge_bar",
           "tipo": "ejercicio"
         }
       },
@@ -29503,7 +29621,12 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "control_neutro",
         "escapula_estabilidad",
@@ -29548,7 +29671,12 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "escapula_estabilidad",
         "rotacion_espinal",
@@ -29594,7 +29722,12 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "control_neutro",
         "escapula_estabilidad",
@@ -29731,7 +29864,28 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_roll_up": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_rolling_ball": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_teaser_prep": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_seal": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "control_neutro",
         "gluteo_medio",
@@ -29776,7 +29930,12 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "control_neutro",
         "gluteo_medio",
@@ -29961,7 +30120,12 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "extension_espinal",
         "rotacion_espinal",
@@ -30645,7 +30809,7 @@
           "tags": [
             "carga_tobillo"
           ],
-          "modificacion": "Isométricos primero; dolor ≤3/10 y que no empeore al día siguiente"
+          "modificacion": "Carga progresiva tolerable (isométricos solo si alivian); dolor ≤3/10 y que no empeore a las 24 h"
         },
         {
           "tags": [
@@ -30862,6 +31026,18 @@
         "acc_fitball_extension": {
           "por": "fund_hover",
           "tipo": "ejercicio"
+        },
+        "mat_teaser_prep": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_seal": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
         }
       },
       "priorizar": [
@@ -30928,7 +31104,7 @@
           "tipo": "ejercicio"
         },
         "mat_neck_pull": {
-          "por": "fund_respiracion",
+          "por": "mat_prone_y",
           "tipo": "ejercicio"
         },
         "mat_teaser": {
@@ -31117,7 +31293,28 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_roll_up": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_rolling_ball": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_teaser_prep": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_seal": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "respiracion",
         "control_neutro",
@@ -31302,7 +31499,12 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "respiracion",
         "control_neutro"
@@ -31384,7 +31586,7 @@
           "tags": [
             "carga_tobillo"
           ],
-          "modificacion": "Isométricos primero si el tendón afectado es el de Aquiles"
+          "modificacion": "Si es el tendón de Aquiles, carga lenta y progresiva de la flexión plantar; isométricos solo si alivian"
         },
         {
           "tags": [
