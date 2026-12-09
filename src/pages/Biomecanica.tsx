@@ -8,6 +8,7 @@ import { Badge, Card, Titulo, cx } from '../components/ui';
 import { cadenasDe } from '../data/cadenas';
 import { ensenarDe, fundamentosDe, fundById } from '../engine/ensenar';
 import { modificaciones } from '../engine/modificar';
+import { PorQueMuelle } from '../components/Historia';
 import type { Global } from '../App';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -34,7 +35,7 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
 
   return (
     <div>
-      <Titulo icon={Microscope} sub="Análisis de cada ejercicio por fases: tipo de contracción, planos y ejes, física del aparato, técnica, contraindicaciones en las 42 patologías, cómo enseñarlo, modificaciones por variables, progresiones y equivalencias entre aparatos.">Biomecánica del ejercicio</Titulo>
+      <Titulo icon={Microscope} sub={`Análisis de cada ejercicio por fases: tipo de contracción, planos y ejes, física del aparato, técnica, contraindicaciones en las ${PATS.length} patologías, cómo enseñarlo, modificaciones por variables, progresiones y equivalencias entre aparatos.`}>Biomecánica del ejercicio</Titulo>
       <div className="grid gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
         <Card className="h-fit">
           <label className="relative mb-3 block"><span className="sr-only">Buscar ejercicio</span>
@@ -100,6 +101,7 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
           {tab === 1 && (
             <div className="space-y-3">
               <p className="text-sm text-slate-600">Antes de cambiar de ejercicio, ajusta una variable. Cada fila explica qué cambia en la carga; cuando el modelo lo permite, lo cuantifica.</p>
+              <PorQueMuelle ex={ex} />
               {modificaciones(ex).map((m, i) => (
                 <div key={i} className="rounded-xl border border-slate-200 p-3">
                   <div className="mb-2 flex items-center gap-2 font-semibold"><SlidersHorizontal className="h-4 w-4 text-cobalt-600" />{m.variable}</div>

@@ -10,6 +10,7 @@ import { resolver } from '../engine/rules';
 import { Badge, Card, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
 import { PRACTICA_FRASES, REFS_PRACTICA } from '../data/sahrmann';
+import { FUENTES_HISTORIA, MITOS_FRASES } from '../data/historia';
 import { CasoClaseEscapes } from '../components/Sahrmann';
 import { Evidencia } from '../components/Evidencia';
 
@@ -140,9 +141,14 @@ export default function Evaluacion({ g, setG }: { g: Global; setG: (p: Partial<G
     <div>
       <Titulo icon={GraduationCap} sub="Tests por ruta y de músculos con nota, y casos clínicos donde localizas la estructura, decides qué ejercicios están permitidos y montas la clase. Todo se corrige con las mismas reglas del generador.">Tests y casos clínicos</Titulo>
       <div className="mb-4 flex rounded-xl bg-slate-100 p-1 sm:w-fit">
-        {[['tests', 'Tests'], ['casos', 'Casos clínicos'], ['escapes', 'Por dónde se escapa']].map(([k, l]) => <button key={k} onClick={() => setG({ evalTab: k })} aria-pressed={tab === k} className={cx('min-h-[40px] flex-1 rounded-lg px-5 text-sm font-medium', tab === k ? 'bg-white shadow' : 'text-slate-600')}>{l}</button>)}
+        {[['tests', 'Tests'], ['casos', 'Casos clínicos'], ['escapes', 'Por dónde se escapa'], ['historia', 'Historia y mitos']].map(([k, l]) => <button key={k} onClick={() => setG({ evalTab: k })} aria-pressed={tab === k} className={cx('min-h-[40px] flex-1 rounded-lg px-5 text-sm font-medium', tab === k ? 'bg-white shadow' : 'text-slate-600')}>{l}</button>)}
       </div>
-      {tab === 'escapes' ? (
+      {tab === 'historia' ? (
+        <Card className="max-w-3xl"><h2 className="font-display text-xl font-semibold">Joseph Pilates: ¿verdad, falso o depende?</h2>
+          <p className="mb-3 mt-1 text-sm text-slate-600">Leyendas que se repiten en los estudios, contrastadas con lo documentado. La historia completa está en Enseñar.{g.notas.historia_mitos !== undefined && <> Tu mejor nota: <b>{g.notas.historia_mitos} %</b>.</>}</p>
+          <Test id="historia_mitos" preguntas={MITOS_FRASES} onNota={(n) => guardar('historia_mitos', n)} />
+          <p className="mt-4 text-xs text-slate-500">Fuentes: {FUENTES_HISTORIA.map((f) => f.t).join(' · ')}.</p></Card>
+      ) : tab === 'escapes' ? (
         <div className="grid gap-5 xl:grid-cols-2">
           <Card><h2 className="font-display text-xl font-semibold">¿Verdad, falso o depende?</h2>
             <p className="mb-3 mt-1 text-sm text-slate-600">Frases que se oyen en cualquier estudio, contrastadas con Sahrmann y con los estudios.{g.notas.escapes_frases !== undefined && <> Tu mejor nota: <b>{g.notas.escapes_frases} %</b>.</>}</p>

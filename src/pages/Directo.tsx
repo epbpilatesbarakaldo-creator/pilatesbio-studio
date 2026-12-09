@@ -6,6 +6,7 @@ import { ensenarDe } from '../engine/ensenar';
 import { efectivo } from '../engine/rules';
 import { EscapeDirecto } from '../components/Escapes';
 import { PreguntasCorregir } from '../components/Sahrmann';
+import { PorQueMuelle } from '../components/Historia';
 import { vecino } from '../engine/escaleras';
 import { limiteDolor } from '../engine/dolor';
 import { SemaforoDolor } from '../components/SemaforoDolor';
@@ -149,6 +150,7 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
             {(it.ajuste?.muelles ? Object.entries(it.ajuste.muelles).filter(([, n]) => n > 0).map(([color, n]) => ({ color, n })) : ex.muelles).map((m: any, k: number) => <span key={k} className="inline-flex items-center gap-2">{Array.from({ length: m.n }).map((_, j) => <span key={j} className="h-6 w-6 rounded-full ring-2 ring-white/30" style={{ background: hexDe(m.color) }} />)}<span>{m.n} {m.color}</span></span>)}
             {it.ajuste?.muelles && <span className="rounded-full bg-emerald-500/20 px-3 py-1 text-sm text-emerald-200">ajustado</span>}
           </div>}
+          <PorQueMuelle ex={ex} oscuro />
           {it.ajuste && <div className="mt-4 rounded-2xl border border-emerald-400/40 bg-emerald-500/10 p-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2"><span className="text-xs font-semibold uppercase tracking-wide text-emerald-300">Ajuste por {it.ajuste.patNombre.split(' y ')[0].toLowerCase()}</span>
               <span className="font-display text-2xl font-bold tabular-nums text-emerald-300">−{Math.abs(it.ajuste.delta)} % <span className="text-base font-medium">en {it.ajuste.zona}</span></span></div>

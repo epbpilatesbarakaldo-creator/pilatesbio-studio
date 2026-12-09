@@ -4,6 +4,7 @@ import { EQUIPOS, exById } from '../data';
 import { FUNDAMENTOS, ejerciciosQueNecesitan } from '../engine/ensenar';
 import { Card, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
+import { HistoriaPilates } from '../components/Historia';
 
 const ICONO = { verbal: Ear, imagen: Eye, tactil: Hand } as const;
 const ETQ = { verbal: 'Verbal', imagen: 'Imagen', tactil: 'Táctil' } as const;
@@ -78,6 +79,7 @@ export default function Ensenar({ g, setG }: { g: Global; setG: (p: Partial<Glob
           </Card>
         </div>
       </div>
+      <HistoriaPilates />
     </div>
   );
 }

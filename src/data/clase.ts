@@ -73,6 +73,19 @@ export const TESTS: TestValoracion[] = [
   { id: 'talon', nombre: 'Elevaciones de talón a una pierna', estructura: 'triceps_sural', procedimiento: 'De pie sobre una pierna, elevaciones de talón al ritmo de un metrónomo hasta la fatiga; compara lados.',
     normal: 'Número parecido entre lados y sin dolor en el tendón.', alterado: 'Diferencia clara entre lados o dolor en el Aquiles.',
     impulsar: ['carga_tobillo'], evitar: [], consejo: 'Footwork sobre metatarsos con carga progresiva.' },
+  // Observación del footwork del primer día: con los mismos muelles se repite en el re-test para comparar
+  { id: 'footwork', nombre: 'Footwork en el reformer: primer día', estructura: 'triceps_sural',
+    procedimiento: 'En el reformer, con los muelles habituales del estudio y anotándolos, 8 repeticiones en cada posición: metatarsos en la barra, arcos, talones y tendon stretch (el talón baja por debajo de la barra y vuelve a subir). Mira de frente y de lado. En el re-test usa los mismos muelles.',
+    normal: 'La rodilla sigue la línea del segundo dedo, el tobillo no rueda hacia dentro ni hacia fuera, la rodilla estira sin bloquearse, la pelvis está quieta, el carro vuelve sin golpe y en tendon stretch el talón baja y sube con control.',
+    alterado: 'Las rodillas se van hacia dentro, el tobillo rueda, la rodilla se bloquea al estirar, el talón apenas baja en tendon stretch o el carro vuelve de golpe.',
+    impulsar: ['cadena_cerrada_mmii', 'carga_tobillo'], evitar: [], consejo: 'Elige lo que más se ve y anota los muelles: el mes que viene compara con los mismos.',
+    lecturas: [
+      { id: 'rodillas_dentro', l: 'Rodillas hacia dentro', txt: 'Al empujar, la rodilla cae hacia la línea media: falta control de la cadera.', impulsar: ['gluteo_medio', 'cadena_cerrada_mmii'], evitar: [], consejo: 'Footwork en rango corto con la rodilla sobre el segundo dedo; una banda por encima de las rodillas da una referencia. Glúteo medio en cada clase.' },
+      { id: 'tobillo', l: 'El tobillo rueda', txt: 'El pie se hunde hacia dentro o carga por el borde externo: no mantiene el reparto entre el dedo gordo y el pequeño.', impulsar: ['carga_tobillo'], evitar: [], consejo: 'Metatarsos en la barra con el peso entre el dedo gordo y el pequeño, y elevaciones de talón lentas antes de subir la carga.' },
+      { id: 'bloqueo', l: 'Rodilla bloqueada al estirar', txt: 'Al final del empuje la rodilla se va hacia atrás (hiperextensión).', impulsar: ['cadena_cerrada_mmii'], evitar: [], consejo: 'Estira hasta casi recto sin bloquear y quita algo de rango al final; la indicación es «rodillas largas, no atrás».' },
+      { id: 'talon', l: 'Poco rango en tendon stretch', txt: 'El talón apenas baja por debajo de la barra o lo sube con prisa.', impulsar: ['carga_tobillo'], evitar: [], consejo: 'Tendon stretch lento y en rango cómodo, con pausa abajo. Si duele el Aquiles, rango corto y usa el semáforo de dolor.' },
+      { id: 'carro', l: 'El carro vuelve de golpe', txt: 'Pierde el control al volver: la vuelta es más rápida que la salida.', impulsar: ['cadena_cerrada_mmii'], evitar: [], consejo: 'Cuenta 2 para salir y 3 para volver. Si aun así no controla, pregúntate para qué cambias el muelle antes de cambiarlo.' },
+    ] },
   // Pruebas de flexibilidad relativa: separan corto de rígido y localizan qué segmento cede
   { id: 'rodilla_prono', nombre: 'Flexión de rodilla en prono: ¿corto o rígido?', estructura: 'recto_femoral',
     procedimiento: 'En prono, dobla su rodilla despacio y mira la pelvis. Repite sujetando el sacro con la palma para que la pelvis no se mueva.',

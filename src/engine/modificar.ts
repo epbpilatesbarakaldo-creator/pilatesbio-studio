@@ -30,7 +30,7 @@ function momentoRodilla(ex: any, flex: number) {
   return r?.principal.valor ?? 0;
 }
 
-const MUELLE: Record<string, { facil: string; dificil: string; porque: string }> = {
+export const MUELLE: Record<string, { facil: string; dificil: string; porque: string }> = {
   carro_empuje: { facil: 'Quitar un muelle', dificil: 'Añadir un muelle', porque: 'El muelle es la resistencia que se empuja: menos muelle, menos carga en las piernas (y menos fuerza de compresión en la rodilla).' },
   carro_inestable: { facil: 'Añadir muelle', dificil: 'Quitar muelle', porque: 'Aquí el carro es una superficie que se escapa: con más muelle está más quieto y es más estable; con menos, el core y la escápula trabajan más para frenarlo.' },
   barra_asiste: { facil: 'Muelle más fuerte', dificil: 'Muelle más suave', porque: 'El muelle ayuda a volver o a subir: cuanto más fuerte, más asistencia y menos trabajo abdominal.' },
