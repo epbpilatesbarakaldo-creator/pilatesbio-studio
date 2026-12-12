@@ -8,12 +8,15 @@ import { BotonCopiar, Card, Titulo, cx } from '../components/ui';
 import { limiteDolor, semaforo, type Despues } from '../engine/dolor';
 import { SemaforoDolor } from '../components/SemaforoDolor';
 import type { Global } from '../App';
+import { HojaCasa } from '../components/Casa';
+import type { ItemCasa } from '../engine/casa';
 
 export type Registro = { estado: 'hecha' | 'molestia' | 'dolor'; nota?: string; dolor?: number; a24h?: Despues };
 const ESTADO_COLOR = { verde: 'hecha', ambar: 'molestia', rojo: 'dolor' } as const;
 export interface PlanGuardado {
   para: string; pats: string[]; trimestre: number; dias: number; nivel: number; duracion: number; tipo: string; creado: string;
   semanas: { sesiones: { lista: { id: string; variante?: string }[]; notas: Record<string, string>; repetidos: string[]; registro?: Registro }[] }[];
+  casa?: ItemCasa[];   // ejercicios para casa elegidos (si no, la propuesta del motor)
 }
 
 const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
@@ -152,6 +155,7 @@ export default function Plan({ g, setG }: { g: Global; setG: (p: Partial<Global>
             })}</div>
           </Card></li>
         ))}</ol>
+        <HojaCasa para={plan.para} pats={plan.pats} trimestre={plan.trimestre} items={plan.casa} setItems={(casa) => setG({ plan: { ...plan, casa } })} />
         <p className="mt-4 text-xs text-slate-500">El plan y los registros se guardan en este dispositivo y, si has entrado con tu cuenta de monitor, cifrados en el servidor del estudio. Usa iniciales o alias.</p>
       </>}
     </div>

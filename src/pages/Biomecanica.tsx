@@ -9,6 +9,7 @@ import { cadenasDe } from '../data/cadenas';
 import { ensenarDe, fundamentosDe, fundById } from '../engine/ensenar';
 import { modificaciones } from '../engine/modificar';
 import { PorQueMuelle } from '../components/Historia';
+import { MediaEjercicio } from '../components/Media';
 import type { Global } from '../App';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -64,6 +65,7 @@ export default function Biomecanica({ g, setG }: { g: Global; setG: (p: Partial<
             {ex.fuente && <Badge tono={/EPB/.test(ex.fuente) ? 'verde' : 'gris'}>{/EPB/.test(ex.fuente) ? 'Manual del estudio' : ex.fuente}</Badge>}
           </div>
           <p className="mt-2 text-sm text-slate-600"><b>Dosis:</b> {ex.dosis} · <b>Enfoque:</b> {ex.enfoque.join(', ')}</p>
+          <MediaEjercicio id={ex.id} nombre={ex.nombre} className="mt-3 max-w-[220px]" />
           <div className="mt-2 flex flex-wrap items-center gap-2">
             {g.videos?.[ex.id] && /^https:\/\//.test(g.videos[ex.id]) && <a href={g.videos[ex.id]} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-emerald-600 px-3 text-sm font-medium text-white hover:bg-emerald-700"><PlayCircle className="h-4 w-4" />Tu vídeo</a>}
             <a href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`pilates ${ex.nombre.split(' (')[0]} ${ex.equipo === 'mat' ? 'mat' : EQUIPOS[ex.equipo]} técnica`)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-slate-200 px-3 text-sm font-medium hover:border-cobalt-500"><Youtube className="h-4 w-4 text-red-600" />Buscar vídeos</a>

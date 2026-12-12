@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && esbuild scripts/casa_build.ts --bundle --platform=node --loader:.json=json --outfile=.tmp/casa.cjs --log-level=error && node .tmp/casa.cjs",
     "test": "./scripts/test.sh"
   },
   "dependencies": {

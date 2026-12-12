@@ -5,6 +5,7 @@ import { ESTRUCTURAS, LABS } from '../data/anatomy';
 import { RUTAS, ETAPAS } from '../data/rutas';
 import { Badge, Card, Titulo, cx } from '../components/ui';
 import { GuiaMonitores } from '../components/GuiaMonitores';
+import { GrabarEjercicios } from '../components/Grabar';
 import type { Global } from '../App';
 
 const Ideas = ({ ideas }: { ideas: string[] }) => <ul className="space-y-2">{ideas.map((i) => <li key={i} className="flex gap-2 text-sm"><ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-cobalt-600" />{i}</li>)}</ul>;
@@ -27,6 +28,7 @@ export default function Laboratorio({ g, setG }: { g: Global; setG: (p: Partial<
     <div>
       <Titulo icon={Map} sub="El punto de partida: cada ruta recorre una región en cuatro etapas, de la anatomía a la clase, y te lleva a la herramienta que toca en cada paso.">Laboratorio de rutas guiadas</Titulo>
       <GuiaMonitores hechos={g.guiaHechos || []} setHechos={(h) => setG({ guiaHechos: h })} />
+      <GrabarEjercicios abrir={(id) => setG({ exFicha: id })} />
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {RUTAS.map((r, i) => {
           const n = hechas(r.id).length;

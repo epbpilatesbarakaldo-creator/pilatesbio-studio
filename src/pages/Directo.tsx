@@ -7,6 +7,7 @@ import { efectivo } from '../engine/rules';
 import { EscapeDirecto } from '../components/Escapes';
 import { PreguntasCorregir } from '../components/Sahrmann';
 import { PorQueMuelle } from '../components/Historia';
+import { MediaEjercicio } from '../components/Media';
 import { vecino } from '../engine/escaleras';
 import { limiteDolor } from '../engine/dolor';
 import { SemaforoDolor } from '../components/SemaforoDolor';
@@ -146,6 +147,7 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
             <span className="rounded-full bg-white/10 px-3 py-1">{ex.dosis}</span>
           </div>
           <h1 className="font-display text-3xl font-bold leading-tight sm:text-5xl">{it.nombre}</h1>
+          <MediaEjercicio key={ex.id} id={ex.id} nombre={it.nombre} className="mt-4 max-w-[240px]" />
           {ex.muelles?.length > 0 && <div className="mt-4 flex flex-wrap items-center gap-4 text-lg">
             {(it.ajuste?.muelles ? Object.entries(it.ajuste.muelles).filter(([, n]) => n > 0).map(([color, n]) => ({ color, n })) : ex.muelles).map((m: any, k: number) => <span key={k} className="inline-flex items-center gap-2">{Array.from({ length: m.n }).map((_, j) => <span key={j} className="h-6 w-6 rounded-full ring-2 ring-white/30" style={{ background: hexDe(m.color) }} />)}<span>{m.n} {m.color}</span></span>)}
             {it.ajuste?.muelles && <span className="rounded-full bg-emerald-500/20 px-3 py-1 text-sm text-emerald-200">ajustado</span>}
