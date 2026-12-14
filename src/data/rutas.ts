@@ -9,7 +9,9 @@ export interface Ruta {
 }
 const Q = (q: string, op: string[], exp: string): Pregunta => ({ q, op, ok: 0, exp });
 
-export const ETAPAS = ['Anatomía', 'Biomecánica', 'Patología', 'Clase'];
+export const ETAPAS = ['Anatomía', 'Biomecánica', 'Patología', 'Clase', 'Caso y test'];
+/** Nota mínima del test de la ruta para darla por completada */
+export const APROBADO = 75;
 
 export const RUTAS: Ruta[] = [
   { id: 'lumbopelvica', titulo: 'Columna lumbar y pelvis', resumen: 'Disco, facetas y control lumbopélvico: la base de casi toda la readaptación.',
@@ -91,7 +93,7 @@ export const RUTAS: Ruta[] = [
         'La aducción comprime el tendón glúteo contra el trocánter.', 'La flexión profunda con aducción y rotación interna provoca el choque femoroacetabular.'] },
     patologia: { pats: ['artrosis_cadera', 'bursitis_trocanterea', 'choque_femoroacetabular', 'protesis_cadera', 'protesis_cadera_anterior', 'pubalgia'],
       ideas: ['En prótesis con abordaje posterior: nada de flexión por encima de 90° ni aducción; con abordaje anterior: nada de extensión por detrás del cuerpo con rotación externa. Manda siempre lo que indique el cirujano.', 'En tendinopatía glútea, no tumbarse sobre el lado afectado.'] },
-    clase: { pats: ['protesis_cadera'], consejos: ['Sin flexión de más de 90° ni cruzar la línea media', 'Cojín entre rodillas en decúbito lateral', 'Glúteo medio antes que carga monopodal'] },
+    clase: { pats: ['protesis_cadera'], consejos: ['Sin flexión de más de 90° ni cruzar la línea media (también al sentarse o subir a un escalón alto)', 'Cojín entre rodillas en decúbito lateral', 'Glúteo medio antes que carga monopodal'] },
     test: [
       Q('¿Qué músculo nivela la pelvis en apoyo monopodal?', ['Glúteo medio', 'Psoas ilíaco', 'Isquiosurales', 'Recto femoral'], 'Si falla, cae la pelvis contraria (Trendelenburg).'),
       Q('En prótesis de cadera con abordaje posterior, ¿qué combinación se evita?', ['Flexión de más de 90° y aducción', 'Extensión y abducción', 'Abducción en decúbito lateral', 'Puente de glúteos'], 'Es la posición de riesgo de luxación posterior.'),
@@ -104,7 +106,7 @@ export const RUTAS: Ruta[] = [
     biomecanica: { lab: 'rodilla', simEx: 'ref_footwork', ejercicios: ['ref_footwork', 'chair_going_up_front', 'mat_side_kick'],
       ideas: ['En cadena cerrada el estrés femoropatelar crece con la flexión: es menor entre 0 y 45–60°.',
         'En el Footwork, el momento en la rodilla es F × d, y d crece con la flexión.', 'El valgo dinámico depende sobre todo del control de la cadera.'] },
-    patologia: { pats: ['femoropatelar', 'menisco', 'protesis_rodilla', 'lca', 'cintilla_iliotibial'],
+    patologia: { pats: ['femoropatelar', 'menisco', 'protesis_rodilla', 'lca', 'cintilla_iliotibial', 'tendinopatias'],
       ideas: ['Dolor al bajar escaleras o tras estar sentado orienta a dolor femoropatelar.', 'Bloqueos o derrame: derivar antes de cargar.'] },
     clase: { pats: ['femoropatelar'], consejos: ['Sube el tope del Reformer', 'Glúteo medio en cada clase', 'Rodilla sobre el segundo dedo'] },
     test: [
@@ -122,12 +124,12 @@ export const RUTAS: Ruta[] = [
         'En el Footwork sobre metatarsos, el tobillo trabaja contra el muelle en flexión plantar.', 'La propiocepción mejora con apoyo monopodal progresivo.'] },
     patologia: { pats: ['esguince_tobillo', 'tendinopatia_aquilea', 'fascitis_plantar', 'hallux_valgus'],
       ideas: ['Dolor óseo a la palpación tras un esguince: descartar fractura.', 'Los tendones se gestionan con carga progresiva, no con reposo absoluto.'] },
-    clase: { pats: ['tendinopatia_aquilea'], consejos: ['Isométricos antes que carga dinámica', 'Dolor ≤3/10 y que no empeore al día siguiente', 'Apoyo en talones si duelen los metatarsos'] },
+    clase: { pats: ['tendinopatia_aquilea'], consejos: ['Carga lenta y progresiva desde el primer día (isométricos solo si alivian)', 'Dolor ≤3/10 y que no empeore a las 24 h', 'Apoyo en talones si duelen los metatarsos'] },
     test: [
       Q('¿Dónde se inserta el tendón de Aquiles?', ['Calcáneo', 'Astrágalo', 'Escafoides', 'Base del 5.º metatarsiano'], 'Es el tendón común de gemelos y sóleo.'),
       Q('¿Qué es el mecanismo de molinete?', ['Extender los dedos tensa la fascia y eleva el arco', 'Flexionar los dedos aplana el arco', 'El talón cae en valgo', 'El tobillo se bloquea en flexión plantar'], 'La fascia se enrolla alrededor de las cabezas de los metatarsianos.'),
       Q('¿En qué posición es más estable la mortaja del tobillo?', ['Flexión dorsal', 'Flexión plantar', 'Inversión', 'Eversión'], 'El astrágalo es más ancho por delante y encaja en la mortaja.'),
-      Q('En una tendinopatía aquílea irritable, ¿cuál es el primer paso de carga?', ['Isométricos', 'Saltos', 'Carrera', 'Estiramiento al máximo'], 'Los isométricos suelen reducir el dolor y permiten empezar a cargar.'),
+      Q('En una tendinopatía aquílea irritable, ¿cómo empiezas a cargar?', ['Carga lenta y tolerable, con dolor ≤3/10 que no empeore a las 24 h', 'Reposo hasta que deje de doler', 'Saltos para reactivar el tendón', 'Estiramiento al máximo del tríceps sural'], 'Lo central es cargar de forma progresiva vigilando el dolor (modelo de Silbernagel). Los isométricos solo si alivian: su efecto analgésico no se repite en todos los estudios.'),
     ] },
   { id: 'core', titulo: 'Core profundo y suelo pélvico', resumen: 'Presión intraabdominal, embarazo y posparto.',
     anatomia: { estructuras: ['diafragma', 'transverso', 'suelo_pelvico', 'multifidos', 'recto_abdominal'],
@@ -152,9 +154,9 @@ export const RUTAS: Ruta[] = [
     biomecanica: { ejercicios: ['fund_porteria', 'acc_puente_aro', 'chair_standing_pump'],
       ideas: ['La flexión de tronco y la rotación combinada aumentan la compresión anterior del cuerpo vertebral.',
         'El trabajo en extensión y la carga en cadena cerrada favorecen el hueso y la postura.', 'El equilibrio monopodal con apoyo cercano reduce el riesgo de caídas.'] },
-    patologia: { pats: ['osteoporosis', 'sarcopenia', 'menopausia', 'dolor_cronico', 'fibromialgia', 'hipermovilidad'],
+    patologia: { pats: ['osteoporosis', 'sarcopenia', 'menopausia', 'oncologico', 'dolor_cronico', 'fibromialgia', 'hipermovilidad'],
       ideas: ['Dolor dorsal agudo y súbito en osteoporosis: posible fractura vertebral, derivar.', 'En dolor crónico y fibromialgia, primero volumen y regularidad; después intensidad.'] },
-    clase: { pats: ['osteoporosis'], consejos: ['Sin flexión de columna ni rodar', 'Extensión y carga progresiva', 'Equilibrio con apoyo cercano'] },
+    clase: { pats: ['osteoporosis'], consejos: ['Sin flexión de columna ni rodar', 'Extensión y fuerza progresiva, al menos 2 días por semana', 'Equilibrio con apoyo cercano', 'Sin fracturas vertebrales: impacto progresivo en el jumpboard'] },
     test: [
       Q('¿Qué combinación aumenta el riesgo de fractura vertebral en osteoporosis?', ['Flexión con rotación', 'Extensión torácica', 'Puente de glúteos', 'Equilibrio con apoyo'], 'Carga la parte anterior del cuerpo vertebral, la más frágil.'),
       Q('¿Dónde son más frecuentes las fracturas vertebrales osteoporóticas?', ['Zona dorsolumbar', 'Cervical alta', 'Sacro', 'Cóccix'], 'La charnela dorsolumbar concentra la carga en flexión.'),

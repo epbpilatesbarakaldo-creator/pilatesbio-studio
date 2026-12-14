@@ -1,8 +1,12 @@
 import React from 'react';
-import { Activity, Bone, Check, ChevronRight, ClipboardList, GraduationCap, Map, Microscope } from 'lucide-react';
+import { Activity, BookOpenCheck, Bone, Check, ChevronRight, ClipboardList, GraduationCap, Map, Microscope } from 'lucide-react';
 import { PATS, TAGS, exById } from '../data';
 import { ESTRUCTURAS, LABS } from '../data/anatomy';
-import { RUTAS, ETAPAS } from '../data/rutas';
+import { RUTAS, ETAPAS, APROBADO } from '../data/rutas';
+import { CASOS_RESUELTOS } from '../data/casosResueltos';
+import { EVIDENCIA_PAT } from '../data/evidencia';
+import { DireccionesPat } from '../components/Sahrmann';
+import { Evidencia } from '../components/Evidencia';
 import { Badge, Card, Titulo, cx } from '../components/ui';
 import { GuiaMonitores } from '../components/GuiaMonitores';
 import { GrabarEjercicios } from '../components/Grabar';
@@ -16,25 +20,30 @@ const Enlace = ({ href, onClick, icon: Icon, children }: any) => (
 export default function Laboratorio({ g, setG }: { g: Global; setG: (p: Partial<Global>) => void }) {
   const ruta = RUTAS.find((r) => r.id === g.rutaSel);
   const hechas = (id: string) => g.progreso[id] || [];
-  const etapa = ruta ? Math.min(3, Math.max(0, g.etapaSel)) : 0;
+  const ULT = ETAPAS.length - 1;
+  const etapa = ruta ? Math.min(ULT, Math.max(0, g.etapaSel)) : 0;
+  const nota = (id: string) => g.notas[id];
+  const aprobado = (id: string) => (nota(id) ?? 0) >= APROBADO;
+  // La última etapa solo se completa con el test aprobado: el progreso de la ruta queda verificado
+  const puedeMarcar = !ruta || etapa < ULT || aprobado(ruta.id);
   const marcar = () => {
-    if (!ruta) return;
+    if (!ruta || !puedeMarcar) return;
     const h = new Set(hechas(ruta.id)); h.add(etapa);
-    setG({ progreso: { ...g.progreso, [ruta.id]: [...h] }, etapaSel: Math.min(3, etapa + 1) });
+    setG({ progreso: { ...g.progreso, [ruta.id]: [...h] }, etapaSel: Math.min(ULT, etapa + 1) });
   };
   const nombrePat = (id: string) => PATS.find((p) => p.id === id)?.nombre || id;
 
   if (!ruta) return (
     <div>
-      <Titulo icon={Map} sub="El punto de partida: cada ruta recorre una región en cuatro etapas, de la anatomía a la clase, y te lleva a la herramienta que toca en cada paso.">Laboratorio de rutas guiadas</Titulo>
+      <Titulo icon={Map} sub="El punto de partida: cada ruta recorre una región en cinco etapas, de la anatomía a la clase, y termina con un caso resuelto y un test que hay que aprobar. En cada paso te lleva a la herramienta que toca.">Laboratorio de rutas guiadas</Titulo>
       <GuiaMonitores hechos={g.guiaHechos || []} setHechos={(h) => setG({ guiaHechos: h })} />
       <GrabarEjercicios abrir={(id) => setG({ exFicha: id })} />
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {RUTAS.map((r, i) => {
           const n = hechas(r.id).length;
           return (
-            <button key={r.id} onClick={() => setG({ rutaSel: r.id, etapaSel: Math.min(3, n) })} className="rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-sm transition hover:border-cobalt-500">
-              <div className="flex items-start justify-between gap-2"><span className="font-display text-sm font-bold text-cobalt-600">Ruta {i + 1}</span>{n === 4 ? <Badge tono="verde"><Check className="h-3 w-3" />Completada</Badge> : <Badge>{n}/4</Badge>}</div>
+            <button key={r.id} onClick={() => setG({ rutaSel: r.id, etapaSel: Math.min(ULT, n) })} className="rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-sm transition hover:border-cobalt-500">
+              <div className="flex items-start justify-between gap-2"><span className="font-display text-sm font-bold text-cobalt-600">Ruta {i + 1}</span><span className="flex gap-1">{nota(r.id) !== undefined && <Badge tono={aprobado(r.id) ? 'verde' : 'ambar'}>Test {nota(r.id)} %</Badge>}{n === ETAPAS.length ? <Badge tono="verde"><Check className="h-3 w-3" />Completada</Badge> : <Badge>{n}/{ETAPAS.length}</Badge>}</span></div>
               <h2 className="mt-1 font-display text-lg font-semibold">{r.titulo}</h2>
               <p className="mt-1 text-sm text-slate-600">{r.resumen}</p>
               <div className="mt-3 flex gap-1">{ETAPAS.map((_, k) => <span key={k} className={cx('h-1.5 flex-1 rounded-full', hechas(r.id).includes(k) ? 'bg-cobalt-600' : 'bg-slate-200')} />)}</div>
@@ -49,7 +58,7 @@ export default function Laboratorio({ g, setG }: { g: Global; setG: (p: Partial<
     <div>
       <button onClick={() => setG({ rutaSel: '' })} className="mb-3 min-h-[40px] text-sm font-medium text-cobalt-600">← Todas las rutas</button>
       <Titulo icon={Map} sub={ruta.resumen}>{ruta.titulo}</Titulo>
-      <ol className="mb-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+      <ol className="mb-5 grid grid-cols-2 gap-2 sm:grid-cols-5">
         {ETAPAS.map((e, k) => (
           <li key={e}><button onClick={() => setG({ etapaSel: k })} aria-current={etapa === k ? 'step' : undefined}
             className={cx('flex min-h-[52px] w-full items-center gap-2 rounded-xl border px-3 text-left text-sm font-medium', etapa === k ? 'border-cobalt-600 bg-cobalt-600 text-white' : 'border-slate-200 bg-white')}>
@@ -96,12 +105,28 @@ export default function Laboratorio({ g, setG }: { g: Global; setG: (p: Partial<
           <Ideas ideas={ruta.clase.consejos} />
           <div className="mt-4 flex flex-wrap gap-2">
             <a href="#generador" onClick={() => setG({ pats: ruta.clase.pats })} className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-cobalt-600 px-4 font-medium text-white hover:bg-cobalt-700"><ClipboardList className="h-5 w-5" />Generar clase: {ruta.clase.pats.map(nombrePat).join(', ')}</a>
-            <Enlace href="#evaluacion" icon={GraduationCap} onClick={() => setG({ testSel: ruta.id, evalTab: 'tests' })}>Hacer el test de la ruta</Enlace>
           </div>
         </>)}
+        {etapa === 4 && (() => {
+          const casos = CASOS_RESUELTOS.filter((c) => ruta.patologia.pats.includes(c.pat));
+          const refs = [...new Set(ruta.patologia.pats.flatMap((p) => EVIDENCIA_PAT[p] || []))].slice(0, 6);
+          return (<>
+            <h2 className="mb-1 font-display text-xl font-semibold">Caso y test</h2>
+            <p className="mb-3 text-sm text-slate-600">Cierra la ruta con un caso real: decide antes de mirar la solución qué excluirías y cómo progresarías. Después, el test.</p>
+            <h3 className="mb-2 text-sm font-semibold text-slate-500">Casos resueltos de la ruta ({casos.length})</h3>
+            <div className="flex flex-wrap gap-2">{casos.map((c) => <Enlace key={c.id} href="#casos" icon={BookOpenCheck} onClick={() => setG({ casoResSel: c.id })}>{c.titulo}</Enlace>)}</div>
+            <DireccionesPat patIds={ruta.patologia.pats} className="mt-4" />
+            <Evidencia ids={refs} className="mt-4" />
+            <div className={cx('mt-4 rounded-xl p-4 text-sm', aprobado(ruta.id) ? 'bg-emerald-50 text-emerald-900' : 'bg-cobalt-50 text-slate-800')}>
+              <p className="font-semibold">Test de la ruta · {ruta.test.length} preguntas</p>
+              <p className="mt-1">{nota(ruta.id) === undefined ? `Para completar la ruta hay que sacar al menos un ${APROBADO} %.` : aprobado(ruta.id) ? `Aprobado: tu mejor nota es ${nota(ruta.id)} %.` : `Tu mejor nota es ${nota(ruta.id)} %: necesitas un ${APROBADO} % para completar la ruta.`}</p>
+              <div className="mt-3"><Enlace href="#evaluacion" icon={GraduationCap} onClick={() => setG({ testSel: ruta.id, evalTab: 'tests' })}>{nota(ruta.id) === undefined ? 'Hacer el test de la ruta' : 'Repetir el test'}</Enlace></div>
+            </div>
+          </>);
+        })()}
         <div className="mt-6 flex flex-wrap justify-between gap-2 border-t border-slate-100 pt-4">
           <button disabled={etapa === 0} onClick={() => setG({ etapaSel: etapa - 1 })} className="min-h-[44px] rounded-xl border border-slate-200 px-4 text-sm font-medium disabled:opacity-40">Anterior</button>
-          <button onClick={marcar} className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-slate-900 px-4 text-sm font-medium text-white"><Check className="h-4 w-4" />{hechas(ruta.id).includes(etapa) ? 'Etapa completada' : 'Marcar como completada'}{etapa < 3 ? ' y seguir' : ''}</button>
+          <button onClick={marcar} disabled={!puedeMarcar} title={puedeMarcar ? undefined : `Aprueba el test (${APROBADO} %) para completar la ruta`} className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-slate-900 px-4 text-sm font-medium text-white disabled:opacity-40"><Check className="h-4 w-4" />{hechas(ruta.id).includes(etapa) ? 'Etapa completada' : !puedeMarcar ? `Aprueba el test (${APROBADO} %) para completar` : 'Marcar como completada'}{etapa < ULT && !hechas(ruta.id).includes(etapa) ? ' y seguir' : ''}</button>
         </div>
       </Card>
     </div>
