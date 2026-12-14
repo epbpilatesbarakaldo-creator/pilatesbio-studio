@@ -29,6 +29,10 @@ export function infracciones(tags: string[], params: any, pats: any[]): string[]
     const lim = p.limites?.flexion_rodilla_max_cadena_cerrada_deg;
     if (lim && tags.includes('cadena_cerrada_mmii') && flexRodilla(params) > lim)
       out.push(`${p.nombre}: flexión de rodilla de ${flexRodilla(params)}° (máximo ${lim}°)`);
+    // Límite de flexión de cadera por ángulo (aproximado). Si el tag ya lo excluye, no se repite el motivo.
+    const limC = p.limites?.flexion_cadera_max_deg, cad = params.flexion_cadera_max_deg;
+    if (limC && cad != null && cad > limC && !(tags.includes('flexion_cadera_profunda') && p.excluir.tags.includes('flexion_cadera_profunda')))
+      out.push(`${p.nombre}: flexión de cadera de unos ${cad}° (máximo ${limC}°)`);
   }
   return out;
 }

@@ -222,7 +222,8 @@
       ],
       "biomecanica": {
         "simulador": "flexion_tronco",
-        "angulo_tronco_deg": 60
+        "angulo_tronco_deg": 60,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -231,7 +232,10 @@
           "elimina_tags": [
             "cabeza_elevada",
             "flexion_cadera_profunda"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         },
         {
           "id": "half_roll_back",
@@ -239,7 +243,10 @@
           "elimina_tags": [
             "cabeza_elevada",
             "flexion_cadera_profunda"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -295,7 +302,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 45,
-        "flexion_rodilla_deg": 0
+        "flexion_rodilla_deg": 0,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -354,7 +362,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 60,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -534,7 +543,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 110
       },
       "variantes": [
         {
@@ -542,7 +552,10 @@
           "descripcion": "Patada adelante solo hasta 90° de flexión de cadera",
           "elimina_tags": [
             "flexion_cadera_profunda"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -608,7 +621,8 @@
       "biomecanica": {
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90,
-        "flexion_rodilla_final_deg": 0
+        "flexion_rodilla_final_deg": 0,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -818,7 +832,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -936,7 +951,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -1012,11 +1028,13 @@
         "flexion_rodilla_profunda_carga",
         "asimetrico",
         "cadena_cerrada_mmii",
-        "carga_tobillo"
+        "carga_tobillo",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": "rodilla_sentadilla",
-        "flexion_rodilla_deg": 100
+        "flexion_rodilla_deg": 100,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -1317,7 +1335,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 90,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -1435,7 +1454,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -1489,7 +1509,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -1602,7 +1623,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -1666,7 +1688,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 45,
-        "flexion_rodilla_deg": 0
+        "flexion_rodilla_deg": 0,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -1725,10 +1748,12 @@
         "supino",
         "flexion_espinal_cargada",
         "cabeza_elevada",
-        "flexion_rotacion"
+        "flexion_rotacion",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": "flexion_tronco"
+        "simulador": "flexion_tronco",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -1780,7 +1805,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -1836,7 +1862,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -1959,7 +1986,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -2071,7 +2099,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 130
       },
       "variantes": [],
       "claves": [
@@ -2273,7 +2302,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": "flexion_tronco"
+        "simulador": "flexion_tronco",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -2392,7 +2422,8 @@
         "respiracion"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -2448,7 +2479,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -2503,7 +2535,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -2621,7 +2654,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -2677,22 +2711,28 @@
       "tags": [
         "apoyo_manos_carga_alta",
         "presion_intraabdominal_alta",
-        "escapula_estabilidad"
+        "escapula_estabilidad",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": "hombro_cadena_cerrada"
+        "simulador": "hombro_cadena_cerrada",
+        "flexion_cadera_max_deg": 130
       },
       "variantes": [
         {
           "id": "push_up_rodillas",
           "descripcion": "Rodillas apoyadas y media flexión",
           "elimina_tags": [
-            "apoyo_manos_carga_alta"
+            "apoyo_manos_carga_alta",
+            "flexion_cadera_profunda"
           ],
           "anade_tags": [
             "apoyo_manos_carga_parcial",
             "rodillas_apoyo"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -2747,7 +2787,8 @@
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 45,
         "flexion_rodilla_deg": 0,
-        "piernas": 1
+        "piernas": 1,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -2809,7 +2850,8 @@
       "biomecanica": {
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90,
-        "flexion_rodilla_final_deg": 0
+        "flexion_rodilla_final_deg": 0,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -2935,7 +2977,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": "flexion_tronco"
+        "simulador": "flexion_tronco",
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -2989,7 +3032,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -3050,7 +3094,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -3105,7 +3150,8 @@
       ],
       "biomecanica": {
         "simulador": "hombro_straps",
-        "angulo_hombro_deg": 90
+        "angulo_hombro_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -3160,7 +3206,8 @@
         "respiracion"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -3219,7 +3266,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -3342,7 +3390,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -3744,7 +3793,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": "flexion_tronco"
+        "simulador": "flexion_tronco",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -3799,7 +3849,8 @@
         "supino"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -3855,7 +3906,8 @@
         "supino"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -3908,7 +3960,8 @@
         "inclinacion_lateral"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -3965,7 +4018,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "flexion_rodilla_deg": 45
+        "flexion_rodilla_deg": 45,
+        "flexion_cadera_max_deg": 45
       },
       "variantes": [],
       "claves": [
@@ -4022,7 +4076,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "pedal_con": "manos"
+        "pedal_con": "manos",
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -4075,7 +4130,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -4381,7 +4437,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": "flexion_tronco"
+        "simulador": "flexion_tronco",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -4431,7 +4488,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -4639,7 +4697,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -4757,7 +4816,8 @@
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90,
         "flexion_rodilla_final_deg": 0,
-        "pie": "dedos"
+        "pie": "dedos",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -4825,7 +4885,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -4875,7 +4936,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -4928,7 +4990,8 @@
         "apoyo_manos_carga_parcial"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -4983,7 +5046,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -5038,7 +5102,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -5046,7 +5111,10 @@
           "descripcion": "Bisagra solo hasta el tronco horizontal (cadera a 90°), manos en el asiento",
           "elimina_tags": [
             "flexion_cadera_profunda"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -5100,7 +5168,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 60,
-        "flexion_rodilla_deg": 0
+        "flexion_rodilla_deg": 0,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -5168,7 +5237,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 45,
-        "flexion_rodilla_deg": 0
+        "flexion_rodilla_deg": 0,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -5228,7 +5298,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -5294,7 +5365,8 @@
       ],
       "biomecanica": {
         "simulador": "flexion_tronco",
-        "angulo_tronco_deg": 70
+        "angulo_tronco_deg": 70,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -5363,7 +5435,8 @@
         "rodar_columna"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -5417,7 +5490,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -5480,7 +5554,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 45,
-        "flexion_rodilla_deg": 0
+        "flexion_rodilla_deg": 0,
+        "flexion_cadera_max_deg": 110
       },
       "variantes": [
         {
@@ -5552,7 +5627,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -5825,12 +5901,14 @@
         "palanca_larga_piernas",
         "apoyo_manos_carga_parcial",
         "presion_intraabdominal_alta",
-        "rotacion_espinal"
+        "rotacion_espinal",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 60,
-        "flexion_rodilla_deg": 0
+        "flexion_rodilla_deg": 0,
+        "flexion_cadera_max_deg": 100
       },
       "variantes": [
         {
@@ -5892,7 +5970,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -5954,7 +6033,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -6139,7 +6219,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -6586,7 +6667,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -6637,7 +6719,8 @@
       ],
       "biomecanica": {
         "simulador": "rodilla_sentadilla",
-        "flexion_rodilla_deg": 60
+        "flexion_rodilla_deg": 60,
+        "flexion_cadera_max_deg": 60
       },
       "variantes": [
         {
@@ -6862,7 +6945,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -6912,7 +6996,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -6961,7 +7046,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -7270,7 +7356,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -7329,7 +7416,8 @@
       "biomecanica": {
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90,
-        "flexion_rodilla_final_deg": 0
+        "flexion_rodilla_final_deg": 0,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -7600,11 +7688,13 @@
         "cabeza_elevada",
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
-        "overhead"
+        "overhead",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": "hombro_straps",
-        "angulo_hombro_deg": 150
+        "angulo_hombro_deg": 150,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -7674,7 +7764,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 45,
-        "flexion_rodilla_deg": 0
+        "flexion_rodilla_deg": 0,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -7734,7 +7825,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -7792,7 +7884,8 @@
       ],
       "biomecanica": {
         "simulador": "hombro_straps",
-        "angulo_hombro_deg": 90
+        "angulo_hombro_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -7846,7 +7939,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -7901,7 +7995,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8024,7 +8119,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": "hombro_cadena_cerrada"
+        "simulador": "hombro_cadena_cerrada",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -8309,7 +8405,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8366,7 +8463,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 30
+        "flexion_rodilla_deg": 30,
+        "flexion_cadera_max_deg": 30
       },
       "variantes": [],
       "claves": [
@@ -8427,7 +8525,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8597,7 +8696,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8651,7 +8751,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8763,7 +8864,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -8817,7 +8919,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -8874,7 +8977,8 @@
         "inversion"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -8932,7 +9036,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -8986,11 +9091,13 @@
         "monopodal_carga",
         "flexion_rodilla_profunda_carga",
         "asimetrico",
-        "cadena_cerrada_mmii"
+        "cadena_cerrada_mmii",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": "rodilla_sentadilla",
-        "flexion_rodilla_deg": 100
+        "flexion_rodilla_deg": 100,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -9094,7 +9201,8 @@
         "flexion_espinal_cargada"
       ],
       "biomecanica": {
-        "simulador": "flexion_tronco"
+        "simulador": "flexion_tronco",
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -9141,7 +9249,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -9237,7 +9346,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -9355,7 +9465,8 @@
       "biomecanica": {
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90,
-        "pie": "dedos"
+        "pie": "dedos",
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -9429,7 +9540,8 @@
       ],
       "biomecanica": {
         "simulador": "rodilla_reformer",
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -9737,7 +9849,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -9797,7 +9910,8 @@
         "gluteo_medio"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -10054,7 +10168,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -10122,7 +10237,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -10189,7 +10305,8 @@
         "rodar_columna"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -10251,10 +10368,12 @@
         "supino",
         "palanca_larga_piernas",
         "asimetrico",
-        "control_neutro"
+        "control_neutro",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -10263,6 +10382,16 @@
           "elimina_tags": [
             "palanca_larga_piernas"
           ]
+        },
+        {
+          "id": "ref_straps_scissors_90",
+          "descripcion": "Ninguna pierna pasa de la vertical (90°)",
+          "elimina_tags": [
+            "flexion_cadera_profunda"
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -10323,7 +10452,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -10389,7 +10519,8 @@
       "biomecanica": {
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90,
-        "pie": "dedos"
+        "pie": "dedos",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -10457,7 +10588,8 @@
       "biomecanica": {
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90,
-        "pie": "dedos"
+        "pie": "dedos",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -10526,7 +10658,8 @@
       "biomecanica": {
         "simulador": "rodilla_reformer",
         "flexion_rodilla_inicial_deg": 90,
-        "pie": "dedos"
+        "pie": "dedos",
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -10592,7 +10725,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -10659,7 +10793,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -10723,7 +10858,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -10785,7 +10921,8 @@
         "presion_intraabdominal_alta"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -10918,7 +11055,8 @@
         "presion_intraabdominal_alta"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -11100,7 +11238,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -11157,7 +11296,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "angulo_hombro_deg": 90
+        "angulo_hombro_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -11215,7 +11355,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -11273,7 +11414,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -11387,7 +11529,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -11443,7 +11586,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -11797,7 +11941,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 30
+        "flexion_rodilla_deg": 30,
+        "flexion_cadera_max_deg": 30
       },
       "variantes": [],
       "claves": [
@@ -11858,7 +12003,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -11927,7 +12073,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -12060,7 +12207,8 @@
       ],
       "biomecanica": {
         "simulador": "rodilla_reformer",
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -12418,7 +12566,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -12482,7 +12631,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -12545,7 +12695,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -12605,7 +12756,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "angulo_hombro_deg": 90
+        "angulo_hombro_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -12789,7 +12941,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -12857,7 +13010,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -12924,7 +13078,8 @@
         "carga_tobillo"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -12982,7 +13137,8 @@
         "apoyo_manos_carga_parcial"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -13043,7 +13199,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -13108,7 +13265,8 @@
         "apoyo_manos_carga_parcial"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -13167,7 +13325,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -13228,7 +13387,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -13420,7 +13580,8 @@
         "apoyo_manos_carga_parcial"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -13541,7 +13702,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -13605,11 +13767,13 @@
         "asimetrico",
         "gluteo_medio",
         "flexion_rodilla_profunda_carga",
-        "carga_tobillo"
+        "carga_tobillo",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": "rodilla_sentadilla",
-        "flexion_rodilla_deg": 100
+        "flexion_rodilla_deg": 100,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -13671,7 +13835,8 @@
       ],
       "biomecanica": {
         "simulador": "rodilla_sentadilla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -13741,7 +13906,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -13812,7 +13978,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -13931,7 +14098,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -14050,7 +14218,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -14169,7 +14338,8 @@
         "apoyo_manos_carga_parcial"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -14289,7 +14459,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -14533,7 +14704,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -14648,7 +14820,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -14656,7 +14829,10 @@
           "descripcion": "Pierna solo hasta la vertical (90°): se estira extendiendo la rodilla, no subiendo más la pierna",
           "elimina_tags": [
             "flexion_cadera_profunda"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -14715,7 +14891,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -14908,7 +15085,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -14967,7 +15145,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -15035,7 +15214,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -15094,12 +15274,25 @@
         "supino",
         "palanca_larga_piernas",
         "asimetrico",
-        "control_neutro"
+        "control_neutro",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "cad_scissors_springs_90",
+          "descripcion": "Ninguna pierna pasa de la vertical (90°)",
+          "elimina_tags": [
+            "flexion_cadera_profunda"
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
+        }
+      ],
       "claves": [
         "Sacro pesado",
         "Las dos piernas se mueven a la vez"
@@ -15158,7 +15351,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -15231,7 +15425,8 @@
         "presion_intraabdominal_alta"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -15287,7 +15482,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -15344,7 +15540,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "angulo_hombro_deg": 90
+        "angulo_hombro_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -15403,7 +15600,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "angulo_hombro_deg": 90
+        "angulo_hombro_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -15575,7 +15773,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -15641,7 +15840,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -15757,7 +15957,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -16158,7 +16359,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -16383,7 +16585,8 @@
         "extension_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -16487,7 +16690,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -16538,7 +16742,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -16588,10 +16793,12 @@
         "supino",
         "cabeza_elevada",
         "flexion_espinal_cargada",
-        "asimetrico"
+        "asimetrico",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -16708,7 +16915,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -16760,7 +16968,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -16812,7 +17021,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -16865,7 +17075,8 @@
         "presion_intraabdominal_alta"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -17307,7 +17518,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -17461,7 +17673,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -17572,7 +17785,8 @@
         "extension_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -17629,7 +17843,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -17905,7 +18120,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -17958,7 +18174,8 @@
         "rotacion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -18014,7 +18231,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -18418,7 +18636,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -18476,7 +18695,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -18531,7 +18751,8 @@
         "flexion_espinal_cargada"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -18586,7 +18807,8 @@
         "flexion_espinal_cargada"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -18643,7 +18865,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -18698,7 +18921,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -18750,10 +18974,12 @@
         "supino",
         "cabeza_elevada",
         "flexion_espinal_cargada",
-        "asimetrico"
+        "asimetrico",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -18806,10 +19032,12 @@
         "cabeza_elevada",
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
-        "overhead"
+        "overhead",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -18871,12 +19099,25 @@
         "cabeza_elevada",
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
-        "asimetrico"
+        "asimetrico",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "acc_aro_tijeras_90",
+          "descripcion": "Ninguna pierna pasa de la vertical (90°)",
+          "elimina_tags": [
+            "flexion_cadera_profunda"
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
+        }
+      ],
       "claves": [
         "La pierna que se aleja marca el rango",
         "Rodillas estiradas sin bloquear"
@@ -18931,7 +19172,8 @@
         "presion_intraabdominal_alta"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -19000,7 +19242,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -19114,7 +19357,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -19282,7 +19526,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -19339,7 +19584,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -19393,7 +19639,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -19450,7 +19697,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -19504,7 +19752,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 110
       },
       "variantes": [
         {
@@ -19569,7 +19818,8 @@
         "cabeza_elevada"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 110
       },
       "variantes": [],
       "claves": [
@@ -19625,7 +19875,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -19684,7 +19935,8 @@
         "aduccion_cadera"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -20216,7 +20468,8 @@
       ],
       "biomecanica": {
         "simulador": "rodilla_sentadilla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -20281,7 +20534,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -20346,7 +20600,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -20837,7 +21092,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 110
       },
       "variantes": [
         {
@@ -20845,7 +21101,10 @@
           "descripcion": "Patada adelante solo hasta 90° de flexión de cadera",
           "elimina_tags": [
             "flexion_cadera_profunda"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -21015,7 +21274,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21074,7 +21334,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21131,7 +21392,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21188,7 +21450,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21244,7 +21507,8 @@
         "decubito_lateral"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21301,7 +21565,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21354,7 +21619,8 @@
         "flexion_espinal"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21456,7 +21722,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21624,7 +21891,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [
         {
@@ -21696,7 +21964,8 @@
       ],
       "biomecanica": {
         "simulador": "rodilla_reformer",
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -21834,7 +22103,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -21900,7 +22170,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -21963,7 +22234,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -22028,7 +22300,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -22090,7 +22363,8 @@
         "flexion_espinal_cargada"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -22153,7 +22427,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -22277,7 +22552,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -23071,7 +23347,8 @@
       "biomecanica": {
         "simulador": "palanca_piernas",
         "angulo_cadera_deg": 60,
-        "flexion_rodilla_deg": 0
+        "flexion_rodilla_deg": 0,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -23505,7 +23782,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -23690,7 +23968,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -23750,7 +24029,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -23819,7 +24099,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -24004,7 +24285,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -24116,7 +24398,8 @@
         "rodar_columna"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -24170,7 +24453,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -24337,7 +24621,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -24390,7 +24675,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -24446,7 +24732,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 130
       },
       "variantes": [
         {
@@ -24454,7 +24741,10 @@
           "descripcion": "Solo hasta la zona dorsal con las manos en los muslos",
           "elimina_tags": [
             "flexion_cadera_profunda"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -24509,7 +24799,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -24728,7 +25019,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -24845,7 +25137,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -24916,7 +25209,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -24988,7 +25282,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -25060,7 +25355,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -25135,7 +25431,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -25208,7 +25505,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -25281,7 +25579,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -25422,7 +25721,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [
         {
@@ -25431,7 +25731,10 @@
           "elimina_tags": [
             "impacto",
             "flexion_cadera_profunda"
-          ]
+          ],
+          "parametros": {
+            "flexion_cadera_max_deg": 90
+          }
         }
       ],
       "claves": [
@@ -25574,7 +25877,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_inicial_deg": 90
+        "flexion_rodilla_inicial_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -26058,7 +26362,8 @@
       ],
       "biomecanica": {
         "simulador": "pedal_silla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -26119,7 +26424,8 @@
         "extension_cadera_final"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -26225,7 +26531,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -26399,7 +26706,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -26452,7 +26760,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -26849,7 +27158,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -26902,7 +27212,8 @@
       ],
       "biomecanica": {
         "simulador": "rodilla_sentadilla",
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -26966,7 +27277,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -27031,7 +27343,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 60
+        "flexion_rodilla_deg": 60,
+        "flexion_cadera_max_deg": 60
       },
       "variantes": [
         {
@@ -27095,7 +27408,8 @@
         "aduccion_cadera"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -27254,7 +27568,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -27471,7 +27786,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -27672,7 +27988,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -27725,7 +28042,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -27839,7 +28157,8 @@
       ],
       "biomecanica": {
         "simulador": null,
-        "flexion_rodilla_deg": 90
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -27954,7 +28273,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -28055,7 +28375,8 @@
         "aduccion_cadera"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28106,7 +28427,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28157,7 +28479,8 @@
         "overhead"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28212,7 +28535,8 @@
         "flexion_cadera_profunda"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -28266,7 +28590,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28376,7 +28701,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28478,7 +28804,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28578,7 +28905,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28627,7 +28955,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28775,7 +29104,8 @@
         "asimetrico"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [],
       "claves": [
@@ -28875,7 +29205,8 @@
         "respiracion"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -28926,7 +29257,8 @@
         "extension_cadera_final"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 120
       },
       "variantes": [],
       "claves": [
@@ -29201,7 +29533,8 @@
         "escapula_estabilidad"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 140
       },
       "variantes": [],
       "claves": [
@@ -29255,7 +29588,8 @@
         "control_neutro"
       ],
       "biomecanica": {
-        "simulador": null
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
       },
       "variantes": [
         {
@@ -30440,7 +30774,8 @@
         }
       ],
       "limites": {
-        "dolor_max_eva": 3
+        "dolor_max_eva": 3,
+        "flexion_cadera_max_deg": 90
       },
       "sustituciones": {
         "ref_elephant": {
@@ -30531,7 +30866,8 @@
         }
       ],
       "limites": {
-        "dolor_max_eva": 3
+        "dolor_max_eva": 3,
+        "flexion_cadera_max_deg": 90
       },
       "sustituciones": {
         "ref_elephant": {
