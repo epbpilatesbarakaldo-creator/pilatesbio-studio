@@ -20,6 +20,9 @@ const reglas: [string, (e: any, t: Set<string>, m: Set<string>, n: string) => bo
   ['cadena cerrada', (e, t, m) => e.fisica === 'carro_empuje' && m.has('ext_rodilla') && m.has('ext_cadera') && !t.has('cadena_cerrada_mmii') && !t.has('apoyo_manos_carga_alta'), 'empuje del carro con piernas sin cadena_cerrada_mmii'],
   ['rodilla en carga', (e, t, m) => t.has('cadena_cerrada_mmii') && (m.has('ext_rodilla') || (m.has('flex_rodilla') && /^de_pie/.test(e.posicion))) && e.biomecanica?.flexion_rodilla_deg == null && e.biomecanica?.flexion_rodilla_inicial_deg == null, 'rodilla en carga sin ángulo: el motor no aplicaría el límite de flexión'],
   ['impacto', (e, t, m, n) => /jump|salto/.test(n) && !t.has('impacto'), 'salto sin tag impacto'],
+  // Revisión 14/12/2026: inversiones, pica y estiramientos de isquios llevan la cadera por encima de 90°;
+  // sin el tag pasaban en prótesis de cadera (abordaje posterior) y choque femoroacetabular.
+  ['cadera >90', (e, t, m, n) => (t.has('inversion') || /elephant|washer|hamstring stretch|estiramiento de isquios|roll up|neck pull|single straight leg/.test(n)) && !t.has('flexion_cadera_profunda'), 'inversión, pica o estiramiento de isquios sin flexion_cadera_profunda'],
   ['tobillo', (e, t, m) => m.has('flex_plantar') && e.fisica !== 'gravedad' && !t.has('carga_tobillo') && e.posicion !== 'supino', 'flexión plantar con resistencia sin carga_tobillo'],
 ];
 for (const e of EX as any[]) {

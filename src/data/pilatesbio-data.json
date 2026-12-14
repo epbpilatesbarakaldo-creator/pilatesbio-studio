@@ -217,7 +217,8 @@
       "tags": [
         "supino",
         "flexion_espinal_cargada",
-        "cabeza_elevada"
+        "cabeza_elevada",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": "flexion_tronco",
@@ -228,14 +229,16 @@
           "id": "roll_down_asistido",
           "descripcion": "Roll down parcial sentado con banda",
           "elimina_tags": [
-            "cabeza_elevada"
+            "cabeza_elevada",
+            "flexion_cadera_profunda"
           ]
         },
         {
           "id": "half_roll_back",
           "descripcion": "Half roll back con soft ball en las lumbares, sin llegar abajo",
           "elimina_tags": [
-            "cabeza_elevada"
+            "cabeza_elevada",
+            "flexion_cadera_profunda"
           ]
         }
       ],
@@ -811,7 +814,8 @@
       "tags": [
         "apoyo_manos_carga_parcial",
         "escapula_estabilidad",
-        "flexion_espinal"
+        "flexion_espinal",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -5030,12 +5034,21 @@
       ],
       "tags": [
         "apoyo_manos_carga_parcial",
-        "flexion_espinal"
+        "flexion_espinal",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "hamstring3_90",
+          "descripcion": "Bisagra solo hasta el tronco horizontal (cadera a 90°), manos en el asiento",
+          "elimina_tags": [
+            "flexion_cadera_profunda"
+          ]
+        }
+      ],
       "claves": [
         "Bisagra de cadera con columna larga"
       ],
@@ -5081,7 +5094,8 @@
         "cabeza_elevada",
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
-        "asimetrico"
+        "asimetrico",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": "palanca_piernas",
@@ -5275,7 +5289,8 @@
         "flexion_espinal_cargada",
         "cabeza_elevada",
         "flexion_espinal",
-        "rodar_columna"
+        "rodar_columna",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": "flexion_tronco",
@@ -5398,7 +5413,8 @@
         "supino",
         "inversion",
         "palanca_larga_piernas",
-        "rotacion_espinal"
+        "rotacion_espinal",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -5532,7 +5548,8 @@
         "inversion",
         "flexion_espinal",
         "palanca_larga_piernas",
-        "presion_intraabdominal_alta"
+        "presion_intraabdominal_alta",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -5871,7 +5888,8 @@
         "supino",
         "inversion",
         "flexion_espinal",
-        "asimetrico"
+        "asimetrico",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -5932,7 +5950,8 @@
         "inversion",
         "rodar_columna",
         "flexion_espinal_cargada",
-        "palanca_larga_piernas"
+        "palanca_larga_piernas",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -6116,7 +6135,8 @@
       "tags": [
         "supino",
         "inversion",
-        "asimetrico"
+        "asimetrico",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -7710,7 +7730,8 @@
         "inversion",
         "flexion_espinal",
         "rodar_columna",
-        "palanca_larga_piernas"
+        "palanca_larga_piernas",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -8738,7 +8759,8 @@
         "supino",
         "inversion",
         "flexion_espinal",
-        "rodar_columna"
+        "rodar_columna",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -8906,7 +8928,8 @@
       "tags": [
         "flexion_espinal",
         "inversion",
-        "apoyo_manos_carga_parcial"
+        "apoyo_manos_carga_parcial",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -14621,12 +14644,21 @@
       "tags": [
         "supino",
         "asimetrico",
-        "control_neutro"
+        "control_neutro",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
       },
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "isquios_muelle_90",
+          "descripcion": "Pierna solo hasta la vertical (90°): se estira extendiendo la rodilla, no subiendo más la pierna",
+          "elimina_tags": [
+            "flexion_cadera_profunda"
+          ]
+        }
+      ],
       "claves": [
         "La otra pierna estirada en la mesa",
         "Pelvis quieta"
@@ -14679,7 +14711,8 @@
       "tags": [
         "supino",
         "flexion_espinal_cargada",
-        "cabeza_elevada"
+        "cabeza_elevada",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -16450,7 +16483,8 @@
       "tags": [
         "supino",
         "flexion_espinal_cargada",
-        "cabeza_elevada"
+        "cabeza_elevada",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -18380,7 +18414,8 @@
       ],
       "tags": [
         "flexion_espinal_cargada",
-        "cabeza_elevada"
+        "cabeza_elevada",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -18437,7 +18472,8 @@
         "supino",
         "flexion_espinal_cargada",
         "cabeza_elevada",
-        "overhead"
+        "overhead",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -24130,7 +24166,8 @@
       "tags": [
         "supino",
         "inversion",
-        "asimetrico"
+        "asimetrico",
+        "flexion_cadera_profunda"
       ],
       "biomecanica": {
         "simulador": null
@@ -30394,12 +30431,51 @@
             "aduccion_cadera"
           ],
           "modificacion": "Evitar la combinación flexión + aducción + rotación interna"
+        },
+        {
+          "tags": [
+            "flexion_espinal"
+          ],
+          "modificacion": "Sentado: redondear la columna sin llevar el tronco por delante de la vertical de la pelvis (sentado alto, sobre cojín o cuña)"
         }
       ],
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "ref_elephant": {
+          "por": "chair_kneeling_plank",
+          "tipo": "ejercicio"
+        },
+        "ref_knee_stretch": {
+          "por": "fund_hover",
+          "tipo": "ejercicio"
+        },
+        "mat_single_straight_leg": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "cad_roll_up_bar": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        },
+        "sc_roll_up": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        },
+        "acc_banda_roll_up": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        },
+        "acc_aro_roll_up": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        },
+        "mat_neck_pull": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "gluteo_medio",
         "control_neutro"
@@ -30446,12 +30522,51 @@
             "rodar_columna"
           ],
           "modificacion": "Evitar (manual del estudio)"
+        },
+        {
+          "tags": [
+            "flexion_espinal"
+          ],
+          "modificacion": "Sentado: redondear la columna sin llevar el tronco por delante de la vertical de la pelvis (sentado alto, sobre cojín o cuña)"
         }
       ],
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "ref_elephant": {
+          "por": "chair_kneeling_plank",
+          "tipo": "ejercicio"
+        },
+        "ref_knee_stretch": {
+          "por": "fund_hover",
+          "tipo": "ejercicio"
+        },
+        "mat_single_straight_leg": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "cad_roll_up_bar": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        },
+        "sc_roll_up": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        },
+        "acc_banda_roll_up": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        },
+        "acc_aro_roll_up": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        },
+        "mat_neck_pull": {
+          "por": "cad_roll_back",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "gluteo_medio",
         "cadena_cerrada_mmii",
