@@ -25,6 +25,8 @@ const reglas: [string, (e: any, t: Set<string>, m: Set<string>, n: string) => bo
   ['angulo cadera', (e, t, m) => ((e.biomecanica?.flexion_cadera_max_deg ?? 0) > 90) !== t.has('flexion_cadera_profunda'), 'el ángulo de cadera (>90°) y el tag flexion_cadera_profunda no coinciden'],
   ['cadera sin angulo', (e, t, m) => (m.has('flex_cadera') || ['sentado', 'sentado_sacro', 'cuadrupedia'].includes(e.posicion) || t.has('flexion_cadera_profunda')) && e.biomecanica?.flexion_cadera_max_deg == null, 'cadera flexionada sin flexion_cadera_max_deg: el motor no aplicaría el límite de cadera'],
   ['cadera >90', (e, t, m, n) => (t.has('inversion') || /elephant|washer|hamstring stretch|estiramiento de isquios|roll up|neck pull|single straight leg/.test(n)) && !t.has('flexion_cadera_profunda'), 'inversión, pica o estiramiento de isquios sin flexion_cadera_profunda'],
+  // Bloque Sculpt (15/12/2026): el peso en manos o tobillos se declara con carga_externa y el nombre lo dice
+  ['pesas', (e, t, m, n) => /mancuerna|tobillera|\bpesas?\b/.test(n) !== t.has('carga_externa'), 'nombre con pesas o tobilleras y tag carga_externa no coinciden'],
   ['tobillo', (e, t, m) => m.has('flex_plantar') && e.fisica !== 'gravedad' && !t.has('carga_tobillo') && e.posicion !== 'supino', 'flexión plantar con resistencia sin carga_tobillo'],
 ];
 for (const e of EX as any[]) {

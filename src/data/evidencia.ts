@@ -82,10 +82,12 @@ export const REFS: Record<string, Referencia> = {
   inufusa1996: R('8923625', 'Inufusa A et al.', 1996, 'Spine (Phila Pa 1976)', 'Estudio en cadáver', 'Anatomic changes of the spinal canal and intervertebral foramen associated with flexion-extension movement', '10.1097/00007632-199611010-00002'),
   kalichman2009: R('19139672', 'Kalichman L et al.', 2009, 'Spine (Phila Pa 1976)', 'Estudio transversal', 'Spondylolysis and spondylolisthesis: prevalence and association with low back pain in the adult community-based population', '10.1097/BRS.0b013e31818edcfd'),
   pieters2020: R('31726927', 'Pieters L et al.', 2020, 'J Orthop Sports Phys Ther', 'Revisión de revisiones', 'An update of systematic reviews examining the effectiveness of conservative physical therapy interventions for subacromial shoulder pain', '10.2519/jospt.2020.8498'),
-  // Revisión del 14/12/2026: novedades de 2026. PMID comprobados en PubMed/PMC el 14/12/2026.
+  // Revisión del 14/12/2026: novedades de 2026. PMID comprobados en PubMed/PMC el 14/12/2026; dent2018 y schmitz2009 (bloque Sculpt), el 15/12/2026.
   zhang2026: R('42669811', 'Zhang J, Su Y', 2026, 'J Back Musculoskelet Rehabil', 'Revisión sistemática y metaanálisis', 'Efficacy of Pilates on chronic low back pain in women: A systematic review and meta-analysis', '10.1177/10538127261483829'),
   kemmler2026: R('41699562', 'Kemmler W et al.', 2026, 'BMC Endocr Disord', 'Guía de práctica clínica (DVO)', 'Exercise for fracture prevention - evidence and consensus-based practice guideline of the osteology umbrella association (DVO)', '10.1186/s12902-026-02194-1'),
   capoccia2026: R('41995887', 'Capoccia Giovannini S et al.', 2026, 'Hernia', 'Revisión sistemática y metaanálisis', 'Non operative management of postpartum Diastasis Recti: a systematic review and metanalysis of randomized controlled trials', '10.1007/s10029-026-03671-1'),
+  dent2018: R('30498820', 'Dent E et al.', 2018, 'J Nutr Health Aging', 'Guía de práctica clínica (ICFSR)', 'International Clinical Practice Guidelines for Sarcopenia (ICFSR): Screening, Diagnosis and Management', '10.1007/s12603-018-1139-9'),
+  schmitz2009: R('19675330', 'Schmitz KH et al.', 2009, 'N Engl J Med', 'Ensayo clínico aleatorizado (PAL)', 'Weight lifting in women with breast-cancer-related lymphedema'),
   brunamejias2026: R('42783641', 'Bruna-Mejias A et al.', 2026, 'J Funct Morphol Kinesiol', 'Revisión sistemática y metaanálisis', 'Exercise Loading Strategies for Patellar Tendinopathy: A Systematic Review and Meta-Analysis of Clinical Outcomes', '10.3390/jfmk11030348'),
 };
 
@@ -106,7 +108,7 @@ export const EVIDENCIA_PAT: Record<string, string[]> = {
   alteraciones_cervicales: ['blanpied2017'],
   manguito_subacromial: ['diercks2014', 'kibler2013', 'pieters2020'],
   inestabilidad_escapular: ['kibler2013'],
-  cancer_mama: ['campbell2019'],
+  cancer_mama: ['campbell2019', 'schmitz2009'],
   oncologico: ['campbell2019'],
   artrosis_cadera: ['bannuru2019', 'kolasinski2020'],
   bursitis_trocanterea: ['mellor2018', 'grimaldi2015'],
@@ -127,7 +129,7 @@ export const EVIDENCIA_PAT: Record<string, string[]> = {
   posparto: ['acog2020', 'benjamin2014', 'dumoulin2018', 'capoccia2026'],
   suelo_pelvico: ['dumoulin2018'],
   osteoporosis: ['giangregorio2014', 'watson2018', 'brookewavell2022', 'kemmler2026'],
-  sarcopenia: ['cruzjentoft2019'],
+  sarcopenia: ['cruzjentoft2019', 'dent2018'],
   menopausia: ['watson2018', 'giangregorio2014', 'kemmler2026', 'zhang2026'],
   dolor_cronico: ['geneen2017', 'hayden2021', 'wells2013', 'zhang2026'],
   fibromialgia: ['macfarlane2017'],

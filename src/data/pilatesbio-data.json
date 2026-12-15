@@ -38,7 +38,8 @@
     "carga_tobillo": "Carga sobre tobillo y antepié (flexión plantar con resistencia)",
     "flexion_espinal": "Flexión de columna hasta el rango final, aunque sea sin carga",
     "impacto": "Saltos y aterrizajes (jumpboard): carga de impacto en tobillo, rodilla y suelo pélvico",
-    "extension_cadera_final": "Extensión de cadera por detrás de la línea del cuerpo (zancadas, splits y estiramientos de psoas)"
+    "extension_cadera_final": "Extensión de cadera por detrás de la línea del cuerpo (zancadas, splits y estiramientos de psoas)",
+    "carga_externa": "Pesas o tobilleras: carga externa en las manos o en las piernas"
   },
   "muelles": {
     "referencia": "rojo",
@@ -29726,6 +29727,1674 @@
         "sc_toe_taps"
       ],
       "origen": "repertorio"
+    },
+    {
+      "id": "acc_pesas_biceps",
+      "nombre": "Bíceps de pie con mancuernas",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "2-3 × 10-12",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "dobla los codos y sube las mancuernas"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájalas despacio"
+        }
+      ],
+      "enfoque": [
+        "bíceps",
+        "braquial",
+        "transverso"
+      ],
+      "tags": [
+        "carga_externa",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Codos pegados a los costados",
+        "Hombros lejos de las orejas",
+        "Costillas cerradas: el tronco no se balancea"
+      ],
+      "errores": [
+        "Balancear el tronco para subir el peso",
+        "Adelantar los codos",
+        "Bloquear la respiración"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_codo",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "cad_standing_biceps",
+        "acc_banda_biceps",
+        "acc_fitball_pared"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_chest_expansion",
+      "nombre": "Chest expansion de pie con mancuernas",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "integracion",
+      "posicion": "de_pie",
+      "dosis": "6-8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "lleva los brazos atrás y gira la cabeza a un lado y al otro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve la cabeza al centro y los brazos adelante"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "deltoides posterior",
+        "romboides",
+        "tríceps"
+      ],
+      "tags": [
+        "carga_externa",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Crecer hacia el techo antes de llevar los brazos atrás",
+        "El esternón no se adelanta",
+        "La cabeza gira sin inclinarse"
+      ],
+      "errores": [
+        "Arquear la zona lumbar al llevar los brazos atrás",
+        "Encoger los hombros",
+        "Girar la cabeza con prisa"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_hombro",
+        "retr_escapula",
+        "rot_cervical"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_remo",
+        "acc_banda_aperturas_supino",
+        "acc_banda_pull_apart"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_scaption",
+      "nombre": "Elevación de brazos en el plano de la escápula con mancuernas (hasta 90°)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "2-3 × 10",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "eleva los brazos en diagonal hasta la altura de los hombros"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájalos despacio"
+        }
+      ],
+      "enfoque": [
+        "deltoides",
+        "serrato anterior",
+        "trapecio inferior",
+        "rotadores externos"
+      ],
+      "tags": [
+        "carga_externa",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "angulo_hombro_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Brazos algo por delante del cuerpo y pulgares hacia arriba",
+        "Solo hasta la altura de los hombros",
+        "La escápula se desliza sin subir hacia la oreja"
+      ],
+      "errores": [
+        "Subir por encima de los hombros",
+        "Encoger el trapecio superior",
+        "Arquear la zona lumbar"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "abd_hombro",
+        "flex_hombro"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_circulos",
+        "acc_rulo_aperturas",
+        "acc_fitball_pared"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_shaving",
+      "nombre": "Shaving de pie con mancuernas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "6-8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira los brazos en diagonal hacia arriba"
+        },
+        {
+          "fase": "inhala",
+          "accion": "dobla los codos y vuelve detrás de la cabeza"
+        }
+      ],
+      "enfoque": [
+        "tríceps",
+        "deltoides",
+        "serrato anterior"
+      ],
+      "tags": [
+        "carga_externa",
+        "overhead",
+        "escapula_estabilidad",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "shaving_pesas_bajo",
+          "descripcion": "Brazos estirados hacia delante a la altura de los ojos, sin pasar de 90°",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Las mancuernas rozan la nuca sin empujar la cabeza hacia delante",
+        "Costillas cerradas al estirar hacia arriba",
+        "Codos abiertos en la línea de las orejas"
+      ],
+      "errores": [
+        "Adelantar la cabeza",
+        "Abrir las costillas y arquear la zona lumbar",
+        "Encoger los hombros"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_codo",
+        "flex_hombro"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_pesas_scaption",
+        "ref_shaving",
+        "acc_rulo_iyt"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_sentadilla",
+      "nombre": "Sentadilla con mancuernas",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "2-3 × 10",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja llevando la cadera atrás"
+        },
+        {
+          "fase": "exhala",
+          "accion": "empuja el suelo y sube"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "aductores"
+      ],
+      "tags": [
+        "carga_externa",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "sentadilla_pesas_60",
+          "descripcion": "Media sentadilla: bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60,
+            "flexion_cadera_max_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Rodillas en la línea del segundo dedo",
+        "Peso repartido entre talón y antepié",
+        "Columna larga: la cadera va atrás como para sentarse"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Despegar los talones",
+        "Redondear la espalda al bajar"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "flex_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_sentadilla_pared",
+        "mat_squat",
+        "acc_fitball_sentadilla"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_sumo",
+      "nombre": "Sentadilla sumo con una mancuerna",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "2-3 × 10",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja con las rodillas abiertas"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube apretando los glúteos"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "glúteo mayor",
+        "cuádriceps"
+      ],
+      "tags": [
+        "carga_externa",
+        "cadena_cerrada_mmii",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "sumo_pesas_60",
+          "descripcion": "Bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60,
+            "flexion_cadera_max_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "Pies más abiertos que la cadera y puntas hacia fuera",
+        "La mancuerna cuelga entre las piernas con los brazos largos",
+        "Las rodillas siguen la dirección de los pies"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Inclinar el tronco hacia delante",
+        "Despegar los talones"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "flex_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_sentadilla_pared",
+        "mat_squat",
+        "acc_fitball_sentadilla"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_zancada_atras",
+      "nombre": "Zancada atrás con mancuernas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "6-8 por pierna",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "da un paso atrás y baja"
+        },
+        {
+          "fase": "exhala",
+          "accion": "empuja con el pie de delante y vuelve"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "glúteo medio (pierna de apoyo)"
+      ],
+      "tags": [
+        "carga_externa",
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "extension_cadera_final"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "zancada_pesas_corta",
+          "descripcion": "Bajar solo hasta 60° de rodilla, con una mano en la pared",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60,
+            "flexion_cadera_max_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "La rodilla de delante sobre el tobillo",
+        "Pelvis nivelada y mirando al frente",
+        "El tronco sube y baja vertical"
+      ],
+      "errores": [
+        "La rodilla de delante se va hacia dentro",
+        "Inclinar el tronco hacia delante",
+        "Dar un paso tan corto que la rodilla pase por delante de los dedos"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "flex_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_lunge_static",
+        "mat_squat",
+        "acc_banda_sentadilla"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_zancada_lateral",
+      "nombre": "Zancada lateral con mancuernas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "integracion",
+      "posicion": "de_pie",
+      "dosis": "6 por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "da un paso al lado y baja sobre esa pierna"
+        },
+        {
+          "fase": "exhala",
+          "accion": "empuja y vuelve al centro"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "aductores",
+        "cuádriceps",
+        "glúteo mayor"
+      ],
+      "tags": [
+        "carga_externa",
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "zancada_lateral_corta",
+          "descripcion": "Paso corto: bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60,
+            "flexion_cadera_max_deg": 60
+          }
+        }
+      ],
+      "claves": [
+        "La pierna que se queda está estirada",
+        "La cadera va atrás, como al sentarse de lado",
+        "Rodilla de la pierna que baja sobre el pie"
+      ],
+      "errores": [
+        "La rodilla que baja se va hacia dentro",
+        "Redondear la espalda",
+        "Paso más largo de lo que se controla"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "flex_cadera",
+        "abd_cadera"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_sentadilla",
+        "mat_lunge_static",
+        "chair_lateral_lunge"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_talones",
+      "nombre": "Elevación de talones con mancuernas",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "2-3 × 12-15",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube a la punta de los pies"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja los talones despacio"
+        }
+      ],
+      "enfoque": [
+        "tríceps sural",
+        "musculatura intrínseca del pie"
+      ],
+      "tags": [
+        "carga_externa",
+        "cadena_cerrada_mmii",
+        "carga_tobillo"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Subir por el dedo gordo y el segundo dedo",
+        "Bajada lenta en 3 s",
+        "Rodillas estiradas sin bloquear"
+      ],
+      "errores": [
+        "El tobillo se va hacia fuera al subir",
+        "Bajar de golpe",
+        "Inclinar el cuerpo hacia delante"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_plantar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_talones",
+        "chair_seated_pumping",
+        "chair_single_leg_pump"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_remo_cuadrupedia",
+      "nombre": "Remo a un brazo en cuadrupedia con mancuerna",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "cuadrupedia",
+      "dosis": "8-10 por brazo",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva el codo hacia el techo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja la mancuerna despacio"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "romboides",
+        "trapecio medio",
+        "oblicuos"
+      ],
+      "tags": [
+        "carga_externa",
+        "cuadrupedia",
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "asimetrico",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "Manos bajo los hombros y rodillas bajo la cadera",
+        "La pelvis no gira al subir el codo",
+        "El codo pasa rozando las costillas"
+      ],
+      "errores": [
+        "Rotar el tronco para subir el peso",
+        "Hundir el hombro del brazo de apoyo",
+        "Tirar con el cuello"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_hombro",
+        "flex_codo",
+        "retr_escapula",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_remo",
+        "cad_seated_rowing",
+        "ref_standing_row"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_tob_patada_cuadrupedia",
+      "nombre": "Patada de glúteo en cuadrupedia con tobillera",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "cuadrupedia",
+      "dosis": "10 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "estira la pierna hacia atrás hasta la línea del cuerpo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve sin apoyar la rodilla"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "transverso"
+      ],
+      "tags": [
+        "carga_externa",
+        "cuadrupedia",
+        "rodillas_apoyo",
+        "apoyo_manos_carga_parcial",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "La pierna sube solo hasta la línea del cuerpo",
+        "La zona lumbar no se arquea",
+        "Pelvis horizontal"
+      ],
+      "errores": [
+        "Subir la pierna por encima de la cadera arqueando la lumbar",
+        "Rotar la pelvis",
+        "Hundir los hombros"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_cadera",
+        "estab_lumbar",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_ext_cadera_pie",
+        "fund_superman",
+        "mat_shoulder_bridge"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_plancha_remo",
+      "nombre": "Plancha con remo alterno y mancuernas (renegade row)",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "plancha",
+      "dosis": "4-6 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "lleva un codo hacia el techo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a apoyar la mancuerna"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "serrato anterior",
+        "oblicuos",
+        "transverso"
+      ],
+      "tags": [
+        "carga_externa",
+        "apoyo_manos_carga_alta",
+        "presion_intraabdominal_alta",
+        "asimetrico",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "plancha_remo_rodillas",
+          "descripcion": "Con las rodillas apoyadas y las piernas abiertas",
+          "elimina_tags": [
+            "apoyo_manos_carga_alta",
+            "presion_intraabdominal_alta"
+          ],
+          "anade_tags": [
+            "apoyo_manos_carga_parcial",
+            "rodillas_apoyo"
+          ]
+        }
+      ],
+      "claves": [
+        "Mancuernas que no rueden y pies separados a la anchura de la cadera",
+        "La pelvis no se mueve al subir el codo",
+        "Empujar el suelo con la mano de apoyo"
+      ],
+      "errores": [
+        "Rotar la pelvis",
+        "Hundir la zona lumbar",
+        "Bloquear la respiración durante el remo"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_hombro",
+        "flex_codo",
+        "retr_escapula",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_pesas_remo_cuadrupedia",
+        "mat_plank_shoulder_taps",
+        "acc_pesas_pullover"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_chest_press",
+      "nombre": "Press de pecho en supino con mancuernas",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "2-3 × 10",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "empuja las mancuernas hacia el techo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja hasta apoyar los codos"
+        }
+      ],
+      "enfoque": [
+        "pectoral mayor",
+        "tríceps",
+        "serrato anterior"
+      ],
+      "tags": [
+        "carga_externa",
+        "supino",
+        "control_neutro",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Rodillas flexionadas y pies apoyados",
+        "Codos a unos 45° del cuerpo",
+        "Al final, las escápulas se separan sin despegar los hombros del suelo"
+      ],
+      "errores": [
+        "Arquear la zona lumbar al empujar",
+        "Abrir los codos en cruz",
+        "Doblar las muñecas"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "add_hombro_h",
+        "ext_codo",
+        "protr_escapula"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_press_pecho",
+        "acc_fitball_pared",
+        "acc_rulo_aperturas"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_puente_press",
+      "nombre": "Puente con press de pecho y mancuernas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "fuerza",
+      "posicion": "supino",
+      "dosis": "8 repeticiones manteniendo el puente",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara en el puente con los codos apoyados"
+        },
+        {
+          "fase": "exhala",
+          "accion": "empuja las mancuernas hacia el techo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájalas sin que baje la pelvis"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "isquiotibiales",
+        "pectoral mayor",
+        "tríceps"
+      ],
+      "tags": [
+        "carga_externa",
+        "supino",
+        "cadena_cerrada_mmii",
+        "control_neutro",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pelvis alta y quieta mientras trabajan los brazos",
+        "Peso en los hombros, no en el cuello",
+        "Rodillas a la anchura de la cadera"
+      ],
+      "errores": [
+        "La pelvis cae con cada press",
+        "Arquear la zona lumbar para subir más",
+        "Rodillas que se abren"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_cadera",
+        "add_hombro_h",
+        "ext_codo",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_shoulder_bridge",
+        "acc_fitball_puente_articulado",
+        "acc_rulo_puente"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_pullover",
+      "nombre": "Pullover en supino con una mancuerna",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6-8 repeticiones",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "lleva la mancuerna por encima de la cabeza"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve sobre el pecho cerrando las costillas"
+        }
+      ],
+      "enfoque": [
+        "dorsal ancho",
+        "serrato anterior",
+        "transverso",
+        "oblicuos"
+      ],
+      "tags": [
+        "carga_externa",
+        "supino",
+        "overhead",
+        "control_neutro",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "pullover_corto",
+          "descripcion": "Solo hasta la vertical de los ojos, sin llevar los brazos detrás de la cabeza",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Una mancuerna sujeta con las dos manos",
+        "Las costillas no se abren cuando los brazos van atrás",
+        "El rango lo marca la lumbar pegada al suelo"
+      ],
+      "errores": [
+        "Arquear la espalda al bajar los brazos",
+        "Doblar mucho los codos",
+        "Soltar el abdomen en la vuelta"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_hombro",
+        "ext_hombro",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_pesas_chest_press",
+        "fund_dead_bug",
+        "acc_foam_dead_bug"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_dead_bug",
+      "nombre": "Dead bug con mancuernas",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6 por lado",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "prepara en mesa con las mancuernas sobre los hombros"
+        },
+        {
+          "fase": "exhala",
+          "accion": "aleja el brazo y la pierna contrarios"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve"
+        }
+      ],
+      "enfoque": [
+        "transverso",
+        "oblicuos",
+        "recto abdominal",
+        "serrato anterior"
+      ],
+      "tags": [
+        "carga_externa",
+        "supino",
+        "control_neutro",
+        "asimetrico",
+        "overhead"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "dead_bug_pesas_bajo",
+          "descripcion": "Brazo solo hasta la altura de los ojos",
+          "elimina_tags": [
+            "overhead"
+          ]
+        }
+      ],
+      "claves": [
+        "Mancuernas sobre los hombros y rodillas sobre la cadera al empezar",
+        "La lumbar no se despega mientras se alejan brazo y pierna contrarios",
+        "Exhalar al alejar"
+      ],
+      "errores": [
+        "Arquear la zona lumbar al estirar la pierna",
+        "Dejar caer el brazo de golpe",
+        "Contener la respiración"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "estab_lumbar",
+        "flex_hombro",
+        "ext_cadera",
+        "ext_rodilla"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_dead_bug",
+        "acc_foam_dead_bug",
+        "acc_banda_dead_bug"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_hundred",
+      "nombre": "Hundred con mancuernas ligeras",
+      "equipo": "mat",
+      "nivel": 3,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "10 series de 10 bombeos",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "5 bombeos de brazos"
+        },
+        {
+          "fase": "exhala",
+          "accion": "5 bombeos de brazos"
+        }
+      ],
+      "enfoque": [
+        "recto abdominal",
+        "transverso",
+        "oblicuos",
+        "tríceps"
+      ],
+      "tags": [
+        "carga_externa",
+        "supino",
+        "flexion_espinal_cargada",
+        "cabeza_elevada",
+        "palanca_larga_piernas",
+        "presion_intraabdominal_alta"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "hundred_pesas_mesa",
+          "descripcion": "Piernas en mesa (90°/90°) y cabeza apoyada",
+          "elimina_tags": [
+            "cabeza_elevada",
+            "flexion_espinal_cargada",
+            "palanca_larga_piernas"
+          ]
+        }
+      ],
+      "claves": [
+        "Mancuernas muy ligeras: el bombeo sale del hombro, no del codo",
+        "Escápulas ancladas y mirada al ombligo",
+        "La lumbar no se despega del suelo"
+      ],
+      "errores": [
+        "Tensión cervical",
+        "Bombear con los codos",
+        "Abombar el abdomen"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_tronco",
+        "flex_hombro_ext",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_hundred",
+        "acc_rulo_prep_abdominal",
+        "mat_chest_lift"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_tob_puente_marcha",
+      "nombre": "Puente con marcha y tobilleras",
+      "equipo": "mat",
+      "nivel": 2,
+      "bloque": "core",
+      "posicion": "supino",
+      "dosis": "6-8 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "levanta un pie manteniendo la pelvis alta"
+        },
+        {
+          "fase": "inhala",
+          "accion": "vuelve a apoyarlo"
+        }
+      ],
+      "enfoque": [
+        "glúteo mayor",
+        "glúteo medio (pierna de apoyo)",
+        "isquiotibiales",
+        "transverso"
+      ],
+      "tags": [
+        "carga_externa",
+        "supino",
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "gluteo_medio",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [],
+      "claves": [
+        "La pelvis no cae hacia el lado de la pierna que sube",
+        "La rodilla sube hasta la altura de la cadera, no más",
+        "Peso en los hombros, no en el cuello"
+      ],
+      "errores": [
+        "Pelvis que cae o rota",
+        "Arquear la zona lumbar",
+        "Llevar la rodilla hacia el pecho"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "ext_cadera",
+        "flex_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_bridge_march",
+        "mat_shoulder_bridge",
+        "cad_bicycle_springs"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_rotacion_externa",
+      "nombre": "Rotación externa de hombro tumbado de lado con mancuerna",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "2-3 × 10-12 por lado",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "gira el antebrazo hacia el techo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájalo despacio"
+        }
+      ],
+      "enfoque": [
+        "infraespinoso",
+        "redondo menor",
+        "rotadores externos",
+        "trapecio medio"
+      ],
+      "tags": [
+        "carga_externa",
+        "decubito_lateral",
+        "escapula_estabilidad",
+        "asimetrico"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Toalla enrollada entre el codo y las costillas",
+        "El codo no se despega del costado",
+        "Movimiento corto y lento"
+      ],
+      "errores": [
+        "Rotar el tronco hacia atrás",
+        "Separar el codo del cuerpo",
+        "Usar demasiado peso"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "rot_ext_hombro"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_rot_ext",
+        "ref_rot_ext_shoulder",
+        "cad_rot_ext_shoulder"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_tob_elevacion_lateral",
+      "nombre": "Elevación de pierna de lado con tobillera",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "10-12 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube la pierna de arriba"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájala sin apoyarla"
+        }
+      ],
+      "enfoque": [
+        "glúteo medio",
+        "glúteo menor",
+        "oblicuos"
+      ],
+      "tags": [
+        "carga_externa",
+        "decubito_lateral",
+        "gluteo_medio",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Caderas apiladas y pierna algo por detrás de la línea del cuerpo",
+        "La rodilla mira al frente, no al techo",
+        "Subir solo hasta donde la pelvis no se mueve"
+      ],
+      "errores": [
+        "Rodar la pelvis hacia atrás",
+        "Subir la pierna con la cintura",
+        "Rotar la pierna hacia fuera"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "abd_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "fund_clam",
+        "acc_banda_clam",
+        "fund_plancha_lateral"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_tob_aduccion",
+      "nombre": "Aducción de lado con tobillera (pierna de abajo)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "decubito_lateral",
+      "dosis": "10-12 por pierna",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "sube la pierna de abajo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájala despacio"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "oblicuos"
+      ],
+      "tags": [
+        "carga_externa",
+        "decubito_lateral",
+        "aduccion_cadera",
+        "asimetrico",
+        "control_neutro"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pie de la pierna de arriba apoyado delante o rodilla sobre un cojín",
+        "La pierna de abajo, larga, sube y baja sin rotar",
+        "La cintura no toca el suelo"
+      ],
+      "errores": [
+        "Rodar la pelvis",
+        "Doblar la rodilla de abajo",
+        "Subir con impulso"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "add_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_inner_thigh",
+        "acc_aro_aduccion_lateral",
+        "cad_side_leg_springs"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_pesas_t_prono",
+      "nombre": "Apertura en T en prono con mancuernas",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "8-10 repeticiones",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "abre los brazos en cruz y despégalos del suelo"
+        },
+        {
+          "fase": "inhala",
+          "accion": "bájalos despacio"
+        }
+      ],
+      "enfoque": [
+        "trapecio medio",
+        "romboides",
+        "deltoides posterior"
+      ],
+      "tags": [
+        "carga_externa",
+        "prono",
+        "escapula_estabilidad"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Frente apoyada en una toalla",
+        "Pulgares hacia el techo",
+        "Las escápulas se acercan sin subir hacia las orejas"
+      ],
+      "errores": [
+        "Levantar la cabeza",
+        "Arquear la zona lumbar",
+        "Encoger los hombros"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "abd_hombro_h",
+        "retr_escapula"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_banda_pull_apart",
+        "ref_kneeling_rhomboids",
+        "cad_kneeling_rhomboids"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "acc_tob_curl_prono",
+      "nombre": "Curl de isquios en prono con tobilleras",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "fuerza",
+      "posicion": "prono",
+      "dosis": "2-3 × 10",
+      "respiracion": [
+        {
+          "fase": "exhala",
+          "accion": "dobla las rodillas llevando los talones hacia la nalga"
+        },
+        {
+          "fase": "inhala",
+          "accion": "baja despacio"
+        }
+      ],
+      "enfoque": [
+        "isquiotibiales",
+        "gemelos"
+      ],
+      "tags": [
+        "carga_externa",
+        "prono"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [],
+      "claves": [
+        "Pubis apoyado y cojín fino bajo el abdomen",
+        "Las rodillas no se despegan del suelo",
+        "Bajada lenta"
+      ],
+      "errores": [
+        "Arquear la zona lumbar al subir",
+        "Levantar la pelvis",
+        "Bajar de golpe"
+      ],
+      "fuente": "Pilates con accesorios",
+      "movimientos": [
+        "flex_rodilla",
+        "estab_lumbar"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "acc_pelota_curl_prono",
+        "mat_prone_leg_lift",
+        "mat_shoulder_bridge"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "ref_reverse_lunge_pesas",
+      "nombre": "Zancada atrás en el Reformer con mancuernas",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "6-8 por pierna",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "desliza el pie de atrás con el carro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "vuelve empujando con la pierna de delante"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "glúteo medio (pierna de apoyo)"
+      ],
+      "tags": [
+        "carga_externa",
+        "cadena_cerrada_mmii",
+        "asimetrico",
+        "monopodal_carga",
+        "extension_cadera_final"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "reverse_lunge_pesas_corta",
+          "descripcion": "Recorrido corto, rodilla de delante ≤60°",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60
+          }
+        },
+        {
+          "id": "reverse_lunge_pesas_sin",
+          "descripcion": "Sin mancuernas y con una mano en la barra",
+          "elimina_tags": [
+            "carga_externa"
+          ]
+        }
+      ],
+      "claves": [
+        "Pie de delante en la plataforma y de atrás en el carro",
+        "Mancuernas a los lados y hombros bajos",
+        "La pierna de delante hace todo el trabajo"
+      ],
+      "errores": [
+        "La rodilla de delante se va hacia dentro",
+        "Apoyar el peso en el pie del carro",
+        "Inclinar el tronco"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "flex_rodilla",
+        "flex_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "acc_pesas_zancada_atras",
+        "ref_reverse_lunge",
+        "chair_lunge_pedal"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "ref_squat_pesas",
+      "nombre": "Sentadilla de pie en el Reformer con mancuerna",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8-10 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "baja separando el carro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "sube juntando"
+        }
+      ],
+      "enfoque": [
+        "cuádriceps",
+        "glúteo mayor",
+        "aductores"
+      ],
+      "tags": [
+        "carga_externa",
+        "cadena_cerrada_mmii"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 90,
+        "flexion_cadera_max_deg": 90
+      },
+      "variantes": [
+        {
+          "id": "squat_pesas_corta",
+          "descripcion": "Bajar solo hasta 60° de rodilla",
+          "elimina_tags": [],
+          "parametros": {
+            "flexion_rodilla_deg": 60,
+            "flexion_cadera_max_deg": 60
+          }
+        },
+        {
+          "id": "squat_pesas_sin",
+          "descripcion": "Sin mancuerna",
+          "elimina_tags": [
+            "carga_externa"
+          ]
+        }
+      ],
+      "claves": [
+        "Un pie en la plataforma y otro en el carro",
+        "Una mancuerna sujeta delante del pecho",
+        "Peso repartido entre los dos pies"
+      ],
+      "errores": [
+        "Rodillas hacia dentro",
+        "Redondear la espalda",
+        "El carro se abre de golpe al bajar"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "ext_rodilla",
+        "ext_cadera",
+        "add_cadera",
+        "flex_rodilla",
+        "flex_cadera"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_squat",
+        "ref_jump_segunda",
+        "ref_jump_open_close"
+      ],
+      "origen": "sculpt"
+    },
+    {
+      "id": "ref_side_splits_pesas",
+      "nombre": "Side splits con mancuernas",
+      "equipo": "reformer",
+      "nivel": 3,
+      "bloque": "fuerza",
+      "posicion": "de_pie",
+      "dosis": "8 repeticiones",
+      "muelles": [
+        {
+          "color": "rojo",
+          "n": 1
+        }
+      ],
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "abre el carro"
+        },
+        {
+          "fase": "exhala",
+          "accion": "ciérralo con los aductores"
+        }
+      ],
+      "enfoque": [
+        "aductores",
+        "glúteo medio",
+        "transverso"
+      ],
+      "tags": [
+        "carga_externa",
+        "cadena_cerrada_mmii",
+        "gluteo_medio"
+      ],
+      "biomecanica": {
+        "simulador": null,
+        "flexion_rodilla_deg": 30,
+        "flexion_cadera_max_deg": 30
+      },
+      "variantes": [
+        {
+          "id": "side_splits_pesas_sin",
+          "descripcion": "Sin mancuernas",
+          "elimina_tags": [
+            "carga_externa"
+          ]
+        }
+      ],
+      "claves": [
+        "Mancuernas a los lados del cuerpo",
+        "Peso centrado entre los dos pies",
+        "Rodillas desbloqueadas"
+      ],
+      "errores": [
+        "Inclinarse hacia un lado",
+        "Abrir más de lo que se controla",
+        "Bloquear las rodillas"
+      ],
+      "fuente": "Repertorio contemporáneo",
+      "movimientos": [
+        "abd_cadera",
+        "add_cadera",
+        "estab_pelvis"
+      ],
+      "fisica": "carro_inestable",
+      "sustitutos": [
+        "ref_side_splits",
+        "chair_lateral_lunge",
+        "ref_jump_open_close"
+      ],
+      "origen": "sculpt"
     }
   ],
   "patologias": [
@@ -31687,7 +33356,8 @@
       "priorizar": [
         "extension_espinal",
         "cadena_cerrada_mmii",
-        "asimetrico"
+        "asimetrico",
+        "carga_externa"
       ],
       "progresion": "Extensión y postura → fuerza progresiva (empezar con cargas moderadas y subir hasta cargas altas si se tolera) → equilibrio con perturbaciones → impacto progresivo (solo sin fracturas vertebrales); fuerza al menos 2 días por semana",
       "alias": [
@@ -31731,7 +33401,8 @@
       "priorizar": [
         "cadena_cerrada_mmii",
         "gluteo_medio",
-        "asimetrico"
+        "asimetrico",
+        "carga_externa"
       ],
       "progresion": "Fuerza en cadena cerrada con carga progresiva → equilibrio → potencia",
       "alias": [
@@ -31972,7 +33643,8 @@
       "priorizar": [
         "cadena_cerrada_mmii",
         "extension_espinal",
-        "asimetrico"
+        "asimetrico",
+        "carga_externa"
       ],
       "progresion": "Fuerza con carga progresiva → equilibrio → impacto si se tolera",
       "alias": [
@@ -32011,6 +33683,12 @@
             "prono"
           ],
           "modificacion": "Cuidado con la cicatriz o el expansor"
+        },
+        {
+          "tags": [
+            "carga_externa"
+          ],
+          "modificacion": "Pesas: empezar con muy poco peso y subir poco a poco; si el brazo del lado operado se nota pesado o hinchado, bajar la carga y comentarlo con su equipo médico"
         }
       ],
       "limites": {

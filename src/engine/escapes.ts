@@ -189,7 +189,7 @@ const FASE_VAR: [RegExp, Fase][] = [
   [/^Rango|^Flexión de rodilla|^Altura del salto/, 'rango'],
   [/^Palanca|^Peso del tronco|^Posición de los brazos/, 'palanca'],
   [/^Base de apoyo|^Apoyo|^Altura y apoyo|^Superficie|^Postura sentada|^Cabeza y cuello/, 'apoyo'],
-  [/^Muelles|^Tensión|^Presión/, 'resistencia'],
+  [/^Muelles|^Tensión|^Presión|^Carga externa/, 'resistencia'],
   [/^Ritmo/, 'ritmo'],
 ];
 export const faseDe = (variable: string): Fase | undefined => FASE_VAR.find(([r]) => r.test(variable))?.[1];

@@ -2,6 +2,8 @@ export interface TipoClase {
   id: string; nombre: string; desc: string;
   impulsar: string[]; evitar?: string[]; nivelMax?: number; nivelPref?: number;
   cuotas?: Record<string, number>; preferirAparatos?: boolean;
+  /** Parte mínima de la clase con un tag (p. ej. Sculpt: más de la mitad con pesas), si el motor lo permite */
+  exigir?: { tag: string; fraccion: number };
 }
 
 /** Cuotas relativas por bloque (se escalan a la duración) */
@@ -16,6 +18,7 @@ export const TIPOS: TipoClase[] = [
   { id: 'respiracion', nombre: 'Respiración y relajación', desc: 'Intensidad baja, respiración y movilidad.', impulsar: ['respiracion', 'rotacion_espinal'], evitar: ['presion_intraabdominal_alta', 'apoyo_manos_carga_alta', 'cabeza_elevada', 'flexion_espinal_cargada'], nivelMax: 1, cuotas: { calentamiento: 3, core: 2, fuerza: 1, integracion: 3 } },
   { id: 'suave', nombre: 'Suave y mayores', desc: 'Nivel básico, cadena cerrada y equilibrio sin rodar ni invertir.', impulsar: ['cadena_cerrada_mmii', 'asimetrico', 'control_neutro'], evitar: ['rodar_columna', 'inversion', 'apoyo_manos_carga_alta'], nivelMax: 1 },
   { id: 'aparatos', nombre: 'Circuito de aparatos', desc: 'Prioriza Reformer, Cadillac, Silla y Barrel.', impulsar: [], preferirAparatos: true },
+  { id: 'sculpt', nombre: 'Sculpt: Pilates con pesas', desc: 'Fuerza con mancuernas y tobilleras ligeras, intercalada con aparatos. El peso sube poco a poco, solo con la técnica limpia.', impulsar: ['carga_externa'], exigir: { tag: 'carga_externa', fraccion: 0.55 }, cuotas: { calentamiento: 1, core: 2, fuerza: 5, integracion: 1 } },
   { id: 'intensa', nombre: 'Avanzada e intensa', desc: 'Repertorio de nivel alto y palancas largas.', impulsar: ['palanca_larga_piernas', 'apoyo_manos_carga_alta'], nivelPref: 3 },
 ];
 

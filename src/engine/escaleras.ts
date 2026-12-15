@@ -21,13 +21,13 @@ export function patron(e: any): Patron {
 
 /** Factores que suben la exigencia o el riesgo (los mismos que usa el cálculo de sustitutos) */
 export const CARGA = ['flexion_espinal_cargada', 'flexion_rotacion', 'inversion', 'rodar_columna', 'apoyo_manos_carga_alta', 'presion_intraabdominal_alta',
-  'flexion_rodilla_profunda_carga', 'monopodal_carga', 'overhead', 'cabeza_elevada', 'palanca_larga_piernas', 'impacto', 'carga_tobillo', 'flexion_cadera_profunda'];
+  'flexion_rodilla_profunda_carga', 'monopodal_carga', 'overhead', 'cabeza_elevada', 'palanca_larga_piernas', 'impacto', 'carga_tobillo', 'flexion_cadera_profunda', 'carga_externa'];
 const CORTO: Record<string, string> = {
   flexion_espinal_cargada: 'flexión de tronco cargada', flexion_rotacion: 'flexión con rotación', inversion: 'inversión', rodar_columna: 'rodar sobre la columna',
   apoyo_manos_carga_alta: 'plancha sobre las manos', apoyo_manos_carga_parcial: 'apoyo parcial de manos', presion_intraabdominal_alta: 'presión abdominal alta',
   flexion_rodilla_profunda_carga: 'rodilla profunda en carga', monopodal_carga: 'apoyo a una pierna', overhead: 'brazos por encima de la cabeza',
   cabeza_elevada: 'cabeza elevada', palanca_larga_piernas: 'palanca larga de piernas', impacto: 'saltos', carga_tobillo: 'carga en el tobillo',
-  flexion_cadera_profunda: 'flexión de cadera profunda', rodillas_apoyo: 'apoyo en rodillas', asimetrico: 'trabajo a un lado',
+  flexion_cadera_profunda: 'flexión de cadera profunda', rodillas_apoyo: 'apoyo en rodillas', asimetrico: 'trabajo a un lado', carga_externa: 'pesas o tobilleras',
 };
 const carga = (e: any) => new Set<string>(e.tags.filter((t: string) => CARGA.includes(t)));
 

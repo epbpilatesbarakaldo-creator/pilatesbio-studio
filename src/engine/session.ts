@@ -74,8 +74,15 @@ export function generar(c: Config): Sesion {
     elegidos.push(mejor); porEquipo[mejor.base.equipo] = (porEquipo[mejor.base.equipo] || 0) + 1;
     return true;
   };
+  // Tipos con mínimo de un tag (Sculpt: pesas): dentro de cada bloque se prefiere el tag hasta llegar al mínimo
+  const ex = tipo?.exigir, minimo = ex ? Math.round(n * ex.fraccion) : 0;
+  const conTag = () => (ex ? elegidos.filter((o) => o.tags.includes(ex.tag)).length : 0);
   for (const [bloque, q] of Object.entries(cuotas(c, n)))
-    for (let i = 0; i < q; i++) tomar(ranking.filter((o) => o.base.bloque === bloque));
+    for (let i = 0; i < q; i++) {
+      const delBloque = ranking.filter((o) => o.base.bloque === bloque);
+      if (ex && conTag() < minimo && tomar(delBloque.filter((o) => o.tags.includes(ex.tag)))) continue;
+      tomar(delBloque);
+    }
   while (elegidos.length < n && tomar(ranking));
   return { items: ordenar(elegidos), excluidos, disponibles: oks.length };
 }
