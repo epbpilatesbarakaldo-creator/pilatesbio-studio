@@ -82,7 +82,7 @@ export function fusionar<T extends object>(remoto: T, actual: T, base: T): T {
 }
 
 /** Datos de trabajo (no preferencias de pantalla) guardados en este dispositivo, para preguntar si se pasan a la cuenta */
-export function describirDatos(g: { valoraciones?: unknown[]; grupoAlumnos?: unknown[]; grupoClase?: unknown[]; plan?: unknown; directo?: unknown }): string {
+export function describirDatos(g: { valoraciones?: unknown[]; grupoAlumnos?: unknown[]; grupoClase?: unknown[]; plan?: unknown; reto?: unknown; directo?: unknown }): string {
   const n = (x?: unknown[]) => (Array.isArray(x) ? x.length : 0);
   const partes: string[] = [];
   const v = n(g.valoraciones), a = n(g.grupoAlumnos), c = n(g.grupoClase);
@@ -90,6 +90,7 @@ export function describirDatos(g: { valoraciones?: unknown[]; grupoAlumnos?: unk
   if (a) partes.push(`${a} ${a === 1 ? 'alumno' : 'alumnos'} del grupo`);
   else if (c) partes.push('una clase en grupo');
   if (g.plan) partes.push('un plan mensual');
+  if (g.reto) partes.push('un reto Sculpt');
   if (g.directo) partes.push('una clase en directo');
   return partes.length > 1 ? `${partes.slice(0, -1).join(', ')} y ${partes[partes.length - 1]}` : partes[0] || '';
 }

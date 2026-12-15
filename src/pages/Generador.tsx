@@ -139,7 +139,7 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
             <label htmlFor="tipo" className="mb-2 block text-sm font-medium text-slate-500">Tipo de clase</label>
             <select id="tipo" value={g.tipoClase} onChange={(e) => setG({ tipoClase: e.target.value })} className="mb-1 min-h-[44px] w-full rounded-xl border border-slate-200 bg-white px-3 text-base">
               {TIPOS.map((t) => <option key={t.id} value={t.id}>{t.nombre}</option>)}</select>
-            <p className="mb-4 text-xs text-slate-500">{TIPOS.find((t) => t.id === g.tipoClase)?.desc}</p>
+            <p className="mb-4 text-xs text-slate-500">{TIPOS.find((t) => t.id === g.tipoClase)?.desc}{g.tipoClase === 'sculpt' && <> <a href="#plan" onClick={() => setG({ planModo: 'reto' })} className="font-medium text-cobalt-600 hover:underline">Para 7 clases que progresan, monta el Reto Sculpt.</a></>}</p>
           </>) : (<>
             <Etiqueta>Días y tipo de clase</Etiqueta>
             <div className="mb-4 space-y-1.5">{DIAS.map((d) => (

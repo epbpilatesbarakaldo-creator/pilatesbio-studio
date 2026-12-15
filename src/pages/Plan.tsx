@@ -1,28 +1,41 @@
 import React, { useMemo, useState } from 'react';
-import { CalendarRange, Play, Repeat, TrendingUp, Check, AlertTriangle, Frown, ChevronDown, Target, RefreshCw } from 'lucide-react';
+import { CalendarRange, AlertTriangle, Target, RefreshCw, Dumbbell } from 'lucide-react';
 import { EQUIPOS, NIVELES, PATS, exById } from '../data';
 import { resolver, type Resuelto } from '../engine/rules';
 import { planMensual, patsPorIds, SEMANAS } from '../engine/plan';
 import { TIPOS } from '../data/clase';
 import { BotonCopiar, Card, Titulo, cx } from '../components/ui';
-import { limiteDolor, semaforo, type Despues } from '../engine/dolor';
-import { SemaforoDolor } from '../components/SemaforoDolor';
+import { limiteDolor, semaforo } from '../engine/dolor';
 import type { Global } from '../App';
 import { HojaCasa } from '../components/Casa';
 import type { ItemCasa } from '../engine/casa';
+import { SesionRegistro, type Registro } from '../components/SesionRegistro';
+import { RetoSculpt } from '../components/RetoSculpt';
 
-export type Registro = { estado: 'hecha' | 'molestia' | 'dolor'; nota?: string; dolor?: number; a24h?: Despues };
-const ESTADO_COLOR = { verde: 'hecha', ambar: 'molestia', rojo: 'dolor' } as const;
+export type { Registro };
 export interface PlanGuardado {
   para: string; pats: string[]; trimestre: number; dias: number; nivel: number; duracion: number; tipo: string; creado: string;
   semanas: { sesiones: { lista: { id: string; variante?: string }[]; notas: Record<string, string>; repetidos: string[]; registro?: Registro }[] }[];
   casa?: ItemCasa[];   // ejercicios para casa elegidos (si no, la propuesta del motor)
 }
 
-const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
-const REG = { hecha: { t: 'Bien', c: 'bg-emerald-600 text-white', I: Check }, molestia: { t: 'Molestia', c: 'bg-amber-500 text-white', I: AlertTriangle }, dolor: { t: 'Dolor', c: 'bg-red-600 text-white', I: Frown } } as const;
+export const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
 
 export default function Plan({ g, setG }: { g: Global; setG: (p: Partial<Global>) => void }) {
+  const modo = g.planModo === 'reto' ? 'reto' : 'mes';
+  const setModo = (m: 'mes' | 'reto') => setG({ planModo: m });
+  const pestanas = (
+    <div role="tablist" aria-label="Tipo de programa" className="mb-4 inline-flex rounded-xl border border-slate-200 bg-white p-1">
+      {([['mes', 'Plan mensual', CalendarRange], ['reto', 'Reto Sculpt de 7 clases', Dumbbell]] as const).map(([id, l, I]) => (
+        <button key={id} role="tab" aria-selected={modo === id} onClick={() => setModo(id)}
+          className={cx('inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-3 text-sm font-medium', modo === id ? 'bg-cobalt-600 text-white' : 'text-slate-700 hover:bg-slate-50')}><I className="h-4 w-4" />{l}</button>))}
+    </div>
+  );
+  if (modo === 'reto') return <div>{pestanas}<RetoSculpt g={g} setG={setG} /></div>;
+  return <div>{pestanas}<PlanMensual g={g} setG={setG} /></div>;
+}
+
+function PlanMensual({ g, setG }: { g: Global; setG: (p: Partial<Global>) => void }) {
   const plan: PlanGuardado | null = g.plan || null;
   const [para, setPara] = useState(plan?.para || 'Alumno');
   const [pats, setPats] = useState<string[]>(plan?.pats || []);
@@ -112,46 +125,11 @@ export default function Plan({ g, setG }: { g: Global; setG: (p: Partial<Global>
             <p className="text-sm text-slate-700">{d.objetivo}</p>
             <p className="mt-1 flex gap-1.5 text-sm text-emerald-800"><Target className="mt-0.5 h-4 w-4 shrink-0" /><span><b>Para avanzar:</b> {d.criterio}</span></p>
             <div className="mt-3 space-y-2">{resuelto[i].map((items, j) => {
-              const ses = plan.semanas[i].sesiones[j]; const k = `${i}-${j}`; const open = abierta === k;
-              return (
-                <div key={k} className="rounded-xl border border-slate-200">
-                  <button onClick={() => setAbierta(open ? '' : k)} aria-expanded={open} className="flex min-h-[52px] w-full items-center gap-2 px-3 text-left">
-                    <span className="font-medium">Sesión {j + 1}</span><span className="text-sm text-slate-500">{items.length} ejercicios</span>
-                    {ses.registro && (() => { const R = REG[ses.registro.estado]; return <span className={cx('ml-1 inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs', R.c)}><R.I className="h-3.5 w-3.5" />{R.t}</span>; })()}
-                    <ChevronDown className={cx('ml-auto h-5 w-5 text-slate-400 transition', open && 'rotate-180')} />
-                  </button>
-                  {open && <div className="border-t border-slate-100 p-3">
-                    <ul className="space-y-2">{items.map((r) => (
-                      <li key={r.key} className="text-sm">
-                        <div className="flex flex-wrap items-center gap-x-2"><a href="#biomecanica" onClick={() => setG({ exFicha: r.base.id })} className="font-medium hover:text-cobalt-700">{r.nombre}</a>
-                          <span className="text-xs text-slate-500">{EQUIPOS[r.base.equipo]} · {r.base.dosis}</span>
-                          {ses.repetidos.includes(r.id) && <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-700"><Repeat className="h-3 w-3" />Repite</span>}</div>
-                        {ses.notas[r.id] && <p className="mt-0.5 flex gap-1 text-xs text-cobalt-800"><TrendingUp className="mt-0.5 h-3.5 w-3.5 shrink-0" />{ses.notas[r.id]}</p>}
-                        {r.precauciones.map((p) => <p key={p.txt} className="mt-0.5 text-xs text-amber-800">⚠ {p.txt}</p>)}
-                      </li>))}</ul>
-                    <div className="mt-3 flex flex-wrap items-center gap-2">
-                      <a href="#directo" onClick={() => setG({ directo: { titulo: `${plan.para} · Semana ${d.n} · Sesión ${j + 1}`, volver: 'plan', minutos: plan.duracion, items: items.map((r) => ({ id: r.id, variante: r.variante, nombre: r.nombre, prec: [...(ses.notas[r.id] ? [ses.notas[r.id]] : []), ...r.precauciones.map((p) => p.txt)] })) } })}
-                        className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-emerald-600 px-3 text-sm font-medium text-white hover:bg-emerald-700"><Play className="h-4 w-4" />Dar en directo</a>
-                      <span className="ml-1 text-sm text-slate-600">¿Cómo fue?</span>
-                      {(Object.keys(REG) as (keyof typeof REG)[]).map((e) => { const R = REG[e]; const act = ses.registro?.estado === e; return (
-                        <button key={e} onClick={() => registrar(i, j, act ? undefined : { estado: e, nota: ses.registro?.nota })} aria-pressed={act}
-                          className={cx('inline-flex min-h-[40px] items-center gap-1 rounded-lg px-3 text-sm', act ? R.c : 'border border-slate-200 hover:border-slate-400')}><R.I className="h-4 w-4" />{R.t}</button>); })}
-                    </div>
-                    <SemaforoDolor limite={limiteDolor(patsPorIds(plan.pats))} durante={ses.registro?.dolor} despues={ses.registro?.a24h}
-                      onDurante={(n) => {
-                        const r = { ...(ses.registro || { estado: 'hecha' as const }), dolor: n };
-                        if (n !== undefined) r.estado = ESTADO_COLOR[semaforo(n, r.a24h, limiteDolor(patsPorIds(plan.pats))).color];
-                        registrar(i, j, r);
-                      }}
-                      onDespues={(d) => {
-                        const r = { ...(ses.registro || { estado: 'hecha' as const }), a24h: d };
-                        if (r.dolor !== undefined) r.estado = ESTADO_COLOR[semaforo(r.dolor, d, limiteDolor(patsPorIds(plan.pats))).color];
-                        registrar(i, j, r);
-                      }} />
-                    {ses.registro && <label className="mt-2 block"><span className="sr-only">Nota de la sesión</span>
-                      <input value={ses.registro.nota || ''} onChange={(e) => registrar(i, j, { ...ses.registro!, nota: e.target.value.slice(0, 160) })} placeholder="Nota breve (qué molestó, qué progresar…)" className="min-h-[44px] w-full rounded-lg border border-slate-200 px-3 text-base" /></label>}
-                  </div>}
-                </div>);
+              const ses = plan.semanas[i].sesiones[j]; const k = `${i}-${j}`;
+              return <SesionRegistro key={k} etiqueta={`Sesión ${j + 1}`} abierta={abierta === k} onToggle={() => setAbierta(abierta === k ? '' : k)}
+                items={items} notas={ses.notas} repetidos={ses.repetidos} registro={ses.registro} onRegistro={(r) => registrar(i, j, r)}
+                limite={limiteDolor(patsPorIds(plan.pats))} setG={setG}
+                directo={() => ({ titulo: `${plan.para} · Semana ${d.n} · Sesión ${j + 1}`, volver: 'plan', minutos: plan.duracion, items: items.map((r) => ({ id: r.id, variante: r.variante, nombre: r.nombre, prec: [...(ses.notas[r.id] ? [ses.notas[r.id]] : []), ...r.precauciones.map((p) => p.txt)] })) })} />;
             })}</div>
           </Card></li>
         ))}</ol>
