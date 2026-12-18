@@ -25,10 +25,12 @@ export interface Global { equipos: string[]; nivel: number; duracion: number; pa
   atlasSel: string; rutaSel: string; etapaSel: number; progreso: Record<string, number[]>; notas: Record<string, number>; testSel: string; evalTab: string;
   tipoClase: string; modoGen: string; diasSemana: Record<string, string>; extraPrior: string[]; extraEvitar: string[]; valoracionNombre: string;
   valoraciones: { nombre: string; fecha: string; iso?: string; res: Record<string, string> }[]; cadenaSel: string; atlasModo: string; casoResSel: string; directo: ClaseDirecto | null; fundSel: string; fundHechos: string[]; videos: Record<string, string>; grupoAlumnos: import('./engine/grupo').Alumno[]; grupoClase: { id: string; variante?: string }[]; plan: import('./pages/Plan').PlanGuardado | null; guiaHechos: number[];
-  reto: import('./components/RetoSculpt').RetoGuardado | null; planModo: string }
+  reto: import('./components/RetoSculpt').RetoGuardado | null; planModo: string;
+  /** Programa de la Clase de la semana: mat o reformer */
+  claseSemanaEquipo: string }
 const INICIAL: Global = { equipos: ['mat', 'reformer', 'cadillac', 'silla', 'barrel'], nivel: 2, duracion: 45, pats: [], trimestre: 2, altura: 170, peso: 68, fref: FREF_DEFAULT, exFicha: 'mat_hundred', simEx: 'ref_footwork', simModo: 'uno', simPat: '', recientes: [],
   atlasSel: 'gluteo_medio', rutaSel: '', etapaSel: 0, progreso: {}, notas: {}, testSel: '', evalTab: 'tests',
-  tipoClase: 'general', modoGen: 'sesion', diasSemana: { Lunes: 'general', 'Miércoles': 'core', Viernes: 'movilidad' }, extraPrior: [], extraEvitar: [], valoracionNombre: '', valoraciones: [], cadenaSel: 'lps', atlasModo: 'estructuras', casoResSel: '', directo: null, fundSel: 'respiracion', fundHechos: [], videos: {}, grupoAlumnos: [], grupoClase: [], plan: null, guiaHechos: [], reto: null, planModo: 'mes' };
+  tipoClase: 'general', modoGen: 'sesion', diasSemana: { Lunes: 'general', 'Miércoles': 'core', Viernes: 'movilidad' }, extraPrior: [], extraEvitar: [], valoracionNombre: '', valoraciones: [], cadenaSel: 'lps', atlasModo: 'estructuras', casoResSel: '', directo: null, fundSel: 'respiracion', fundHechos: [], videos: {}, grupoAlumnos: [], grupoClase: [], plan: null, guiaHechos: [], reto: null, planModo: 'mes', claseSemanaEquipo: 'mat' };
 
 const VISTAS = [
   { id: 'laboratorio', l: 'Laboratorio', largo: 'Laboratorio de rutas', icon: Map },
@@ -90,7 +92,7 @@ export default function App() {
         <AvisosApp />
         {nueva && <div role="status" className="sticky top-0 z-20 flex items-center justify-center gap-3 bg-emerald-600 print:hidden px-4 py-2 text-sm font-medium text-white">Hay una versión nueva de la app
           <button onClick={() => location.reload()} className="min-h-[36px] rounded-lg bg-white/20 px-3 hover:bg-white/30">Recargar</button></div>}
-        <main className="mx-auto max-w-7xl px-4 pb-28 pt-6 sm:px-6 lg:pb-10">
+        <main className="mx-auto max-w-7xl px-4 pb-28 pt-6 sm:px-6 lg:pb-10 print:max-w-none print:p-0">
           {vista === 'laboratorio' && <Laboratorio g={g} setG={setG} />}
           {vista === 'evaluacion' && <Evaluacion g={g} setG={setG} />}
           {vista === 'valoracion' && <Valoracion g={g} setG={setG} />}

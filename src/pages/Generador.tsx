@@ -1,100 +1,27 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Activity, AlertTriangle, BookOpen, Microscope, Search, ArrowLeftRight, Ban, ChevronDown, Repeat, ShieldCheck, Sparkles, Wind, ClipboardList, Play } from 'lucide-react';
-import { BLOQUES, COLORES, EQUIPOS, NIVELES, PATS } from '../data';
+import { AlertTriangle, Search, Ban, Sparkles, ClipboardList, Play } from 'lucide-react';
+import { EQUIPOS, NIVELES, PATS } from '../data';
 import MapaCarga from '../components/MapaCarga';
 import { TIPOS, DIAS } from '../data/clase';
 import { TAGS } from '../data';
-import { generar, planSemanal, alternativas, esRecomendado, ordenar, posDe, POS_LABEL, Sesion, Config } from '../engine/session';
+import { generar, planSemanal, ordenar, posDe, POS_LABEL, Sesion, Config } from '../engine/session';
 import { Resuelto } from '../engine/rules';
 import { claseDesde } from './Directo';
-import { AjusteClase, ajusteClase } from '../engine/comparar';
 import { Badge, BotonCopiar, Card, Etiqueta, Segmentado, Titulo, cx } from '../components/ui';
+import { Tarjeta, ficha } from '../components/TarjetaEjercicio';
+import ClaseSemanaVista from '../components/ClaseSemana';
+import { PROGRAMAS } from '../engine/claseSemana';
 import { DireccionesPat } from '../components/Sahrmann';
 import type { Global } from '../App';
 
 const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
 const normP = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-const hexDe = (id: string) => COLORES.find((c) => c.id === id)?.hex || '#999';
-
-function ficha(r: Resuelto, aj?: AjusteClase | null) {
-  const b = r.base;
-  return [
-    `${r.nombre} · ${EQUIPOS[b.equipo]} · ${NIVELES[b.nivel]}`,
-    `Dosis: ${b.dosis}`,
-    b.muelles ? `Muelles: ${aj?.muelles ? Object.entries(aj.muelles).filter(([, k]) => k > 0).map(([c, k]) => `${k} ${c}`).join(' + ') + ' (ajustado)' : b.muelles.map((m: any) => `${m.n} ${m.color}`).join(' + ')}` : '',
-    `Respiración: ${b.respiracion.map((f: any) => `${f.fase} → ${f.accion}`).join('; ')}`,
-    `Enfoque: ${b.enfoque.join(', ')}`,
-    r.sustituidoDe ? `Sustituye a: ${r.sustituidoDe}` : '',
-    ...r.precauciones.map((p) => `Precaución (${p.pat}): ${p.txt}`),
-    aj ? `Ajuste (${aj.patNombre}): ${aj.texto} → −${Math.abs(aj.delta)} % de carga en ${aj.zona}` : '',
-    `Claves: ${b.claves.join('; ')}`,
-  ].filter(Boolean).join('\n');
-}
-
-function Tarjeta({ r, n, cfg, sesion, onCambiar, onFicha, onAB }: { r: Resuelto; n: number; cfg: Config; sesion: Resuelto[]; onCambiar: (nuevo: Resuelto) => void; onFicha: (id: string) => void; onAB: (exId: string, patId: string) => void }) {
-  const [abierto, setAbierto] = useState(false);
-  const aj = useMemo(() => ajusteClase(r.base, cfg.pats, cfg.ctx), [r, cfg.pats, cfg.ctx]);
-  const alts = useMemo(() => (abierto ? alternativas(r, sesion, cfg) : []), [abierto, r, sesion, cfg]);
-  const b = r.base;
-  return (
-    <Card>
-      <div className="flex flex-wrap items-start gap-3">
-        <div className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-slate-900 font-display text-sm font-bold text-white">{n}</div>
-        <div className="min-w-0 flex-1">
-          <h3 className="font-display text-lg font-semibold leading-tight">{r.nombre}</h3>
-          <div className="mt-1.5 flex flex-wrap gap-1.5">
-            <Badge tono="azul">{EQUIPOS[b.equipo]}</Badge><Badge>{NIVELES[b.nivel]}</Badge><Badge>{BLOQUES[b.bloque]}</Badge>
-            {/EPB/.test(b.fuente || '') && <Badge tono="verde"><BookOpen className="h-3 w-3" />Manual del estudio</Badge>}
-            {r.sustituidoDe && <Badge tono="azul"><Repeat className="h-3 w-3" />Sustituye a {r.sustituidoDe}</Badge>}
-            {!r.sustituidoDe && !r.precauciones.length && cfg.pats.length > 0 && <Badge tono="verde"><ShieldCheck className="h-3 w-3" />Seguro</Badge>}
-          </div>
-        </div>
-      </div>
-      <dl className="mt-3 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1.5 text-sm">
-        <dt className="text-slate-500">Dosis</dt><dd>{b.dosis}</dd>
-        {b.muelles && <><dt className="text-slate-500">Muelles</dt><dd className="flex flex-wrap items-center gap-2">{(aj?.muelles ? Object.entries(aj.muelles).filter(([, k]) => k > 0).map(([color, k]) => ({ color, n: k })) : b.muelles).map((m: any, i: number) => <span key={i} className="inline-flex items-center gap-1.5"><span className="h-3 w-3 rounded-full" style={{ background: hexDe(m.color) }} />{m.n} {m.color}</span>)}
-          {aj?.muelles && <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-medium text-emerald-700">ajustado</span>}</dd></>}
-        <dt className="text-slate-500">Enfoque</dt><dd>{b.enfoque.join(', ')}</dd>
-        <dt className="text-slate-500"><Wind className="inline h-4 w-4" /> Respiración</dt>
-        <dd><ol className="space-y-0.5">{b.respiracion.map((f: any, i: number) => <li key={i}><span className={cx('font-medium', f.fase === 'inhala' ? 'text-cobalt-600' : 'text-emerald-700')}>{f.fase === 'inhala' ? 'Inhala' : 'Exhala'}</span> · {f.accion}</li>)}</ol></dd>
-        <dt className="text-slate-500">Claves</dt><dd>{b.claves.join(' · ')}</dd>
-      </dl>
-      {r.precauciones.map((p, i) => (
-        <div key={i} className="mt-3 flex gap-2 rounded-xl bg-amber-50 p-3 text-sm text-amber-900"><AlertTriangle className="h-4 w-4 shrink-0" /><span><b>{p.pat}:</b> {p.txt}</span></div>
-      ))}
-      {aj && (
-        <a href="#simulador" onClick={() => onAB(r.base.id, aj.pat)} className="mt-3 flex items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-950 hover:border-emerald-400">
-          <Activity className="h-5 w-5 shrink-0 text-emerald-700" />
-          <span className="min-w-0 flex-1"><b>Ajuste{cfg.pats.length > 1 ? ` por ${aj.patNombre.split(' y ')[0].toLowerCase()}` : ''}:</b> {aj.texto} <span className="whitespace-nowrap font-medium text-emerald-700 underline-offset-2 hover:underline">Ver A/B</span></span>
-          <span className="shrink-0 text-right font-display text-lg font-bold leading-tight tabular-nums text-emerald-700">−{Math.abs(aj.delta)} %<span className="block text-[11px] font-medium">en {aj.zona}</span></span>
-        </a>
-      )}
-      <div className="mt-4 flex flex-wrap gap-2">
-        <button onClick={() => setAbierto(!abierto)} aria-expanded={abierto} className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-cobalt-600 px-3 text-sm font-medium text-white hover:bg-cobalt-700">
-          <ArrowLeftRight className="h-4 w-4" />Sustituir ejercicio<ChevronDown className={cx('h-4 w-4 transition', abierto && 'rotate-180')} />
-        </button>
-        <BotonCopiar texto={() => ficha(r, aj)} />
-        <a href="#biomecanica" onClick={() => onFicha(r.id)} className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-slate-200 px-3 text-sm font-medium text-slate-700 hover:bg-slate-50"><Microscope className="h-4 w-4" />Ficha biomecánica</a>
-      </div>
-      {abierto && (
-        <div className="mt-3 rounded-xl border border-slate-200">
-          {alts.length ? alts.slice(0, 8).map((a) => (
-            <button key={a.key} onClick={() => { onCambiar(a); setAbierto(false); }} className="flex min-h-[44px] w-full items-center justify-between gap-3 border-b border-slate-100 px-3 py-2 text-left text-sm last:border-0 hover:bg-slate-50">
-              <span className="min-w-0"><span className="font-medium">{a.nombre}</span><span className="block text-xs text-slate-500">{EQUIPOS[a.base.equipo]} · {BLOQUES[a.base.bloque]}</span></span>
-              <span className="flex flex-wrap justify-end gap-1">{esRecomendado(r, a) ? <Badge tono="azul">Recomendado</Badge> : null}{a.precauciones.length ? <Badge tono="ambar">Precaución</Badge> : <Badge tono="verde">Seguro</Badge>}</span>
-            </button>
-          )) : <p className="p-3 text-sm text-slate-500">No hay alternativas compatibles con los filtros actuales.</p>}
-        </div>
-      )}
-    </Card>
-  );
-}
 
 export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Global>) => void }) {
   const pats = useMemo(() => PATS.filter((p) => g.pats.includes(p.id)), [g.pats]);
   const cfg: Config = useMemo(() => ({ equipos: g.equipos, nivel: g.nivel, duracion: g.duracion, pats, ctx: { trimestre: g.trimestre }, tipo: g.tipoClase, extraPrior: g.extraPrior, extraEvitar: g.extraEvitar }), [g.equipos, g.nivel, g.duracion, pats, g.trimestre, g.tipoClase, g.extraPrior, g.extraEvitar]);
   const [semilla, setSemilla] = useState(0);
-  const semana = g.modoGen === 'semana';
+  const semana = g.modoGen === 'semana', anual = g.modoGen === 'anual';
   const plan = useMemo(() => semana && g.equipos.length ? planSemanal(cfg, DIAS.filter((d) => g.diasSemana[d]).map((d) => ({ dia: d, tipo: g.diasSemana[d] }))) : [], [cfg, semana, g.diasSemana, semilla]);
   const [sesion, setSesion] = useState<Sesion | null>(null);
   const [qPat, setQPat] = useState('');
@@ -105,7 +32,7 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
     setSesion(s); setSemilla((x) => x + 1);
     setG({ recientes: [...s.items.map((i) => i.id), ...(g.recientes || []).filter((id) => !s.items.some((i) => i.id === id))].slice(0, 36) });
   };
-  useEffect(crear, [cfg]);
+  useEffect(() => { if (!anual) crear(); }, [cfg, anual]);
 
   const toggle = (arr: string[], v: string) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
   const grupos = useMemo(() => {
@@ -118,12 +45,18 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
 
   return (
     <div>
-      <Titulo icon={ClipboardList} sub="Elige aparatos, nivel, duración, tipo de clase y patologías. El motor excluye, sustituye y avisa de precauciones, ordena por posición corporal y calcula el mapa de carga.">Generador de clases</Titulo>
-      <div className="mb-4 flex rounded-xl bg-slate-100 p-1 sm:w-fit">
-        {[['sesion', 'Una sesión'], ['semana', 'Plan semanal']].map(([k, l]) => <button key={k} onClick={() => setG({ modoGen: k })} aria-pressed={g.modoGen === k} className={cx('min-h-[40px] flex-1 rounded-lg px-5 text-sm font-medium', g.modoGen === k ? 'bg-white shadow' : 'text-slate-600')}>{l}</button>)}
+      <div className="print:hidden">
+        <Titulo icon={ClipboardList} sub={anual ? 'La clase de mat o de reformer de esta semana, igual para todos los monitores: tema del mes, minutos, curva de intensidad y escalera. El motor la adapta a las patologías del grupo.' : 'Elige aparatos, nivel, duración, tipo de clase y patologías. El motor excluye, sustituye y avisa de precauciones, ordena por posición corporal y calcula el mapa de carga.'}>Generador de clases</Titulo>
+        <div className="mb-4 flex rounded-xl bg-slate-100 p-1 sm:w-fit">
+          {[['sesion', 'Una sesión'], ['semana', 'Plan semanal'], ['anual', 'Clase de la semana']].map(([k, l]) => <button key={k} onClick={() => setG({ modoGen: k })} aria-pressed={g.modoGen === k} className={cx('min-h-[40px] flex-1 rounded-lg px-2 py-1 text-sm font-medium leading-tight sm:px-5', g.modoGen === k ? 'bg-white shadow' : 'text-slate-600')}>{l}</button>)}
+        </div>
       </div>
-      <div className="grid gap-5 lg:grid-cols-[340px_minmax(0,1fr)]">
-        <Card className="h-fit lg:sticky lg:top-4">
+      <div className="grid gap-5 lg:grid-cols-[340px_minmax(0,1fr)] print:block">
+        <Card className="h-fit print:hidden lg:sticky lg:top-4">
+          {anual ? (<>
+            <Etiqueta>Programa</Etiqueta>
+            <div className="mb-4"><Segmentado label="Programa" valor={g.claseSemanaEquipo || 'mat'} onChange={(v) => setG({ claseSemanaEquipo: v })} opciones={PROGRAMAS.map((p) => ({ v: p.id, l: p.nombre }))} /></div>
+          </>) : (<>
           <Etiqueta>Aparatos</Etiqueta>
           <div className="mb-4 flex flex-wrap gap-2">
             {Object.entries(EQUIPOS).map(([k, l]) => (
@@ -131,11 +64,12 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
                 className={cx('min-h-[40px] rounded-full border px-4 text-sm font-medium', g.equipos.includes(k) ? 'border-slate-900 bg-slate-900 text-white' : 'border-slate-200 text-slate-700')}>{l}</button>
             ))}
           </div>
+          </>)}
           <Etiqueta>Nivel del alumno</Etiqueta>
           <div className="mb-4"><Segmentado label="Nivel" valor={g.nivel} onChange={(v) => setG({ nivel: v })} opciones={[1, 2, 3].map((v) => ({ v, l: NIVELES[v] }))} /></div>
           <Etiqueta>Duración</Etiqueta>
           <div className="mb-4"><Segmentado label="Duración" valor={g.duracion} onChange={(v) => setG({ duracion: v })} opciones={[30, 45, 60].map((v) => ({ v, l: `${v} min` }))} /></div>
-          {!semana ? (<>
+          {anual ? null : !semana ? (<>
             <label htmlFor="tipo" className="mb-2 block text-sm font-medium text-slate-500">Tipo de clase</label>
             <select id="tipo" value={g.tipoClase} onChange={(e) => setG({ tipoClase: e.target.value })} className="mb-1 min-h-[44px] w-full rounded-xl border border-slate-200 bg-white px-3 text-base">
               {TIPOS.map((t) => <option key={t.id} value={t.id}>{t.nombre}</option>)}</select>
@@ -180,10 +114,11 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
           {g.pats.includes('embarazo') && (
             <div className="mt-3"><Etiqueta>Trimestre</Etiqueta><Segmentado label="Trimestre" valor={g.trimestre} onChange={(v) => setG({ trimestre: v })} opciones={[1, 2, 3].map((v) => ({ v, l: `${v}.º` }))} /></div>
           )}
-          <button onClick={crear} className="mt-5 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-cobalt-600 font-medium text-white hover:bg-cobalt-700"><Sparkles className="h-5 w-5" />{semana ? 'Generar otro plan' : 'Generar otra clase'}</button>
+          {!anual && <button onClick={crear} className="mt-5 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-cobalt-600 font-medium text-white hover:bg-cobalt-700"><Sparkles className="h-5 w-5" />{semana ? 'Generar otro plan' : 'Generar otra clase'}</button>}
         </Card>
 
         <div className="min-w-0 space-y-4">
+          <div className={cx('space-y-4', anual && 'print:hidden')}>
           {pats.some((p) => p.banderas_rojas?.length) && (
             <div className="rounded-2xl border border-red-200 bg-red-50 p-4 text-sm text-red-900">
               <div className="mb-1 flex items-center gap-2 font-semibold"><AlertTriangle className="h-4 w-4" />Banderas rojas: si aparecen, no entrenar y derivar</div>
@@ -199,7 +134,9 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
               <button onClick={() => setG({ extraPrior: [], extraEvitar: [], valoracionNombre: '' })} className="min-h-[36px] rounded-lg border border-cobalt-200 bg-white px-3 text-sm">Quitar</button>
             </div>
           )}
-          {!g.equipos.length && <Card><p className="text-slate-600">Selecciona al menos un aparato.</p></Card>}
+          </div>
+          {anual && <ClaseSemanaVista g={g} setG={setG} pats={pats} />}
+          {!anual && !g.equipos.length && <Card><p className="text-slate-600">Selecciona al menos un aparato.</p></Card>}
           {semana && plan.length > 0 && (<>
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="text-sm text-slate-600"><b className="text-slate-900">{plan.length} sesiones</b> · los ejercicios se reparten para no repetir</p>
@@ -218,7 +155,7 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
             <MapaCarga items={plan.flatMap((d) => d.sesion.items)} titulo="Mapa de carga de la semana" />
           </>)}
           {semana && !plan.length && g.equipos.length > 0 && <Card><p className="text-slate-600">Marca al menos un día.</p></Card>}
-          {!semana && sesion && (
+          {!semana && !anual && sesion && (
             <>
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <p className="text-sm text-slate-600"><b className="text-slate-900">{sesion.items.length} ejercicios</b> de {sesion.disponibles} compatibles · {sesion.excluidos.length} excluidos</p>

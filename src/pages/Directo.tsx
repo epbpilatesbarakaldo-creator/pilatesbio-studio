@@ -14,7 +14,9 @@ import { SemaforoDolor } from '../components/SemaforoDolor';
 import { AjusteClase, ajusteClase } from '../engine/comparar';
 import type { Global } from '../App';
 
-export interface ItemDirecto { id: string; variante?: string; nombre: string; prec: string[]; ajuste?: AjusteClase | null }
+export interface ItemDirecto { id: string; variante?: string; nombre: string; prec: string[]; ajuste?: AjusteClase | null;
+  /** Segundos previstos para este ejercicio (Clase de la semana); sin ellos, la clase se reparte a partes iguales */
+  seg?: number }
 export interface ClaseDirecto { titulo: string; volver: string; minutos: number; items: ItemDirecto[] }
 
 /** Prepara una clase para el modo directo a partir de ejercicios ya resueltos por el motor.
@@ -56,8 +58,8 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
   const total = clase?.items.length || 0;
   const porDefecto = clase ? Math.max(60, Math.round((clase.minutos * 60) / Math.max(1, total) / 15) * 15) : 180;
   const [i, setI] = useState(0);
-  const [dur, setDur] = useState(porDefecto);
-  const [resta, setResta] = useState(porDefecto);
+  const [dur, setDur] = useState(clase?.items[0]?.seg ?? porDefecto);
+  const [resta, setResta] = useState(clase?.items[0]?.seg ?? porDefecto);
   const [corre, setCorre] = useState(false);
   const [voz, setVoz] = useState(false);
   const [auto, setAuto] = useState(false);
@@ -68,7 +70,8 @@ export default function Directo({ g, setG }: { g: Global; setG: (p: Partial<Glob
   const ir = useCallback((n: number) => {
     if (!clase) return;
     const k = Math.min(Math.max(n, 0), total - 1);
-    setI(k); setResta(dur);
+    const d = clase.items[k].seg ?? dur;
+    setI(k); setDur(d); setResta(d);
   }, [clase, total, dur]);
 
   // Temporizador

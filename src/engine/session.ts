@@ -18,6 +18,10 @@ export const CUOTAS: Record<number, Record<string, number>> = {
 export interface Config {
   equipos: string[]; nivel: number; duracion: number; pats: any[]; ctx: Ctx;
   tipo?: string; extraPrior?: string[]; extraEvitar?: string[]; penalizar?: Set<string>;
+  /** Azar con semilla (la Clase de la semana sale igual para todos); por defecto Math.random */
+  azar?: () => number;
+  /** Nivel que se prefiere dentro del permitido (si el tipo de clase no fija otro) */
+  nivelPref?: number;
 }
 
 /** El tipo de clase y la valoración se aplican como dos “patologías” más del motor de reglas */
@@ -31,7 +35,7 @@ export function patsEfectivos(c: Config): any[] {
   return out;
 }
 const nivelMax = (c: Config) => Math.min(c.nivel, TIPOS.find((x) => x.id === c.tipo)?.nivelMax ?? 3);
-function cuotas(c: Config, n: number) {
+export function cuotas(c: Config, n: number) {
   const rel = TIPOS.find((x) => x.id === c.tipo)?.cuotas;
   if (!rel) return CUOTAS[c.duracion] || CUOTAS[45];
   const tot = Object.values(rel).reduce((a, b) => a + b, 0);
@@ -60,7 +64,8 @@ export function generar(c: Config): Sesion {
     vistos.add(ok.id); oks.push(ok);
   }
   const n = N_POR_DURACION[c.duracion] ?? 9;
-  const ranking = oks.map((o) => ({ o, s: o.puntos + Math.random() * 0.9 + (o.base.nivel === (tipo?.nivelPref ?? c.nivel) ? 0.3 + (tipo?.nivelPref ? 0.6 : 0) : 0)
+  const azar = c.azar ?? Math.random;
+  const ranking = oks.map((o) => ({ o, s: o.puntos + azar() * 0.9 + (o.base.nivel === (tipo?.nivelPref ?? c.nivelPref ?? c.nivel) ? 0.3 + (tipo?.nivelPref ? 0.6 : 0) : 0)
       - (tipo?.preferirAparatos && o.base.equipo === 'mat' ? 1.5 : 0) - (c.penalizar?.has(o.id) ? 3 : 0) }))
     .sort((a, b) => b.s - a.s).map((x) => x.o);
   // Selección voraz: respeta la cuota de cada bloque y reparte entre aparatos
