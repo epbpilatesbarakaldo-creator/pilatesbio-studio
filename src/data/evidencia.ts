@@ -1,5 +1,5 @@
 // Referencias científicas de patologías y articulaciones.
-// Cada PMID se ha comprobado en PubMed (autor, año, revista y título) el 30/11/2026; las añadidas en la revisión de diciembre, el 07/12/2026; las de 2026 (lumbalgia, DVO, diástasis y tendón rotuliano), el 14/12/2026.
+// Cada PMID se ha comprobado en PubMed (autor, año, revista y título) el 30/11/2026; las añadidas en la revisión de diciembre, el 07/12/2026; las de 2026 (lumbalgia, DVO, diástasis y tendón rotuliano), el 14/12/2026; las de la revisión del 21/12/2026 (lumbalgia y posparto), el 21/12/2026.
 // Si se añade una referencia nueva, verificarla antes en https://pubmed.ncbi.nlm.nih.gov/<PMID>/
 
 export interface Referencia { pmid: string; autor: string; ano: number; revista: string; titulo: string; tipo: string; doi?: string }
@@ -88,6 +88,10 @@ export const REFS: Record<string, Referencia> = {
   capoccia2026: R('41995887', 'Capoccia Giovannini S et al.', 2026, 'Hernia', 'Revisión sistemática y metaanálisis', 'Non operative management of postpartum Diastasis Recti: a systematic review and metanalysis of randomized controlled trials', '10.1007/s10029-026-03671-1'),
   dent2018: R('30498820', 'Dent E et al.', 2018, 'J Nutr Health Aging', 'Guía de práctica clínica (ICFSR)', 'International Clinical Practice Guidelines for Sarcopenia (ICFSR): Screening, Diagnosis and Management', '10.1007/s12603-018-1139-9'),
   schmitz2009: R('19675330', 'Schmitz KH et al.', 2009, 'N Engl J Med', 'Ensayo clínico aleatorizado (PAL)', 'Weight lifting in women with breast-cancer-related lymphedema'),
+  // Revisión del 21/12/2026. PMID comprobados en PubMed/PMC el 21/12/2026.
+  liu2026: R('41567878', 'Liu X et al.', 2026, 'Front Physiol', 'Revisión sistemática y metaanálisis', 'Effects of different exercise interventions on lower back pain: a systematic review and meta-analysis', '10.3389/fphys.2025.1694330'),
+  davenport2025: R('40139673', 'Davenport MH et al.', 2025, 'Br J Sports Med', 'Guía de práctica clínica (CSEP)', '2025 Canadian guideline for physical activity, sedentary behaviour and sleep throughout the first year post partum', '10.1136/bjsports-2025-109785'),
+  beamish2025: R('39694630', 'Beamish NF et al.', 2025, 'Br J Sports Med', 'Revisión sistemática y metaanálisis', 'Impact of postpartum exercise on pelvic floor disorders and diastasis recti abdominis: a systematic review and meta-analysis', '10.1136/bjsports-2024-108619'),
   brunamejias2026: R('42783641', 'Bruna-Mejias A et al.', 2026, 'J Funct Morphol Kinesiol', 'Revisión sistemática y metaanálisis', 'Exercise Loading Strategies for Patellar Tendinopathy: A Systematic Review and Meta-Analysis of Clinical Outcomes', '10.3390/jfmk11030348'),
 };
 
@@ -126,12 +130,12 @@ export const EVIDENCIA_PAT: Record<string, string[]> = {
   fascitis_plantar: ['martin2014', 'mckeon2015'],
   hallux_valgus: ['nix2010', 'mckeon2015'],
   embarazo: ['mottola2018', 'acog2020'],
-  posparto: ['acog2020', 'benjamin2014', 'dumoulin2018', 'capoccia2026'],
-  suelo_pelvico: ['dumoulin2018'],
+  posparto: ['acog2020', 'benjamin2014', 'dumoulin2018', 'capoccia2026', 'davenport2025', 'beamish2025'],
+  suelo_pelvico: ['dumoulin2018', 'beamish2025'],
   osteoporosis: ['giangregorio2014', 'watson2018', 'brookewavell2022', 'kemmler2026'],
   sarcopenia: ['cruzjentoft2019', 'dent2018'],
   menopausia: ['watson2018', 'giangregorio2014', 'kemmler2026', 'zhang2026'],
-  dolor_cronico: ['geneen2017', 'hayden2021', 'wells2013', 'zhang2026'],
+  dolor_cronico: ['geneen2017', 'hayden2021', 'wells2013', 'zhang2026', 'liu2026'],
   fibromialgia: ['macfarlane2017'],
   hipermovilidad: ['engelbert2017'],
   tendinopatias: ['cook2009', 'rio2015', 'oneill2019', 'silbernagel2007', 'brunamejias2026'],
