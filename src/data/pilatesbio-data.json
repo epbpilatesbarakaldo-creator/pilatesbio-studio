@@ -1684,7 +1684,8 @@
         "flexion_espinal_cargada",
         "cabeza_elevada",
         "palanca_larga_piernas",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": "palanca_piernas",
@@ -7627,7 +7628,8 @@
         "supino",
         "cabeza_elevada",
         "flexion_espinal_cargada",
-        "palanca_larga_piernas"
+        "palanca_larga_piernas",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": "palanca_piernas",
@@ -7690,7 +7692,8 @@
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
         "overhead",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": "hombro_straps",
@@ -9397,7 +9400,8 @@
         "supino",
         "cabeza_elevada",
         "flexion_espinal_cargada",
-        "palanca_larga_piernas"
+        "palanca_larga_piernas",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": "palanca_piernas",
@@ -9639,7 +9643,7 @@
     },
     {
       "id": "ref_pelvic_curl",
-      "nombre": "Pelvic curl con pies en la barra",
+      "nombre": "Pelvic curl con pies en la barra del Reformer",
       "equipo": "reformer",
       "nivel": 1,
       "bloque": "calentamiento",
@@ -14488,7 +14492,7 @@
     },
     {
       "id": "cad_pelvic_curl_bar",
-      "nombre": "Pelvic curl con pies en la barra",
+      "nombre": "Pelvic curl con pies en la barra del Cadillac",
       "equipo": "cadillac",
       "nivel": 1,
       "bloque": "calentamiento",
@@ -19034,7 +19038,8 @@
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
         "overhead",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": null,
@@ -24283,7 +24288,8 @@
         "flexion_espinal_cargada",
         "cabeza_elevada",
         "palanca_larga_piernas",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": null,
@@ -33275,6 +33281,10 @@
         "mat_boomerang": {
           "por": "mat_toe_taps",
           "tipo": "ejercicio"
+        },
+        "ref_short_spine": {
+          "por": "ref_pelvic_curl",
+          "tipo": "ejercicio"
         }
       },
       "priorizar": [
@@ -33599,7 +33609,44 @@
       "limites": {
         "dolor_max_eva": 3
       },
-      "sustituciones": {},
+      "sustituciones": {
+        "mat_hundred": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_double_leg_stretch": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "acc_banda_dls": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "acc_pesas_hundred": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "sc_hundred": {
+          "por": "sc_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "sc_double_leg_stretch": {
+          "por": "sc_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "ref_hundred": {
+          "por": "ref_hundred_prep",
+          "tipo": "ejercicio"
+        },
+        "ref_coordination": {
+          "por": "ref_hundred_prep",
+          "tipo": "ejercicio"
+        },
+        "ref_backstroke": {
+          "por": "ref_hundred_prep",
+          "tipo": "ejercicio"
+        }
+      },
       "priorizar": [
         "respiracion",
         "control_neutro"
