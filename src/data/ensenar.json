@@ -3146,6 +3146,31 @@
   ],
   "senal": "8 aperturas con el tronco vertical"
  },
+ "fund_suelo_pelvico": {
+  "pasos": [
+   "Tumbada boca arriba con las rodillas dobladas, o sentada",
+   "Inspira y suelta el suelo pélvico mientras se abren las costillas",
+   "Exhala y cierra y eleva el suelo pélvico como si retuvieras el pis y un gas",
+   "Mantén unos segundos respirando y suelta del todo",
+   "Añade algunas contracciones rápidas"
+  ],
+  "cue": "Cierra y eleva: nunca empujes hacia abajo",
+  "errores": [
+   {
+    "error": "Empuja hacia abajo",
+    "corregir": "Imaginar que se eleva hacia dentro y hacia arriba"
+   },
+   {
+    "error": "Aprieta glúteos o aductores",
+    "corregir": "Piernas relajadas y contracción pequeña"
+   },
+   {
+    "error": "Contiene la respiración",
+    "corregir": "Exhalar al contraer y contar en voz alta"
+   }
+  ],
+  "senal": "Contrae y suelta 10 veces sin apnea ni ayuda de los glúteos"
+ },
  "mat_hundred": {
   "pasos": [
    "Prepara en mesa con cabeza apoyada y respira bombeando solo los brazos",

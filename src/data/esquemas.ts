@@ -839,4 +839,12 @@ export const ESQUEMAS: Record<string, Esquema> = {
     const p = (l: number, e: P = {}): Pose => ({ t: 180, fr: 'z', col: { l: [l * 0.25, l * 0.35, l * 0.4] }, cab: { l: l * 0.2 }, ancla: ['pelvis', [122, 107]], pc: { o: [205, 106, -6], polo: 'f', pie: 0 }, pl: { o: [204, 94, 8], polo: 'f', pie: 0 }, bc: [70, -30, 0, 125], bl: [70, -30, 0, 125], d: 1300, q: 300, ...e });
     return { aparato: 'barril', opc: ['escalera'], cam: { yaw: 15, pitch: 12 }, poses: [p(0, { q: 400 }), p(-40, { d: 1400 }), p(34, { d: 1700, q: 500 }), p(0, { d: 1200 })] };
   })(),
+  // ---------- Posparto por etapas ----------
+  fund_suelo_pelvico: (() => {
+    const vientre = (z: number): Apoyo => ({ o: { j: 'pelvis', d: [-5, 9, z] }, polo: 'fuera' });
+    return { aparato: 'mat', poses: [
+      sup(150, { bc: vientre(8), bl: vientre(-8), pecho: 3, d: 1600, q: 300 }),
+      sup(150, { bc: vientre(7), bl: vientre(-7), pecho: 0, d: 1300, q: 2200 }),
+    ] };
+  })(),
 };

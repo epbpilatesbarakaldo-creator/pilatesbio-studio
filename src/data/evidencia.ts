@@ -91,6 +91,10 @@ export const REFS: Record<string, Referencia> = {
   // Revisión del 21/12/2026. PMID comprobados en PubMed/PMC el 21/12/2026.
   liu2026: R('41567878', 'Liu X et al.', 2026, 'Front Physiol', 'Revisión sistemática y metaanálisis', 'Effects of different exercise interventions on lower back pain: a systematic review and meta-analysis', '10.3389/fphys.2025.1694330'),
   davenport2025: R('40139673', 'Davenport MH et al.', 2025, 'Br J Sports Med', 'Guía de práctica clínica (CSEP)', '2025 Canadian guideline for physical activity, sedentary behaviour and sleep throughout the first year post partum', '10.1136/bjsports-2025-109785'),
+  // Posparto por etapas (21/12/2026). PMID comprobados en PubMed y en las revistas el 21/12/2026.
+  christopher2024: R('38148108', 'Christopher SM et al.', 2024, 'Br J Sports Med', 'Consenso Delphi internacional', 'Clinical and exercise professional opinion of return-to-running readiness after childbirth: an international Delphi study and consensus statement', '10.1136/bjsports-2023-107489'),
+  donnelly2020: R('32376675', 'Donnelly GM et al.', 2020, 'Br J Sports Med', 'Guía (infografía)', 'Infographic. Guidance for medical, health and fitness professionals to support women in returning to running postnatally', '10.1136/bjsports-2020-102139'),
+  gluppe2023: R('37286390', 'Gluppe SB et al.', 2023, 'J Physiother', 'Ensayo clínico aleatorizado', 'Curl-up exercises improve abdominal muscle strength without worsening inter-recti distance in women with diastasis recti abdominis postpartum: a randomised controlled trial'),
   beamish2025: R('39694630', 'Beamish NF et al.', 2025, 'Br J Sports Med', 'Revisión sistemática y metaanálisis', 'Impact of postpartum exercise on pelvic floor disorders and diastasis recti abdominis: a systematic review and meta-analysis', '10.1136/bjsports-2024-108619'),
   brunamejias2026: R('42783641', 'Bruna-Mejias A et al.', 2026, 'J Funct Morphol Kinesiol', 'Revisión sistemática y metaanálisis', 'Exercise Loading Strategies for Patellar Tendinopathy: A Systematic Review and Meta-Analysis of Clinical Outcomes', '10.3390/jfmk11030348'),
 };
@@ -131,7 +135,9 @@ export const EVIDENCIA_PAT: Record<string, string[]> = {
   fascitis_plantar: ['martin2014', 'mckeon2015'],
   hallux_valgus: ['nix2010', 'mckeon2015'],
   embarazo: ['mottola2018', 'acog2020'],
+  posparto_inicial: ['davenport2025', 'acog2020', 'dumoulin2018', 'beamish2025'],
   posparto: ['acog2020', 'benjamin2014', 'dumoulin2018', 'capoccia2026', 'davenport2025', 'beamish2025'],
+  posparto_impacto: ['christopher2024', 'donnelly2020', 'gluppe2023', 'davenport2025', 'beamish2025'],
   suelo_pelvico: ['dumoulin2018', 'beamish2025'],
   osteoporosis: ['giangregorio2014', 'watson2018', 'brookewavell2022', 'kemmler2026'],
   sarcopenia: ['cruzjentoft2019', 'dent2018'],

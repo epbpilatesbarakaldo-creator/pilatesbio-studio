@@ -31401,6 +31401,69 @@
         "ref_jump_open_close"
       ],
       "origen": "sculpt"
+    },
+    {
+      "id": "fund_suelo_pelvico",
+      "nombre": "Suelo pélvico con la respiración (contraer y soltar)",
+      "equipo": "mat",
+      "nivel": 1,
+      "bloque": "calentamiento",
+      "posicion": "supino",
+      "dosis": "A diario: contracciones lentas sostenidas y algunas rápidas",
+      "respiracion": [
+        {
+          "fase": "inhala",
+          "accion": "suelta el suelo pélvico y deja que las costillas se abran"
+        },
+        {
+          "fase": "exhala",
+          "accion": "cierra y eleva el suelo pélvico, sin apretar glúteos"
+        }
+      ],
+      "enfoque": [
+        "suelo pélvico",
+        "transverso",
+        "diafragma"
+      ],
+      "tags": [
+        "supino",
+        "control_neutro",
+        "respiracion"
+      ],
+      "biomecanica": {
+        "simulador": null
+      },
+      "variantes": [
+        {
+          "id": "suelo_sentado",
+          "descripcion": "Sentado en una silla o en el balón",
+          "elimina_tags": [
+            "supino"
+          ]
+        }
+      ],
+      "claves": [
+        "Cierra y eleva como si retuvieras el pis y un gas",
+        "Suelta del todo entre una contracción y otra",
+        "Si no nota la contracción o tiene pérdidas, valoración con fisioterapia de suelo pélvico"
+      ],
+      "errores": [
+        "Empujar hacia abajo en lugar de elevar",
+        "Contener la respiración",
+        "Apretar glúteos o aductores"
+      ],
+      "fuente": "Fundamentos de readaptación",
+      "movimientos": [
+        "estab_lumbar",
+        "estab_pelvis"
+      ],
+      "fisica": "gravedad",
+      "sustitutos": [
+        "mat_pelvic_clock",
+        "fund_respiracion",
+        "acc_banda_respiracion"
+      ],
+      "origen": "posparto"
     }
   ],
   "patologias": [
@@ -33569,10 +33632,95 @@
       ]
     },
     {
-      "id": "posparto",
-      "nombre": "Posparto",
+      "id": "posparto_inicial",
+      "nombre": "Posparto · etapa 1 (primeras 6 semanas)",
       "region": "Poblaciones especiales",
-      "perfil": "Primeros meses tras el parto; valorar diástasis y suelo pélvico",
+      "perfil": "Desde el parto hasta que cicatricen los desgarros o la cesárea y los loquios no aumenten con la actividad (referencia habitual: la revisión de las 6 semanas). Solo actividad ligera: caminar, respiración, suelo pélvico a diario y movilidad suave.",
+      "banderas_rojas": [
+        "Sangrado vaginal que aumenta con la actividad",
+        "Dolor intenso, calor o supuración en la cicatriz o el periné",
+        "Dolor en el pecho, mareo o falta de aire con el esfuerzo",
+        "Tensión arterial alta sin controlar"
+      ],
+      "excluir": {
+        "tags": [
+          "flexion_espinal_cargada",
+          "presion_intraabdominal_alta",
+          "inversion",
+          "rodar_columna",
+          "impacto",
+          "carga_externa",
+          "apoyo_manos_carga_alta",
+          "extension_espinal"
+        ],
+        "motivo": "Hasta que cicatricen los desgarros o la cesárea y los loquios no aumenten con la actividad, solo actividad ligera (guía canadiense 2025): sin carga, presión alta, impacto ni apoyos completos; la extensión, no antes de 6–8 semanas (manual del estudio)"
+      },
+      "precaucion": [
+        {
+          "tags": [
+            "palanca_larga_piernas"
+          ],
+          "modificacion": "Palanca corta: rodillas dobladas"
+        },
+        {
+          "tags": [
+            "prono"
+          ],
+          "modificacion": "Con almohada si hay molestias en el pecho"
+        },
+        {
+          "tags": [
+            "monopodal_carga"
+          ],
+          "modificacion": "Con apoyo cerca"
+        }
+      ],
+      "limites": {
+        "dolor_max_eva": 3
+      },
+      "sustituciones": {
+        "mat_roll_up": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_rolling_ball": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_teaser_prep": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_seal": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        }
+      },
+      "priorizar": [
+        "respiracion",
+        "control_neutro"
+      ],
+      "progresion": "Desde los primeros días: suelo pélvico a diario y caminar → respiración y transverso → movilidad suave y puente; pasa a la etapa 2 cuando cicatricen los desgarros o la cesárea, los loquios no aumenten con la actividad y, si hubo complicaciones, con el visto bueno médico",
+      "alias": [
+        "puerperio",
+        "cuarentena",
+        "primeras semanas posparto",
+        "postparto inmediato",
+        "recien dada a luz"
+      ],
+      "casa_primero": [
+        "fund_suelo_pelvico"
+      ]
+    },
+    {
+      "id": "posparto",
+      "nombre": "Posparto · etapa 2 (desde 6 semanas)",
+      "region": "Poblaciones especiales",
+      "perfil": "Desde unas 6 semanas, con los desgarros o la cesárea cicatrizados y loquios que no aumentan con la actividad; sigue en esta etapa mientras haya abombamiento, pérdidas o pesadez. Valorar diástasis y suelo pélvico.",
       "banderas_rojas": [
         "Sangrado abundante",
         "Dolor perineal o de la cicatriz intenso",
@@ -33606,6 +33754,18 @@
             "cabeza_elevada"
           ],
           "modificacion": "Vigilar el abombamiento abdominal"
+        },
+        {
+          "tags": [
+            "carga_externa"
+          ],
+          "modificacion": "Peso progresivo exhalando en el esfuerzo; bajar si hay pérdidas, pesadez o abombamiento"
+        },
+        {
+          "tags": [
+            "palanca_larga_piernas"
+          ],
+          "modificacion": "Acortar la palanca hasta controlar el abombamiento"
         }
       ],
       "limites": {
@@ -33638,12 +33798,88 @@
         "control_neutro",
         "gluteo_medio"
       ],
-      "progresion": "Respiración y suelo pélvico → transverso → carga progresiva; el ejercicio estructurado reduce la diástasis, más si empieza dentro de los 3 primeros meses, respetando las 6–8 semanas iniciales (aunque no siempre mejora más la función)",
+      "progresion": "Suelo pélvico a diario y al menos 120 min de actividad moderada a la semana repartidos en 4 días o más (guía canadiense 2025) → respiración y transverso → fuerza progresiva; el ejercicio estructurado reduce la diástasis, más si empieza dentro de los 3 primeros meses (aunque no siempre mejora más la función); pasa a la etapa 3 sin pérdidas, pesadez ni abombamiento y con fuerza a una pierna",
       "alias": [
         "posparto",
         "postparto",
-        "puerperio",
         "diastasis"
+      ],
+      "casa_primero": [
+        "fund_suelo_pelvico"
+      ]
+    },
+    {
+      "id": "posparto_impacto",
+      "nombre": "Posparto · etapa 3 (vuelta a la carga y al impacto)",
+      "region": "Poblaciones especiales",
+      "perfil": "Referencia habitual: desde unas 12 semanas. Entra sin pérdidas, sin pesadez vaginal ni abombamiento y tras superar la prueba de carga e impacto; el plazo es orientativo (consenso internacional de 2024): mandan los síntomas.",
+      "banderas_rojas": [
+        "Pérdidas de orina o de heces con el esfuerzo o el impacto",
+        "Sensación de pesadez o de bulto en la vagina",
+        "Loquios que reaparecen o dolor lumbopélvico que no cede"
+      ],
+      "excluir": {
+        "tags": [],
+        "motivo": "Sin exclusiones si cumple los criterios: la carga y el impacto entran por escalera y se bajan ante pérdidas, pesadez, abombamiento o dolor"
+      },
+      "precaucion": [
+        {
+          "tags": [
+            "impacto"
+          ],
+          "modificacion": "Solo tras superar la prueba de carga e impacto sin pérdidas, pesadez ni dolor. Escalera: saltos de tobillo en el jumpboard con muelle ligero → saltos en paralelo → saltos a una pierna, en series cortas; si aparecen síntomas, bajar un peldaño"
+        },
+        {
+          "tags": [
+            "flexion_espinal_cargada"
+          ],
+          "modificacion": "De la elevación de cabeza al curl-up, solo si la línea alba no se abomba (con diástasis, los curl-ups mejoraron la fuerza sin aumentar la separación)"
+        },
+        {
+          "tags": [
+            "presion_intraabdominal_alta"
+          ],
+          "modificacion": "Exhalar en el esfuerzo; parar si hay pérdidas, pesadez o abombamiento"
+        },
+        {
+          "tags": [
+            "inversion",
+            "rodar_columna"
+          ],
+          "modificacion": "Solo si controla la presión sin abombar ni notar pesadez"
+        },
+        {
+          "tags": [
+            "carga_externa"
+          ],
+          "modificacion": "Peso progresivo exhalando en el esfuerzo"
+        },
+        {
+          "tags": [
+            "prono"
+          ],
+          "modificacion": "Con almohada si hay molestias en el pecho (lactancia)"
+        }
+      ],
+      "limites": {
+        "dolor_max_eva": 3
+      },
+      "sustituciones": {},
+      "priorizar": [
+        "cadena_cerrada_mmii",
+        "gluteo_medio",
+        "monopodal_carga"
+      ],
+      "progresion": "Fuerza a una pierna (20 puentes y 20 levantadas de silla por lado, 20 elevaciones de talón) y equilibrio → prueba de carga e impacto sin síntomas → escalera de saltos en el jumpboard → carrera progresiva; suelo pélvico a diario",
+      "alias": [
+        "volver a correr",
+        "correr posparto",
+        "running posparto",
+        "impacto posparto",
+        "saltos posparto"
+      ],
+      "casa_primero": [
+        "fund_suelo_pelvico"
       ]
     },
     {
@@ -33724,6 +33960,9 @@
       "alias": [
         "suelo pelvico",
         "incontinencia"
+      ],
+      "casa_primero": [
+        "fund_suelo_pelvico"
       ]
     },
     {

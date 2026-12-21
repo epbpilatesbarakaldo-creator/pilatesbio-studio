@@ -25,12 +25,14 @@ export function opcionesCasa(pats: any[], ctx: Ctx): Resuelto[] {
   return [...porId.values()].sort((a, b) => b.puntos - a.puntos || fund(b) - fund(a) || a.id.localeCompare(b.id));
 }
 
-/** Propuesta: uno de cada bloque (movilidad, centro, fuerza, integración) y se completa con los mejores */
+/** Propuesta: primero lo que la patología pide para casa (p. ej. suelo pélvico a diario en el posparto), después uno de cada
+ *  bloque (movilidad, centro, fuerza, integración) y se completa con los mejores */
 export function propuestaCasa(pats: any[], ctx: Ctx, n = N_CASA, saltar: string[] = []): Resuelto[] {
   const todas = opcionesCasa(pats, ctx);
   const ops = todas.filter((r) => !saltar.includes(r.id)).length >= n ? todas.filter((r) => !saltar.includes(r.id)) : todas;
   const out: Resuelto[] = [];
-  for (const b of ORDEN) { const r = ops.find((o) => o.base.bloque === b && !out.includes(o)); if (r && out.length < n) out.push(r); }
+  for (const id of new Set<string>(pats.flatMap((p) => p?.casa_primero || []))) { const r = ops.find((o) => o.id === id); if (r && out.length < n) out.push(r); }
+  for (const b of ORDEN) { if (out.some((o) => o.base.bloque === b)) continue; const r = ops.find((o) => o.base.bloque === b && !out.includes(o)); if (r && out.length < n) out.push(r); }
   for (const r of ops) { if (out.length >= n) break; if (!out.includes(r)) out.push(r); }
   return out.sort((a, b) => ORDEN.indexOf(a.base.bloque) - ORDEN.indexOf(b.base.bloque));
 }
