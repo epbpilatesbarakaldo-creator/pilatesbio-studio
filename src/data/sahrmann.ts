@@ -53,6 +53,7 @@ export const DIRECCION_PAT: Record<string, { dirs: string[]; nota?: string }> = 
   protrusion_prolapso: { dirs: ['flexion', 'rotacion'], nota: 'El libro asocia la protrusión discal con la rotación-flexión.' },
   estenosis: { dirs: ['extension'], nota: 'En mayores con estenosis la zona lumbar suele ser plana; sentarse y contraer el abdomen alivian.' },
   hiperlordosis: { dirs: ['extension'] },
+  lumbalgia_inespecifica: { dirs: ['flexion', 'extension', 'rotacion'], nota: 'Es el perfil en el que el libro clasifica por dirección: mira cuál de las tres reproduce el dolor y vigila esa.' },
   espondilolistesis: { dirs: ['extension'], nota: 'Tener la imagen no es tener dolor: en la población adulta, la espondilólisis en el TAC no se asoció al dolor lumbar.' },
   escoliosis: { dirs: ['rotacion'], nota: 'El libro asocia la escoliosis con la rotación-flexión.' },
   choque_femoroacetabular: { dirs: ['cadera_anterior'], nota: 'No es el mismo diagnóstico: comparten la ingle, la flexión de cadera y el glúteo mayor.' },

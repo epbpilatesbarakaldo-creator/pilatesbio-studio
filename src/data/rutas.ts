@@ -23,7 +23,7 @@ export const RUTAS: Ruta[] = [
       ideas: ['Ritmo lumbopélvico: al flexionar el tronco, la lumbar aporta la primera parte y la cadera completa el movimiento.',
         'La flexión con carga desplaza el núcleo hacia posterior; la elongación axial lo descomprime.',
         'Las palancas largas de piernas aumentan la tracción del psoas sobre la lumbar.'] },
-    patologia: { pats: ['hernia_lumbar', 'protrusion_prolapso', 'espondilolistesis', 'estenosis', 'ciatica_piramidal', 'hiperlordosis'],
+    patologia: { pats: ['hernia_lumbar', 'protrusion_prolapso', 'espondilolistesis', 'estenosis', 'ciatica_piramidal', 'hiperlordosis', 'lumbalgia_inespecifica'],
       ideas: ['Un patrón sensible a la flexión (hernia, protrusión) frente a otro sensible a la extensión (estenosis, espondilolistesis): sus reglas son casi opuestas.',
         'Revisa las banderas rojas neurológicas antes de cada clase.'] },
     clase: { pats: ['hernia_lumbar'], consejos: ['Empieza en neutro y con palancas cortas', 'Dolor ≤3/10 y sin irradiación nueva', 'Progresa la flexión solo tras 48 h sin síntomas'] },

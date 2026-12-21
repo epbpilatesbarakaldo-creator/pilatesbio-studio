@@ -103,6 +103,7 @@ export const EVIDENCIA_PAT: Record<string, string[]> = {
   estenosis: ['kreiner2013', 'foster2018', 'inufusa1996'],
   ciatica_piramidal: ['hopayian2010'],
   hiperlordosis: ['chun2017', 'wells2013'],
+  lumbalgia_inespecifica: ['hayden2021', 'foster2018', 'liu2026', 'yamato2015'],
   espondilitis: ['ramiro2023', 'regnaux2019'],
   escoliosis: ['negrini2018'],
   hipercifosis: ['katzman2010'],

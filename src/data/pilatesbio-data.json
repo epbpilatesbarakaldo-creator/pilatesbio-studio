@@ -32147,6 +32147,75 @@
       ]
     },
     {
+      "id": "lumbalgia_inespecifica",
+      "nombre": "Lumbalgia crónica inespecífica",
+      "region": "Columna",
+      "perfil": "Dolor lumbar de más de 12 semanas sin causa específica (sin radiculopatía ni patología grave); se adapta según la dirección que reproduce el dolor",
+      "banderas_rojas": [
+        "Dolor irradiado por debajo de la rodilla, hormigueo o pérdida de fuerza",
+        "Alteración de esfínteres o anestesia en silla de montar",
+        "Fiebre, pérdida de peso sin explicación o antecedente de cáncer",
+        "Dolor nocturno que no cede con el reposo"
+      ],
+      "excluir": {
+        "tags": [],
+        "motivo": "Sin exclusiones generales: el ejercicio es tratamiento de primera línea y se adapta a la dirección que reproduce el dolor"
+      },
+      "precaucion": [
+        {
+          "tags": [
+            "flexion_espinal_cargada",
+            "rodar_columna"
+          ],
+          "modificacion": "Si la flexión reproduce el dolor, empezar en neutro y reintroducirla poco a poco, con poca carga"
+        },
+        {
+          "tags": [
+            "extension_espinal"
+          ],
+          "modificacion": "Si la extensión reproduce el dolor, extensión torácica y no lumbar, con el abdomen activo"
+        },
+        {
+          "tags": [
+            "rotacion_espinal",
+            "flexion_rotacion"
+          ],
+          "modificacion": "Si la rotación reproduce el dolor, rango corto y con la pelvis estable"
+        },
+        {
+          "tags": [
+            "palanca_larga_piernas"
+          ],
+          "modificacion": "Piernas más altas hasta mantener el neutro sin dolor"
+        },
+        {
+          "tags": [
+            "presion_intraabdominal_alta"
+          ],
+          "modificacion": "Respiración fluida, sin apnea"
+        }
+      ],
+      "limites": {
+        "dolor_max_eva": 3
+      },
+      "sustituciones": {},
+      "priorizar": [
+        "control_neutro",
+        "respiracion",
+        "gluteo_medio",
+        "cadena_cerrada_mmii"
+      ],
+      "progresion": "Movimiento sin amenaza y control del neutro → fuerza progresiva de tronco y cadera, 2–3 sesiones por semana durante 8–12 semanas → reintroducir la dirección que dolía y los gestos de la vida diaria con carga",
+      "alias": [
+        "lumbalgia",
+        "lumbalgia cronica",
+        "dolor lumbar",
+        "lumbago",
+        "dolor de espalda",
+        "dolor lumbar cronico"
+      ]
+    },
+    {
       "id": "espondilitis",
       "nombre": "Espondilitis anquilosante",
       "region": "Columna",
