@@ -86,12 +86,14 @@ export interface Pose {
   muelles?: 'manos' | 'pies' | 'pc' | 'bc';
 }
 export type Aparato = 'mat' | 'reformer' | 'cadillac' | 'silla' | 'barril';
-export interface Extra { tipo: 'pared' | 'balon' | 'banda' | 'cojin' | 'poste'; x?: number; c?: V3; r?: number; a?: Punto; b?: Punto; caja?: [V3, V3] }
+/** pared (x), balón (c, r), banda (a → b), cojín y poste (caja), rulo (cilindro fijo de a a b con radio r), pesa (mancuerna o tobillera en a, radio r),
+ *  aro (anillo de diámetro a–b en el plano que contiene n, por defecto la vertical) y barra (barra rígida de a a b, p. ej. la de enrollar) */
+export interface Extra { tipo: 'pared' | 'balon' | 'banda' | 'cojin' | 'poste' | 'rulo' | 'pesa' | 'aro' | 'barra'; x?: number; c?: V3; r?: number; a?: Punto; b?: Punto; n?: V3; caja?: [V3, V3] }
 export interface Esquema {
   aparato: Aparato;
   poses: Pose[];
   cam?: { yaw?: number; pitch?: number };
-  opc?: string[];                            // caja, tabla, plataforma (reformer); barraAbajo, barraArriba, muelleArriba, muelleBajo (cadillac); mat (silla); sinMat
+  opc?: string[];                            // caja, cajaCorta, correa, tabla, plataforma (reformer); barraAbajo, barraArriba, muelleArriba, muelleBajo (cadillac); mat (silla); escalera (ladder barrel en vez del corrector); sinMat
   extras?: Extra[];
   fluido?: boolean;                          // sin frenar en cada pose (círculos)
 }
@@ -117,7 +119,7 @@ function geo(e: Esquema): Geo {
       return {
         puntos: (ap) => {
           const x = cx(ap), alto = o.has('caja') ? 30 : 0;
-          return { hombro: [x + 31, 56.5, 0], cadera: [x + 81, 56.5, 0], carro: [x + 43, 50, 0], caja: [x + 43, 50 + alto, 0], cajaX: [x, 80, 0], talonBarra: [238, 87, 0], barra: [236, 81, 0], tabla: [238, 75, 0], polea: [18, 84, 0], plataforma: [220, 44, 0] };
+          return { hombro: [x + 31, 56.5, 0], cadera: [x + 81, 56.5, 0], carro: [x + 43, 50, 0], caja: [x + 43, 50 + alto, 0], cajaX: [x, 80, 0], cajaCorta: [x + 46, 80, 0], correa: [226, 56, 0], talonBarra: [238, 87, 0], barra: [236, 81, 0], tabla: [238, 75, 0], polea: [18, 84, 0], plataforma: [220, 44, 0] };
         },
         prims: (ap) => {
           const x = cx(ap), p: Prim[] = [lin([18, 0, 0], [18, 33, 0], 5, GRIS), lin([246, 0, 0], [246, 33, 0], 5, GRIS), caja(12, 33, -34, 252, 40, 34, GRIS)];
@@ -125,6 +127,9 @@ function geo(e: Esquema): Geo {
           p.push({ k: 'muelle', a: [x + 86, 45, 0], b: [240, 45, 0] }, caja(x, 40, -30, x + 86, 50, 30, '#e5e7eb'), caja(x + 2, 50, -14, x + 17, 53, 14, '#d1d5db'));
           for (const z of [-13, 13]) p.push(caja(x + 22, 50, z - 2, x + 26, 64, z + 2, OSC));
           if (o.has('caja')) p.push(caja(x + 6, 50, -22, x + 80, 80, 22, '#dde3ea'));
+          // Caja corta: atravesada en el carro delante de las hombreras; correa de pies sujeta al chasis junto a la barra
+          if (o.has('cajaCorta')) p.push(caja(x + 27, 50, -30, x + 65, 80, 30, '#dde3ea'));
+          if (o.has('correa')) p.push(lin([226, 40, -28], [226, 56, -24], 2.5, CUERDA), lin([226, 56, -24], [226, 56, 24], 3, CUERDA), lin([226, 56, 24], [226, 40, 28], 2.5, CUERDA));
           if (o.has('plataforma')) p.push(caja(196, 40, -30, 250, 44, 30, '#d1d5db'));
           if (o.has('tabla')) p.push(caja(240, 40, -30, 246, 112, 30, '#d9dee6'));
           else { for (const z of [-30, 30]) p.push(lin([243, 40, z], [236, 81, z], 3)); p.push(lin([236, 81, -30], [236, 81, 30], 6.4)); }
@@ -166,10 +171,21 @@ function geo(e: Esquema): Geo {
         },
       };
     }
-    case 'barril': return {
-      puntos: () => ({ arco: [140, 28, 0] }),
-      prims: () => [...(o.has('sinMat') ? [] : [caja(0, 0, -32, 245, 3, 32, MAT)]), { k: 'perfil', pts: [[95, 0], [104, 11], [114, 19], [126, 25], [140, 28], [154, 25], [166, 19], [176, 11], [185, 0]], z0: -28, z1: 28, c: '#dfe4ea' }],
-    };
+    case 'barril':
+      // Ladder barrel: barril de unos 93 cm con la escalera a la derecha (peldaños cada 18 cm); si no, el corrector de columna sobre la colchoneta
+      if (o.has('escalera')) return {
+        puntos: () => ({ cima: [120, 93, 0] }),
+        prims: () => {
+          const p: Prim[] = [caja(66, 0, -30, 174, 8, 30, GRIS), { k: 'perfil', pts: [[70, 8], [70, 60], [80, 74], [92, 85], [106, 91], [120, 93], [134, 91], [148, 85], [160, 74], [170, 60], [170, 8]], z0: -28, z1: 28, c: '#dfe4ea' }];
+          for (const z of [-28, 28]) p.push(lin([174, 4, z], [214, 4, z], 3, GRIS), lin([214, 0, z], [214, 110, z], 4, GRIS));
+          for (let y = 18; y <= 108; y += 18) p.push(lin([214, y, -28], [214, y, 28], 3.2, OSC));
+          return p;
+        },
+      };
+      return {
+        puntos: () => ({ arco: [140, 28, 0] }),
+        prims: () => [...(o.has('sinMat') ? [] : [caja(0, 0, -32, 245, 3, 32, MAT)]), { k: 'perfil', pts: [[95, 0], [104, 11], [114, 19], [126, 25], [140, 28], [154, 25], [166, 19], [176, 11], [185, 0]], z0: -28, z1: 28, c: '#dfe4ea' }],
+      };
   }
 }
 
@@ -426,6 +442,7 @@ function extrasFijos(e: Esquema): Prim[] {
     if (x.tipo === 'pared') r.push(caja(x.x! - 4, 0, -45, x.x!, 185, 45, '#e7e5e4'));
     else if (x.tipo === 'balon' && x.c) r.push({ k: 'bola', c: x.c, r: x.r || 32, color: '#bfdbfe' });
     else if ((x.tipo === 'cojin' || x.tipo === 'poste') && x.caja) r.push({ k: 'caja', a: x.caja[0], b: x.caja[1], c: x.tipo === 'poste' ? OSC : '#fde68a' });
+    else if (x.tipo === 'rulo' && Array.isArray(x.a) && Array.isArray(x.b)) r.push({ k: 'lin', a: x.a as V3, b: x.b as V3, w: 2 * (x.r || 7.5), c: '#c4b5fd' });
   }
   return r;
 }
@@ -470,9 +487,20 @@ function escena(e: Esquema, tms: number, cam: Cam) {
     const a: V3 = [anc[0], anc[1], q[2] >= c.P[2] ? 30 : -30], l = largo(sub(q, a)), m = sum(a, unit(sub(q, a)), Math.min(l * 0.5, 44));
     trazos.push({ z: pz(q) + 0.5, svg: zigzag(pr(a), pr(m)) + linea(pr(m), pr(q), CUERDA, 1.4) + punto(pr(q), 2.4, CUERDA) });
   }
-  for (const x of e.extras || []) if (x.tipo === 'banda' && x.a && x.b) {
-    const a = resolver(x.a, ctx, c), b = resolver(x.b, ctx, c);
-    trazos.push({ z: Math.max(pz(a), pz(b)) + 1, svg: linea(pr(a), pr(b), '#f59e0b', 2.6) });
+  for (const x of e.extras || []) {
+    if ((x.tipo === 'banda' || x.tipo === 'barra') && x.a && x.b) {
+      const a = resolver(x.a, ctx, c), b = resolver(x.b, ctx, c);
+      trazos.push({ z: Math.max(pz(a), pz(b)) + 1, svg: x.tipo === 'banda' ? linea(pr(a), pr(b), '#f59e0b', 2.6) : linea(pr(a), pr(b), '#64748b', 4.5) });
+    } else if (x.tipo === 'pesa' && x.a) {
+      const a = resolver(x.a, ctx, c);
+      trazos.push({ z: pz(a) + 1.5, svg: `<circle cx="${f1(pr(a)[0])}" cy="${f1(pr(a)[1])}" r="${f1(x.r || 4.2)}" fill="#0f766e" stroke="#f8fafc" stroke-width="0.8"/>` });
+    } else if (x.tipo === 'aro' && x.a && x.b) {
+      // Anillo de diámetro a–b en el plano que contiene a–b y n (por defecto la vertical)
+      const a = resolver(x.a, ctx, c), b = resolver(x.b, ctx, c), m = mezcla3(a, b, 0.5), r = largo(sub(b, a)) / 2, e1 = unit(sub(b, a));
+      const n = x.n || [0, 1, 0], e2 = unit(sub(n, mul(e1, dot(n, e1))));
+      const ps = Array.from({ length: 24 }, (_, i) => pr(sum(sum(m, e1, r * Math.cos((i * 15) * R)), e2, r * Math.sin((i * 15) * R))));
+      trazos.push({ z: Math.max(pz(a), pz(b)) + 0.5, svg: `<path d="M${ps.map((q) => `${f1(q[0])} ${f1(q[1])}`).join('L')}Z" fill="none" stroke="#d97706" stroke-width="2.4"/>` });
+    }
   }
   trazos.sort((a, b) => a.z - b.z);
   const cuerpoPts = [c.P, ...c.col, c.H, ...Object.values(c.rodilla), ...Object.values(c.tobillo), ...Object.values(c.punta), ...Object.values(c.codo), ...Object.values(c.muneca)].map(pr);

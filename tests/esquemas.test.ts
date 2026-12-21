@@ -1,10 +1,12 @@
-// Esquemas animados: cobertura (los 50 de la lista de grabación y todos los de casa), aparato del ejercicio,
-// sin errores ni NaN, nadie por debajo del suelo y encuadre 16:10
+// Esquemas animados: cobertura (los 50 de la lista de grabación, todos los de casa y todos los de los casos resueltos
+// que no tienen vídeo propio), aparato del ejercicio, sin errores ni NaN, nadie por debajo del suelo y encuadre 16:10
 import { cuerpoEn, duracion, esquemaInterior, esquemaSvg, vistaDe } from '../src/engine/esquema';
 import { ESQUEMAS } from '../src/data/esquemas';
 import { exById } from '../src/data';
 import { CODIGOS } from '../src/engine/casa';
 import GRABAR from '../src/data/grabar.json';
+import { CASOS_RESUELTOS } from '../src/data/casosResueltos';
+import { MEDIA } from '../src/data/media';
 
 let mal = 0;
 const fallo = (...m: unknown[]) => { console.log(...m); mal++; };
@@ -12,6 +14,8 @@ const AP: Record<string, string> = { mat: 'mat', reformer: 'reformer', cadillac:
 
 const quiero = new Set([...(GRABAR as { top: { id: string }[] }).top.map((t) => t.id), ...CODIGOS]);
 for (const id of quiero) if (!ESQUEMAS[id]) fallo('Sin esquema animado (lista de grabación o casa):', id);
+const deCasos = new Set(CASOS_RESUELTOS.flatMap((c) => c.fases.flatMap((f) => f.ejercicios)));
+for (const id of deCasos) if (!ESQUEMAS[id] && MEDIA[id]?.tipo !== 'video') fallo('Sin esquema animado (casos resueltos):', id);
 
 for (const [id, e] of Object.entries(ESQUEMAS)) {
   const ex = exById(id);
@@ -39,4 +43,4 @@ for (const [id, e] of Object.entries(ESQUEMAS)) {
 }
 
 if (mal) { console.log(`${mal} fallos`); process.exit(1); }
-console.log(`Esquemas: ${Object.keys(ESQUEMAS).length} animados; cubren los ${quiero.size} de la lista de grabación y de casa`);
+console.log(`Esquemas: ${Object.keys(ESQUEMAS).length} animados; cubren los ${quiero.size} de la lista de grabación y de casa y los ${deCasos.size} de los casos resueltos`);
