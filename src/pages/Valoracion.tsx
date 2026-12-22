@@ -45,7 +45,7 @@ export default function Valoracion({ g, setG }: { g: Global; setG: (p: Partial<G
             const r = res[t.id], antes = vBase?.res[t.id];
             const lec = lecturaDe(t);
             return (
-              <Card key={t.id}>
+              <div key={t.id} id={`test-${t.id}`} className="scroll-mt-4"><Card>
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="min-w-0 flex-1">
                     <h2 className="font-display font-semibold"><span className="mr-1 text-cobalt-600">{i + 1}.</span>{t.nombre}</h2>
@@ -76,7 +76,7 @@ export default function Valoracion({ g, setG }: { g: Global; setG: (p: Partial<G
                 )}
                 {r && r !== 'normal' && <p className="mt-2 rounded-lg bg-slate-50 p-2 text-sm">{lec?.consejo || t.consejo}</p>}
                 {r && r !== 'normal' && <Evidencia ids={t.refs} className="mt-2" />}
-              </Card>
+              </Card></div>
             );
           })}
         </div>

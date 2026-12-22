@@ -20,6 +20,7 @@ import { BotonCuenta, PanelCuenta } from './components/Cuenta';
 import { useCuenta } from './useCuenta';
 import { describirDatos } from './cuenta';
 import { AvisosApp, BotonInstalar } from './components/Instalar';
+import { BotonBuscar, PanelBuscar, useAtajoBuscar } from './components/Buscador';
 
 export interface Global { equipos: string[]; nivel: number; duracion: number; pats: string[]; trimestre: number; altura: number; peso: number; fref: number; exFicha: string; simEx: string; simModo: 'uno' | 'ab'; simPat: string; recientes: string[];
   atlasSel: string; rutaSel: string; etapaSel: number; progreso: Record<string, number[]>; notas: Record<string, number>; testSel: string; evalTab: string;
@@ -54,6 +55,8 @@ export default function App() {
   const cuenta = useCuenta<Global>(INICIAL, describirDatos);
   const { g, setG } = cuenta;
   const [verCuenta, setVerCuenta] = useState(false);
+  const [verBuscar, setVerBuscar] = useState(false);
+  useAtajoBuscar(() => setVerBuscar(true));
   useEffect(() => { if (cuenta.pasar) setVerCuenta(true); }, [cuenta.pasar]);
 
   const [vista, setVista] = useState(vistaDeHash);
@@ -68,27 +71,30 @@ export default function App() {
   return (
     <div className="min-h-screen lg:flex">
       <aside className="hidden w-64 shrink-0 flex-col bg-slate-900 p-5 text-slate-200 lg:flex lg:sticky lg:top-0 lg:h-screen print:!hidden">
-        <div className="mb-8 flex items-center gap-2 font-display text-lg font-bold text-white"><Dumbbell className="h-6 w-6 text-cobalt-500" />PilatesBio Studio</div>
-        <nav className="space-y-1">
+        <div className="mb-4 flex items-center gap-2 font-display text-lg font-bold text-white"><Dumbbell className="h-6 w-6 text-cobalt-500" />PilatesBio Studio</div>
+        <BotonBuscar onClick={() => setVerBuscar(true)} className="mb-4 bg-slate-800 text-slate-300 hover:bg-slate-700 hover:text-white" />
+        <nav className="-mx-2 mb-3 min-h-0 flex-1 space-y-1 overflow-y-auto px-2 [@media(max-height:820px)]:space-y-0.5">
           {VISTAS.map((v) => (
             <a key={v.id} href={`#${v.id}`} aria-current={vista === v.id ? 'page' : undefined}
-              className={cx('flex min-h-[44px] items-center gap-3 rounded-xl px-3 font-medium', vista === v.id ? 'bg-cobalt-600 text-white' : 'hover:bg-slate-800')}>
+              className={cx('flex min-h-[44px] items-center gap-3 rounded-xl px-3 font-medium [@media(max-height:820px)]:min-h-[36px] [@media(max-height:820px)]:text-sm', vista === v.id ? 'bg-cobalt-600 text-white' : 'hover:bg-slate-800')}>
               <v.icon className="h-5 w-5" />{v.largo}</a>
           ))}
         </nav>
-        <BotonCuenta c={cuenta} onClick={() => setVerCuenta(true)} className="mt-auto mb-3 w-full text-slate-200 hover:bg-slate-800" />
-        <div className={cx('text-xs text-slate-400', !(cuenta.disponible || cuenta.cuenta) && 'mt-auto')}>
+        <BotonCuenta c={cuenta} onClick={() => setVerCuenta(true)} className="mb-3 w-full text-slate-200 hover:bg-slate-800" />
+        <div className="text-xs text-slate-400">
           <BotonInstalar className="mb-3 w-full justify-center bg-white/10 text-white hover:bg-white/20" />
           Estudio Pilates Barakaldo · herramienta de estudio<br />Versión {__VERSION__}
           {(window as any).PB_ACCESO && <a href="index.php?salir" className="mt-2 block font-medium text-slate-300 underline">Cerrar sesión</a>}</div>
       </aside>
 
       <div className="min-w-0 flex-1">
-        <header className="flex items-center gap-2 bg-slate-900 px-4 py-2 font-display font-bold text-white lg:hidden print:hidden"><Dumbbell className="h-5 w-5 text-cobalt-500" />PilatesBio Studio
-          <div className="-mr-2 ml-auto flex items-center gap-1">
+        <header className="flex items-center gap-2 bg-slate-900 px-4 py-2 font-display font-bold text-white lg:hidden print:hidden"><Dumbbell className="h-5 w-5 shrink-0 text-cobalt-500" /><span className="min-w-0 truncate">PilatesBio Studio</span>
+          <div className="-mr-2 ml-auto flex shrink-0 items-center gap-1">
+            <BotonBuscar solo onClick={() => setVerBuscar(true)} className="text-slate-200 hover:bg-slate-800" />
             <BotonInstalar className="bg-white/10 font-sans text-white hover:bg-white/20" />
             <BotonCuenta c={cuenta} onClick={() => setVerCuenta(true)} className="font-sans text-slate-200 hover:bg-slate-800" /></div></header>
         <PanelCuenta c={cuenta} abierto={verCuenta} onCerrar={() => setVerCuenta(false)} />
+        {verBuscar && <PanelBuscar onCerrar={() => setVerBuscar(false)} setG={setG} />}
         <AvisosApp />
         {nueva && <div role="status" className="sticky top-0 z-20 flex items-center justify-center gap-3 bg-emerald-600 print:hidden px-4 py-2 text-sm font-medium text-white">Hay una versión nueva de la app
           <button onClick={() => location.reload()} className="min-h-[36px] rounded-lg bg-white/20 px-3 hover:bg-white/30">Recargar</button></div>}
