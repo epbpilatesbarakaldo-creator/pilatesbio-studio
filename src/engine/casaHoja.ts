@@ -2,8 +2,8 @@
 import { ensenarDe } from './ensenar';
 import { qrSvg } from './qr';
 import type { Resuelto } from './rules';
+import { esc, imprimirVentana } from './imprimir';
 
-const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 const mayus = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export const CSS_HOJA = `
@@ -49,11 +49,4 @@ export function hojaCasaHtml({ para, fecha, items, limite, enlace }: DatosHoja):
 }
 
 /** Abre la hoja en una ventana nueva y lanza la impresión */
-export function imprimirHoja(html: string) {
-  const w = window.open('', '_blank');
-  if (!w) return false;
-  w.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Ejercicios para casa</title><style>@page{margin:14mm}body{margin:0}${CSS_HOJA}</style></head><body>${html}</body></html>`);
-  w.document.close(); w.focus();
-  setTimeout(() => w.print(), 300);
-  return true;
-}
+export const imprimirHoja = (html: string) => imprimirVentana({ titulo: 'Ejercicios para casa', css: `@page{margin:14mm}body{margin:0}${CSS_HOJA}`, html });

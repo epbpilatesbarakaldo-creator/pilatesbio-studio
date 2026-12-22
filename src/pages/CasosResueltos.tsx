@@ -11,6 +11,7 @@ import { mejorEjemplo } from '../engine/comparar';
 import { Badge, BotonCopiar, Card, Titulo, cx } from '../components/ui';
 import type { Global } from '../App';
 import { DireccionesPat } from '../components/Sahrmann';
+import { BotonFichas, VerFicha } from '../components/FichaSala';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
@@ -66,7 +67,7 @@ function Detalle({ c, g, setG }: { c: CasoResuelto; g: Global; setG: (p: Partial
       <Card>
         <div className="flex flex-wrap items-start justify-between gap-2">
           <div><Badge tono="azul">{pat?.region}</Badge><h2 className="mt-1 font-display text-xl font-semibold">{c.titulo}</h2></div>
-          <BotonCopiar texto={() => textoPrograma(c)} label="Copiar programa" />
+          <div className="flex flex-wrap gap-2"><BotonFichas principal ids={[c.pat]} label="Imprimir ficha de sala" /><BotonCopiar texto={() => textoPrograma(c)} label="Copiar programa" /></div>
         </div>
         <p className="mt-2 text-slate-700">{c.paciente}</p>
         <div className="mt-4 grid gap-4 md:grid-cols-2">
@@ -85,6 +86,7 @@ function Detalle({ c, g, setG }: { c: CasoResuelto; g: Global; setG: (p: Partial
         <DireccionesPat patIds={[c.pat]} className="mt-3" />
         <EjemploAB c={c} setG={setG} />
         <Evidencia ids={EVIDENCIA_PAT[c.pat]} className="mt-3" />
+        <VerFicha id={c.pat} className="mt-3" />
       </Card>
 
       {c.fases.map((f, i) => (
@@ -136,7 +138,7 @@ export default function CasosResueltos({ g, setG }: { g: Global; setG: (p: Parti
 
   return (
     <div>
-      <Titulo icon={BookOpenCheck} sub={`${CASOS_RESUELTOS.length} casos resueltos, uno por patología: valoración, razonamiento y programa en tres fases con criterios para avanzar. Cada ejercicio está validado con el motor de reglas y muestra sus precauciones.`}>Casos resueltos</Titulo>
+      <Titulo icon={BookOpenCheck} sub={`${CASOS_RESUELTOS.length} casos resueltos, uno por patología: valoración, razonamiento y programa en tres fases con criterios para avanzar. Cada ejercicio está validado con el motor de reglas y muestra sus precauciones. De cada patología puedes imprimir la ficha de sala en una página.`}>Casos resueltos</Titulo>
       <div className="grid gap-5 lg:grid-cols-[300px_minmax(0,1fr)]">
         <Card className="h-fit lg:sticky lg:top-4">
           <label htmlFor="buscar-caso" className="sr-only">Buscar caso</label>
@@ -152,6 +154,8 @@ export default function CasosResueltos({ g, setG }: { g: Global; setG: (p: Parti
             })}
             {!lista.length && <p className="px-1 text-sm text-slate-500">Sin resultados.</p>}
           </div>
+          <div className="mt-3 border-t border-slate-100 pt-3"><BotonFichas ids={CASOS_RESUELTOS.map((c) => c.pat)} label={`Imprimir las ${CASOS_RESUELTOS.length} fichas`} className="w-full justify-center" />
+            <p className="mt-1 text-xs text-slate-500">Una página A4 por patología, para la carpeta de la sala. En la ventana de impresión también puedes guardarlas en PDF.</p></div>
         </Card>
         <div id="caso-detalle" className="scroll-mt-4"><Detalle key={sel.id} c={sel} g={g} setG={setG} /></div>
       </div>

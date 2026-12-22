@@ -12,6 +12,7 @@ import { Tarjeta, ficha } from '../components/TarjetaEjercicio';
 import ClaseSemanaVista from '../components/ClaseSemana';
 import { PROGRAMAS } from '../engine/claseSemana';
 import { DireccionesPat } from '../components/Sahrmann';
+import { BotonFichas } from '../components/FichaSala';
 import type { Global } from '../App';
 
 const REGIONES = ['Columna', 'Hombro', 'Cadera', 'Rodilla', 'Tobillo y pie', 'Poblaciones especiales'];
@@ -126,6 +127,7 @@ export default function Generador({ g, setG }: { g: Global; setG: (p: Partial<Gl
             </div>
           )}
           <DireccionesPat patIds={g.pats} />
+          {pats.length > 0 && <BotonFichas ids={pats.map((p) => p.id)} label={pats.length === 1 ? 'Imprimir su ficha de sala' : `Imprimir sus ${pats.length} fichas de sala`} />}
           {(g.extraPrior.length > 0 || g.extraEvitar.length > 0) && (
             <div className="flex flex-wrap items-start justify-between gap-3 rounded-2xl border border-cobalt-100 bg-cobalt-50 p-4 text-sm">
               <div><b>Valoración aplicada{g.valoracionNombre ? `: ${g.valoracionNombre}` : ''}.</b>

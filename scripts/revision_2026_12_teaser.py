@@ -4,6 +4,9 @@ Andoni pidió terminarlo el 22/12/2026). Re-ejecutable.
 1. El Teaser de suelo ya llevaba presion_intraabdominal_alta; el Teaser prep, el del Cadillac, el del Spine
    Corrector y el Boomerang son el mismo gesto (tronco flexionado y las dos piernas largas en el aire) y no la
    llevaban. Los que alternan una pierna (Single Leg Stretch, tijeras) se quedan como estaban.
+   Tampoco llevaban cabeza_elevada los seis que suben el tronco a la V con la cabeza en el aire (sí la llevaban el
+   Teaser III, el de una pierna y el preparatorio del Reformer): en hernia cervical y latigazo el motor los dejaba
+   pasar e incluso los proponía como alternativa.
 2. Suelo pélvico: lo excluido por presión no pasa a otra flexión cargada, a una inversión ni a rodar, sino a trabajo
    en neutro o en apoyo parcial del mismo aparato siempre que lo hay. Incluye los tres Pike, que se quedaban sin
    alternativa. Sustituye a las del Reformer de scripts/revision_2026_12_presion.py (Hundred preparatorio con la
@@ -28,6 +31,9 @@ T = 'presion_intraabdominal_alta'
 TEASER = ('mat_teaser_prep', 'cad_teaser', 'sc_teaser', 'mat_boomerang')
 for i in TEASER:
     if T not in E[i]['tags']: E[i]['tags'].append(T)
+CABEZA = ('mat_teaser_prep', 'mat_teaser', 'mat_teaser2', 'cad_teaser', 'sc_teaser', 'ref_teaser_straps')
+for i in CABEZA:
+    if 'cabeza_elevada' not in E[i]['tags']: E[i]['tags'].append('cabeza_elevada')
 
 # 2 · Suelo pélvico
 SP = P['suelo_pelvico'].setdefault('sustituciones', {})
@@ -59,5 +65,5 @@ for e in d['ejercicios']:
         cambios.append(f"  {e['id']}: {antes} -> {e['sustitutos']}")
 
 json.dump(d, open(RUTA, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
-print('Teaser:', len(TEASER), 'con presión alta · suelo pélvico:', len(SP), 'sustituciones · sustitutos recalculados:', len(cambios))
+print('Teaser:', len(TEASER), 'con presión alta y', len(CABEZA), 'con cabeza elevada · suelo pélvico:', len(SP), 'sustituciones · sustitutos recalculados:', len(cambios))
 print('\n'.join(cambios))

@@ -15,9 +15,11 @@ for (const e of EX) for (const s of e.sustitutos || []) {
 }
 console.log('sustitutos que cambian la dirección de la columna:', mal);
 
-// Toda la familia Teaser (las dos piernas largas en el aire con el tronco flexionado) lleva la presión alta
+// Toda la familia Teaser (las dos piernas largas en el aire con el tronco flexionado) lleva la presión alta, y todo
+// Teaser sube con la cabeza en el aire: en hernia cervical y latigazo tiene que quedar excluido
 for (const id of ['mat_teaser', 'mat_teaser2', 'mat_teaser3', 'mat_teaser_prep', 'cad_teaser', 'sc_teaser', 'ref_teaser_straps', 'mat_boomerang'])
   if (!exById(id).tags.includes('presion_intraabdominal_alta')) { console.log('MAL Teaser sin presión alta', id); mal++; }
+for (const e of EX) if (/teaser/i.test(e.id + e.nombre) && !e.tags.includes('cabeza_elevada')) { console.log('MAL Teaser sin cabeza elevada', e.id); mal++; }
 
 const sp = PATS.find((p) => p.id === 'suelo_pelvico');
 let cambiados = 0;
