@@ -63,7 +63,8 @@ export type Lado = 'pc' | 'pl' | 'bc' | 'bl';
 export type Junta = 'pelvis' | 'hombros' | 'cabeza' | `${'rodilla' | 'tobillo' | 'punta'}:${'pc' | 'pl'}` | `${'codo' | 'muneca'}:${'bc' | 'bl'}`;
 /** Punto del aparato por nombre, coordenada [x, y] o [x, y, z], o una junta del propio cuerpo con desplazamiento */
 export type Punto = string | [number, number] | [number, number, number] | { j: Junta; d?: V3 } | { n: string; d?: V3 };
-/** Hacia dónde apunta la rodilla o el codo: f delante, b detrás, u hacia la cabeza, d hacia los pies, fuera, dentro, o un vector */
+/** Hacia dónde apunta la rodilla o el codo: f delante, b detrás (los dos siguen al miembro: con la cadera a más de 90° la rodilla
+ *  apunta hacia la cabeza y nunca se dobla al revés), u hacia la cabeza, d hacia los pies, fuera, dentro, o un vector */
 export type Polo = V3 | 'f' | 'b' | 'u' | 'd' | 'fuera' | 'dentro';
 /** Miembro por apoyo: tobillo o muñeca en o; p, ángulo del pie visto de lado; pie, flexión plantar respecto a la espinilla; punta: o es la punta del pie */
 export interface Apoyo { o: Punto; polo?: Polo; p?: number; pie?: number; punta?: boolean }
@@ -87,7 +88,7 @@ export interface Pose {
 }
 export type Aparato = 'mat' | 'reformer' | 'cadillac' | 'silla' | 'barril';
 /** pared (x), balón (c, r), banda (a → b), cojín y poste (caja), rulo (cilindro fijo de a a b con radio r), pesa (mancuerna o tobillera en a, radio r),
- *  aro (anillo de diámetro a–b en el plano que contiene n, por defecto la vertical) y barra (barra rígida de a a b, p. ej. la de enrollar) */
+ *  aro (anillo de diámetro a–b en el plano que contiene n, por defecto la vertical) y barra (barra rígida de a a b, p. ej. la de enrollar; r: cuánto sobresale por cada lado) */
 export interface Extra { tipo: 'pared' | 'balon' | 'banda' | 'cojin' | 'poste' | 'rulo' | 'pesa' | 'aro' | 'barra'; x?: number; c?: V3; r?: number; a?: Punto; b?: Punto; n?: V3; caja?: [V3, V3] }
 export interface Esquema {
   aparato: Aparato;
@@ -241,12 +242,25 @@ function ik(A: V3, T: V3, l1: number, l2: number, polo: V3): [V3, V3] {
 interface Ctx { pts: Record<string, V3>; lado: 1 | -1 }
 const esArr = (m: Pierna | Brazo): m is number[] => Array.isArray(m);
 const miembro = (p: Pose, k: Lado): Pierna | Brazo => p[k] ?? (k[0] === 'p' ? p.pc : p.bc);
-function poloV(pl: Polo | undefined, m: Marco, s: V3, def: Polo): V3 {
+/** «Delante» de un miembro que va hacia n: adonde apunta la rodilla doblada, girando con él alrededor del eje lateral del cuerpo */
+function delante(n: V3, m: Marco): V3 {
+  const a = cross(n, m.l);
+  return unit(largo(a) < 0.05 ? sub(m.f, mul(n, dot(m.f, n))) : a);
+}
+/** Lleva v del miembro que iba hacia a al que va hacia b con el giro más corto (el doblez acompaña al miembro) */
+function llevar(v: V3, a: V3, b: V3): V3 {
+  const e = cross(a, b), s = largo(e);
+  return s < 1e-6 ? v : rot(v, mul(e, 1 / s), Math.atan2(s, dot(a, b)) / R);
+}
+/** n: dirección del miembro (de la raíz al apoyo). «Delante» y «detrás» giran con él */
+function poloV(pl: Polo | undefined, m: Marco, s: V3, def: Polo, n: V3): V3 {
   const x = pl ?? def;
   if (Array.isArray(x)) return x;
-  return { f: m.f, b: mul(m.f, -1), u: m.u, d: mul(m.u, -1), fuera: s, dentro: mul(s, -1) }[x];
+  if (x === 'f') return delante(n, m);
+  if (x === 'b') return mul(delante(n, m), -1);
+  return { u: m.u, d: mul(m.u, -1), fuera: s, dentro: mul(s, -1) }[x];
 }
-interface Mezcla { F: Marco; col: Curva; cab: Pose['cab']; h?: number; pecho: number; fk: Partial<Record<Lado, number[]>>; ik: Partial<Record<Lado, { o: V3; polo: V3; pie?: V3 }>>; pos: V3; junta: Junta }
+interface Mezcla { F: Marco; col: Curva; cab: Pose['cab']; h?: number; pecho: number; fk: Partial<Record<Lado, number[]>>; ik: Partial<Record<Lado, { o: V3; polo: (n: V3) => V3; pie?: V3 }>>; pie: Partial<Record<Lado, V3>>; pos: V3; junta: Junta }
 
 /** Cuerpo completo de una pose (o de la mezcla de dos), en coordenadas del mundo */
 function construir(p: Pose, ctx: Ctx, mez?: Mezcla): Cuerpo {
@@ -291,7 +305,7 @@ function construir(p: Pose, ctx: Ctx, mez?: Mezcla): Cuerpo {
   // Primero los miembros por ángulos (otros pueden apoyarse en ellos), después los de apoyo
   for (const k of ['pc', 'pl'] as const) {
     const fk = fkP[k]; if (!fk) continue;
-    const pd = mez?.ik[k]?.pie ?? pieFK(angDe(k)!, fk.d2, fk.f2);
+    const pd = mez?.pie[k] ?? pieFK(angDe(k)!, fk.d2, fk.f2);
     c.rodilla[k] = mv(fk.rod); c.tobillo[k] = mv(fk.tob); c.pieDir[k] = pd; c.punta[k] = sum(c.tobillo[k], pd, L.pie);
   }
   for (const k of ['bc', 'bl'] as const) { const fk = fkB[k]; if (fk) { c.codo[k] = mv(fk.codo); c.muneca[k] = mv(fk.mun); } }
@@ -301,12 +315,12 @@ function construir(p: Pose, ctx: Ctx, mez?: Mezcla): Cuerpo {
     if (fkP[k]) continue;
     const raiz = c.cadera[k], ap = mez ? undefined : (miembro(p, k) as Apoyo);
     let obj: V3, polo: V3, pd: V3 | undefined;
-    if (mez) ({ o: obj, polo, pie: pd } = mez.ik[k]!);
+    if (mez) { const x = mez.ik[k]!; obj = x.o; pd = x.pie; polo = x.polo(unit(sub(obj, raiz))); }
     else {
-      polo = poloV(ap!.polo, F, k === 'pc' ? sP : mul(sP, -1), 'f');
       pd = ap!.p !== undefined ? dir2(ap!.p) : undefined;
       obj = resolver(ap!.o, ctx, c, raiz[2]);
       if (ap!.punta && pd) obj = sum(obj, pd, -L.pie);
+      polo = poloV(ap!.polo, F, k === 'pc' ? sP : mul(sP, -1), 'f', unit(sub(obj, raiz)));
     }
     const [rod, tob] = ik(raiz, obj, L.muslo, L.pierna, polo);
     if (!pd) { const d2 = unit(sub(tob, rod)), f2 = unit(sub(polo, mul(d2, dot(polo, d2)))); pd = pieRel(d2, f2, ap?.pie ?? 0); }
@@ -316,8 +330,8 @@ function construir(p: Pose, ctx: Ctx, mez?: Mezcla): Cuerpo {
     if (fkB[k]) continue;
     const raiz = c.hombro[k];
     let obj: V3, polo: V3;
-    if (mez) ({ o: obj, polo } = mez.ik[k]!);
-    else { const ap = miembro(p, k) as Apoyo; polo = poloV(ap.polo, m, k === 'bc' ? sT : mul(sT, -1), 'b'); obj = resolver(ap.o, ctx, c, raiz[2]); }
+    if (mez) { const x = mez.ik[k]!; obj = x.o; polo = x.polo(unit(sub(obj, raiz))); }
+    else { const ap = miembro(p, k) as Apoyo; obj = resolver(ap.o, ctx, c, raiz[2]); polo = poloV(ap.polo, m, k === 'bc' ? sT : mul(sT, -1), 'b', unit(sub(obj, raiz))); }
     const [codo, mun] = ik(raiz, obj, L.brazo, L.antebrazo, polo);
     c.codo[k] = codo; c.muneca[k] = mun;
   }
@@ -376,33 +390,39 @@ function entre(p0: Pose, p1: Pose, k: number, ctx: Ctx): Cuerpo {
   const h0 = p0.cab || {}, h1 = p1.cab || {}, cab = { f: mezcla(h0.f || 0, h1.f || 0, k), l: mezcla(h0.l || 0, h1.l || 0, k), r: mezcla(h0.r || 0, h1.r || 0, k), n: mezcla(h0.n || 0, h1.n || 0, k) };
   const angH = (B: Cuerpo) => Math.atan2(B.H[1] - B.col[3][1], B.H[0] - B.col[3][0]) / R;
   const h = p0.h === undefined && p1.h === undefined ? undefined : (() => { const a = p0.h ?? angH(B0); return mezcla(a, cerca(p1.h ?? angH(B1), a), k); })();
-  const fk: Mezcla['fk'] = {}, ikm: Mezcla['ik'] = {};
+  const fk: Mezcla['fk'] = {}, ikm: Mezcla['ik'] = {}, pies: Mezcla['pie'] = {};
   for (const s of ['pc', 'pl', 'bc', 'bl'] as Lado[]) {
     const m0 = miembro(p0, s), m1 = miembro(p1, s), pierna = s[0] === 'p';
     if (esArr(m0) && esArr(m1)) {
       const r: number[] = [];
       for (let i = 0; i < 5; i++) { const a = m0[i] ?? 0; r.push(mezcla(a, cerca(m1[i] ?? 0, a), k)); }
-      if (m0[5] !== undefined || m1[5] !== undefined) { const a = m0[5] ?? m1[5]!; r[5] = mezcla(a, cerca(m1[5] ?? a, a), k); }
+      if (m0[5] !== undefined && m1[5] !== undefined) r[5] = mezcla(m0[5], cerca(m1[5], m0[5]), k);
+      else if (m0[5] !== undefined || m1[5] !== undefined) pies[s] = unit(mezcla3(B0.pieDir[s as 'pc'], B1.pieDir[s as 'pc'], k));   // solo una fija el pie: se mezclan las direcciones
       fk[s] = r; continue;
     }
     const fin = (B: Cuerpo) => (pierna ? B.tobillo[s as 'pc'] : B.muneca[s as 'bc']), medio = (B: Cuerpo) => (pierna ? B.rodilla[s as 'pc'] : B.codo[s as 'bc']), raiz = (B: Cuerpo) => (pierna ? B.cadera[s as 'pc'] : B.hombro[s as 'bc']);
-    const poloDe = (B: Cuerpo, m: Pierna | Brazo, M: Marco) => {
-      const def = poloV(esArr(m) ? undefined : m.polo, M, mul(M.l, ctx.lado * (s === 'pc' || s === 'bc' ? 1 : -1)), pierna ? 'f' : 'b');
-      if (!esArr(m)) return def;
+    // Hacia dónde está doblado en cada pose. En medio, cada doblez acompaña al miembro con el giro más corto y se mezclan:
+    // así el codo y la rodilla no dan saltos. Si en una pose está casi recto no cuenta: manda la otra.
+    const doblez = (B: Cuerpo) => {
       const a = raiz(B), n = unit(sub(fin(B), a)), v = sub(medio(B), a), q = sub(v, mul(n, dot(v, n)));
-      return largo(q) < 0.5 ? def : unit(q);
+      return { n, q: largo(q) < 0.5 ? undefined : unit(q) };
+    };
+    const d0 = doblez(B0), d1 = doblez(B1), polo = (n: V3): V3 => {
+      const q0 = d0.q && llevar(d0.q, d0.n, n), q1 = d1.q && llevar(d1.q, d1.n, n);
+      const q = q0 && q1 ? mezcla3(q0, q1, k) : q0 || q1 || mul(delante(n, M1), pierna ? 1 : -1);
+      return largo(q) < 0.05 ? q1! : q;
     };
     let o: V3;
     if (!esArr(m0) && !esArr(m1)) {
       const r0 = resolver(m0.o, ctx, B0, raiz(B0)[2]), r1 = resolver(m1.o, ctx, B1, raiz(B1)[2]);
       o = mezcla3(m0.punta && m0.p !== undefined ? sum(r0, dir2(m0.p), -L.pie) : r0, m1.punta && m1.p !== undefined ? sum(r1, dir2(m1.p), -L.pie) : r1, k);
     } else o = mezcla3(fin(B0), fin(B1), k);
-    ikm[s] = { o, polo: unit(mezcla3(poloDe(B0, m0, M0), poloDe(B1, m1, M1), k)), pie: pierna ? unit(mezcla3(B0.pieDir[s as 'pc'], B1.pieDir[s as 'pc'], k)) : undefined };
+    ikm[s] = { o, polo, pie: pierna ? unit(mezcla3(B0.pieDir[s as 'pc'], B1.pieDir[s as 'pc'], k)) : undefined };
   }
   // Posición: la misma junta de ancla en las dos poses si se puede; si no, la pelvis
   const j1 = p1.ancla[0], fija = (j: Junta) => !j.includes(':') || !!fk[j.split(':')[1] as Lado];
   const junta: Junta = j1 === p0.ancla[0] && fija(j1) ? j1 : 'pelvis';
-  return construir(p1, ctx, { F, col, cab, h, pecho: mezcla(p0.pecho || 0, p1.pecho || 0, k), fk, ik: ikm, pos: mezcla3(juntaDe(B0, junta), juntaDe(B1, junta), k), junta });
+  return construir(p1, ctx, { F, col, cab, h, pecho: mezcla(p0.pecho || 0, p1.pecho || 0, k), fk, ik: ikm, pie: pies, pos: mezcla3(juntaDe(B0, junta), juntaDe(B1, junta), k), junta });
 }
 
 // ---------- Dibujo ----------
@@ -489,7 +509,8 @@ function escena(e: Esquema, tms: number, cam: Cam) {
   }
   for (const x of e.extras || []) {
     if ((x.tipo === 'banda' || x.tipo === 'barra') && x.a && x.b) {
-      const a = resolver(x.a, ctx, c), b = resolver(x.b, ctx, c);
+      let a = resolver(x.a, ctx, c), b = resolver(x.b, ctx, c);
+      if (x.tipo === 'barra' && x.r) { const n = unit(sub(b, a)); a = sum(a, n, -x.r); b = sum(b, n, x.r); }
       trazos.push({ z: Math.max(pz(a), pz(b)) + 1, svg: x.tipo === 'banda' ? linea(pr(a), pr(b), '#f59e0b', 2.6) : linea(pr(a), pr(b), '#64748b', 4.5) });
     } else if (x.tipo === 'pesa' && x.a) {
       const a = resolver(x.a, ctx, c);
@@ -533,3 +554,18 @@ export function esquemaSvg(e: Esquema, tms: number, ancho = 320): string {
 }
 /** Para los tests: cuerpo en el instante t */
 export const cuerpoEn = (e: Esquema, tms: number) => estado(e, tms).cuerpo;
+/** Para los tests: cuánto le falta a cada mano o pie para llegar a su apoyo, pose a pose (cm) */
+export function faltaApoyo(e: Esquema): { pose: number; lado: Lado; cm: number }[] {
+  const D = datos(e), r: { pose: number; lado: Lado; cm: number }[] = [];
+  e.poses.forEach((p, i) => {
+    const ctx: Ctx = { pts: D.geo.puntos(D.aps[i]), lado: D.lado }, c = construir(p, ctx);
+    for (const k of ['pc', 'pl', 'bc', 'bl'] as Lado[]) {
+      const m = miembro(p, k), pierna = k[0] === 'p';
+      if (esArr(m)) continue;
+      let o = resolver(m.o, ctx, c, (pierna ? c.cadera[k as 'pc'] : c.hombro[k as 'bc'])[2]);
+      if (m.punta && m.p !== undefined) o = sum(o, dir2(m.p), -L.pie);
+      r.push({ pose: i, lado: k, cm: largo(sub(o, pierna ? c.tobillo[k as 'pc'] : c.muneca[k as 'bc'])) });
+    }
+  });
+  return r;
+}

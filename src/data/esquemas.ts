@@ -128,7 +128,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
     { t: 38, fr: 'cw', ancla: ['pelvis', [165, 90]], pc: { o: [214, 47], p: 0 }, pl: { o: { n: 'carro', d: [-16, 6, 0] }, p: 95 }, bc: { o: 'barra' }, ap: { carro: 0.55 }, d: 1500, q: 600 },
   ] },
   ref_mermaid: (() => {
-    const p = (carro: number, e: P = {}): Pose => ({ t: 90, fr: 'z', ancla: ['pelvis', { n: 'carro', d: [0, 9, 0] }], pc: CRUZADAS, bc: { o: 'barra', polo: 'd' }, bl: [0, 165, 0, 10], ap: { carro }, d: 1000, q: 300, ...e });
+    const p = (carro: number, e: P = {}): Pose => ({ t: 90, fr: 'z', ancla: ['pelvis', { n: 'carro', d: [32, 9, 0] }], pc: CRUZADAS, bc: { o: 'barra', polo: 'd' }, bl: [0, 165, 0, 10], ap: { carro }, d: 1000, q: 300, ...e });
     return { aparato: 'reformer', poses: [p(0.05), p(0.6, { col: { l: [8, 14, 16] }, bl: [0, 178, 0, 5], d: 1600, q: 600 })] };
   })(),
   fund_costal_oposicion: { aparato: 'mat', poses: [
@@ -142,8 +142,8 @@ export const ESQUEMAS: Record<string, Esquema> = {
     return { aparato: 'mat', opc: ['sinMat'], extras: [{ tipo: 'balon', c: [150, 32, 0], r: 32 }], poses: [p(), p({ pc: { o: [175, 17, 44], polo: 'f' }, d: 1000, q: 1200 })] };
   })(),
   mat_hip_flexor_kneeling: { aparato: 'mat', extras: [{ tipo: 'cojin', caja: [[114, 3, -14], [142, 8, 14]] }], poses: [
-    { t: 90, fr: 'cw', ancla: ['rodilla:pl', [128, 13]], pl: [0, 0, 0, 90, 90], pc: { o: [186, 6], p: 0 }, bc: { o: { j: 'rodilla:pc', d: [-6, 4, 0] } }, d: 900, q: 500 },
-    { t: 90, fr: 'cw', ancla: ['rodilla:pl', [128, 13]], pl: [-18, 0, 0, 72, 90], pc: { o: [186, 6], p: 0 }, bc: { o: { j: 'rodilla:pc', d: [-6, 4, 0] } }, d: 1400, q: 1000 },
+    { t: 90, fr: 'cw', ancla: ['rodilla:pl', [128, 13]], pl: [0, 0, 0, 90, 90], pc: { o: [186, 6], p: 0 }, bc: { o: { j: 'rodilla:pc', d: [-16, 9, 2] } }, bl: { o: { j: 'rodilla:pc', d: [-20, 9, -10] } }, d: 900, q: 500 },
+    { t: 90, fr: 'cw', ancla: ['rodilla:pl', [128, 13]], pl: [-18, 0, 0, 72, 90], pc: { o: [186, 6], p: 0 }, bc: { o: { j: 'rodilla:pc', d: [-16, 9, 2] } }, bl: { o: { j: 'rodilla:pc', d: [-20, 9, -10] } }, d: 1400, q: 1000 },
   ] },
   ref_jump_chest_lift: (() => {
     const tabla: Apoyo = { o: { n: 'tabla', d: [-4, 0, 0] }, p: 90 };
@@ -233,8 +233,8 @@ export const ESQUEMAS: Record<string, Esquema> = {
     return { aparato: 'reformer', opc: ['caja'], poses: [p(0.08, [140, 10, 0, 0]), p(0.45, [-8, 12, 0, 0], { d: 1300 }), p(0.5, [-12, 12, 0, 0], { col: { f: [0, -6, -10] }, cab: { f: -4 }, q: 600 })] };
   })(),
   ref_side_plank: { aparato: 'reformer', opc: ['plataforma'], poses: [
-    { t: 24, fr: 'z', ancla: ['rodilla:pl', { n: 'carro', d: [10, 5, 0] }], pc: [0, 8, 0, 90, 0], pl: [0, 0, 0, 90, 0], bl: { o: [222, 47], polo: 'b' }, bc: [0, 20, 0, 0], d: 1000, q: 600 },
-    { t: 28, fr: 'z', ancla: ['tobillo:pl', { n: 'carro', d: [-20, 4, 0] }], pc: [0, 6, 0, 0, 20], pl: [0, 0, 0, 0, 20], bl: { o: [222, 47], polo: 'b' }, bc: [0, 90, 0, 0], d: 1300, q: 1500 },
+    { t: 24, fr: 'z', ancla: ['rodilla:pl', { n: 'carro', d: [10, 5, 0] }], pc: [0, 8, 0, 90, 0], pl: [0, 0, 0, 90, 0], bl: { o: [236, 47], polo: 'b' }, bc: [0, 20, 0, 0], d: 1000, q: 600 },
+    { t: 26, fr: 'z', ancla: ['tobillo:pl', { n: 'carro', d: [-20, 4, 0] }], pc: [0, 6, 0, 0, 20], pl: [0, 0, 0, 0, 20], bl: { o: [236, 47], polo: 'b' }, bc: [0, 90, 0, 0], d: 1300, q: 1500 },
   ] },
   chair_scapular_push: (() => {
     const p = (pedal: number, e: P = {}): Pose => ({ t: 148, fr: 'ccw', ancla: ['rodilla:pc', [276, 8]], pc: [58, 0, 0, 90, 90], bc: { o: 'pedal' }, ap: { pedal }, d: 1000, q: 300, ...e });
@@ -280,7 +280,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
   })(),
   cad_swan: (() => {
     const p = (f: number[], cab: number, barra: number, e: P = {}): Pose => ({ t: 0, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [84, YC]], pc: [0, 0, 0, 0, 85], bc: { o: { n: 'barra', d: [-3, 0, 0] }, polo: 'b' }, ap: { barra }, d: 1000, q: 300, ...e });
-    return { aparato: 'cadillac', opc: ['barraArriba'], poses: [p([0, 2, 4], -6, 178), p([-6, -16, -22], -14, 150, { d: 1500, q: 600 })] };
+    return { aparato: 'cadillac', opc: ['barraArriba'], poses: [p([0, 2, 4], -6, 178), p([-6, -16, -22], -14, 163, { d: 1500, q: 600 })] };
   })(),
 
   // ======================= Hoja para casa =======================
@@ -310,7 +310,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
   ] },
   fund_gato: { aparato: 'mat', poses: [
     cuad(165, { q: 300 }),
-    cuad(165, { t: 150, col: { f: [0, 22, 22] }, cab: { f: 25 }, pc: [60, 0, 0, 90, 90], d: 1300, q: 400 }),
+    cuad(165, { t: 144, col: { f: [0, 22, 22] }, cab: { f: 25 }, pc: [54, 0, 0, 90, 90], d: 1300, q: 400 }),
     cuad(165, { d: 1000 }),
     cuad(165, { t: 180, col: { f: [0, -14, -10] }, cab: { f: -15 }, pc: [90, 0, 0, 90, 90], d: 1300, q: 400 }),
   ] },
@@ -341,7 +341,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
   ] },
   fund_superman: { aparato: 'mat', poses: [
     cuad(165, { q: 300 }),
-    cuad(165, { pl: { o: [252, 9], p: -10 }, d: 1000, q: 300 }),
+    cuad(165, { pl: { o: [237, 9], p: -10 }, d: 1000, q: 300 }),
     cuad(165, { pl: [-13, 0, 0, 0, 80], bc: [180, 0, 0, 0], bl: { o: [119, M + 2.8] }, d: 1200, q: 900 }),
   ] },
   fund_talones: { aparato: 'mat', extras: [{ tipo: 'pared', x: 200 }], poses: [
@@ -469,12 +469,12 @@ export const ESQUEMAS: Record<string, Esquema> = {
     // Gira hacia la derecha y la mano izquierda (lejana) busca el pie derecho; la derecha se alarga atrás
     return { aparato: 'mat', cam: { yaw: 50, pitch: 30 }, poses: [
       p(90, [0, 0, 0], 0, cruz, cruz, 900, 300), p(90, [0, 0, 0], -40, cruz, cruz, 1000, 200),
-      p(62, [10, 22, 26], -45, [-30, 90, 0, 0], { o: { j: 'punta:pc', d: [2, 3, 0] }, polo: 'fuera' }, 1200, 600), p(90, [0, 0, 0], -40, cruz, cruz, 1000, 200),
+      p(62, [10, 22, 26], -45, [-30, 90, 0, 0], { o: { j: 'punta:pc', d: [-8, -2, -12] }, polo: 'fuera' }, 1200, 600), p(90, [0, 0, 0], -40, cruz, cruz, 1000, 200),
     ] };
   })(),
   mat_scapular_push_up: { aparato: 'mat', poses: [
-    cuad(165, { col: { f: [0, -5, -6] }, q: 300 }),
-    cuad(165, { col: { f: [0, 5, 9] }, d: 1000, q: 400 }),
+    cuad(165, { t: 171, pc: [81, 0, 0, 90, 90], col: { f: [0, -5, -6] }, q: 300 }),
+    cuad(165, { t: 160, pc: [70, 0, 0, 90, 90], col: { f: [0, 5, 9] }, d: 1000, q: 400 }),
   ] },
   mat_seal: (() => {
     const p = (t: number, x: number, y: number, rot: number, d: number, q = 0): Pose => ({ t, fr: 'cw', col: { f: [15, 20, 20] }, cab: { f: 25 }, ancla: ['pelvis', [x, y]], pc: [140, 32, rot, 150, 20], bc: { o: { j: 'tobillo:pc', d: [0, 3, -5] }, polo: 'fuera' }, bl: { o: { j: 'tobillo:pl', d: [0, 3, 5] }, polo: 'fuera' }, d, q });
@@ -530,9 +530,9 @@ export const ESQUEMAS: Record<string, Esquema> = {
   ] },
   mat_swan_neck_roll: (() => {
     const manos: P = { bc: { o: { j: 'hombros', d: [4, -7, 18] }, polo: 'b' }, bl: { o: { j: 'hombros', d: [4, -7, -18] }, polo: 'b' } };
-    const arriba = (r: number, d: number, q: number): Pose => pro(150, { ...manos, col: { f: [0, -12, -16] }, cab: { f: -10, r }, bc: { o: [104, M + 2.8, 18], polo: 'b' }, bl: { o: [104, M + 2.8, -18], polo: 'b' }, d, q });
+    const arriba = (r: number, d: number, q: number): Pose => pro(150, { ...manos, col: { f: [0, -12, -16] }, cab: { f: -10, r }, bc: { o: [104, M + 2.8, 18], polo: [0.8, 0.3, 1] }, bl: { o: [104, M + 2.8, -18], polo: [0.8, 0.3, -1] }, d, q });
     return { aparato: 'mat', poses: [
-      pro(150, { bc: { o: [104, M + 2.8, 18], polo: 'b' }, bl: { o: [104, M + 2.8, -18], polo: 'b' }, q: 300 }), arriba(0, 1300, 300), arriba(40, 700, 300), arriba(-40, 1000, 300), arriba(0, 700, 200),
+      pro(150, { bc: { o: [104, M + 2.8, 18], polo: [0.8, 0.3, 1] }, bl: { o: [104, M + 2.8, -18], polo: [0.8, 0.3, -1] }, q: 300 }), arriba(0, 1300, 300), arriba(40, 700, 300), arriba(-40, 1000, 300), arriba(0, 700, 200),
     ] };
   })(),
   mat_swan_prep: { aparato: 'mat', poses: [
@@ -548,7 +548,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
   })(),
   mat_thread_needle: (() => {
     const p = (r: number, bc: number[], e: P = {}): Pose => cuad(165, { col: { r: [r * 0.15, r * 0.35, r * 0.5] }, cab: { r: r * 0.6 }, bc, bl: { o: [119, M + 2.8] }, d: 1100, q: 300, ...e });
-    return { aparato: 'mat', cam: { yaw: -55, pitch: 20 }, poses: [p(0, [77, 0, 0, 0]), p(50, [80, 120, 0, 0]), p(-35, [80, -40, 0, 0], { d: 1400, q: 600 })] };
+    return { aparato: 'mat', cam: { yaw: -55, pitch: 20 }, poses: [p(0, [77, 0, 0, 0]), p(50, [80, 120, 0, 0]), p(4, [78, 0, 0, 42], { d: 900, q: 0 }), p(-30, [80, -40, 0, 0], { t: 176, pc: [86, 0, 0, 90, 90], d: 1400, q: 600 })] };
   })(),
   mat_wall_arm_circles: { aparato: 'mat', cam: { yaw: 35, pitch: 10 }, extras: [{ tipo: 'pared', x: 112 }], poses: [
     pie(127, { q: 300 }),
@@ -645,12 +645,12 @@ export const ESQUEMAS: Record<string, Esquema> = {
     return { aparato: 'reformer', poses: [p(151, 137.5, -33, 0), p(148, 132.5, -30, 0.4, { d: 1400, q: 400 })] };
   })(),
   ref_knee_stretch: (() => {
-    const p = (x: number, y: number, carro: number, e: P = {}): Pose => ({ t: 30, fr: 'cw', col: { f: [8, 12, 14] }, cab: { f: 48 }, ancla: ['pelvis', [x, y]], pc: { o: { n: 'carro', d: [-12, 6, 0] }, p: 165, polo: 'f' }, bc: { o: 'barra' }, ap: { carro }, d: 900, q: 200, ...e });
-    return { aparato: 'reformer', poses: [p(171, 97, 0, { q: 400 }), p(170, 94, 0.35), p(171, 97, 0), p(170, 94, 0.35), p(171, 97, 0, { q: 300 })] };
+    const p = (x: number, y: number, carro: number, e: P = {}): Pose => ({ t: 50, fr: 'cw', col: { f: [8, 12, 14] }, cab: { f: 40 }, ancla: ['pelvis', [x, y]], pc: { o: { n: 'carro', d: [-12, 6, 0] }, p: 165, polo: 'f' }, bc: { o: 'barra' }, ap: { carro }, d: 900, q: 200, ...e });
+    return { aparato: 'reformer', poses: [p(150, 92, 0, { q: 400 }), p(150, 96, 0.35, { t: 46 }), p(150, 92, 0), p(150, 96, 0.35, { t: 46 }), p(150, 92, 0, { q: 300 })] };
   })(),
   ref_down_stretch: (() => {
     const p = (t: number, carro: number, f: number[], cab: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', { n: 'carro', d: [32, 47, 0] }], pc: { o: { n: 'carro', d: [-12, 6, 0] }, p: 170, polo: 'f' }, bc: { o: 'barra' }, ap: { carro }, d: 1200, q: 300, ...e });
-    return { aparato: 'reformer', poses: [p(50, 0, [0, -4, -6], -4), p(18, 0.62, [-4, -8, -10], -10, { d: 1600, q: 600 })] };
+    return { aparato: 'reformer', poses: [p(39, 0, [0, -4, -6], -4), p(11, 0.62, [-4, -8, -10], -10, { d: 1600, q: 600 })] };
   })(),
   ref_chest_expansion: (() => {
     const p = (bc: number[], carro: number, e: P = {}): Pose => ({ t: 90, fr: 'ccw', ancla: ['pelvis', { n: 'carro', d: [-8, 47, 0] }], pc: [0, 0, 0, 90, 90], bc, correas: 'manos', ap: { carro }, d: 1000, q: 250, ...e });
@@ -803,7 +803,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
   })(),
   // ---------- Silla ----------
   chair_standing_pump: (() => {
-    const p = (pedal: number, e: P = {}): Pose => ({ t: 96, fr: 'ccw', ancla: ['pelvis', [300, 88]], pc: { o: 'pedal', p: 205, punta: true }, pl: { o: [302, M + 3], p: 180 }, bc: [12, 22, 0, 20], ap: { pedal }, d: 1100, q: 300, ...e });
+    const p = (pedal: number, e: P = {}): Pose => ({ t: 96, fr: 'ccw', ancla: ['pelvis', [298, 87]], pc: { o: 'pedal', p: 205, punta: true }, pl: { o: [302, M + 3], p: 180 }, bc: [12, 22, 0, 20], ap: { pedal }, d: 1100, q: 300, ...e });
     return { aparato: 'silla', opc: ['mat'], poses: [p(17, { q: 400 }), p(3, { d: 1200 })] };
   })(),
   chair_lateral_lunge: (() => {
@@ -811,7 +811,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
     return { aparato: 'silla', opc: ['mat'], cam: { yaw: 20, pitch: 8 }, poses: [p(296, 88, 17, { q: 400 }), p(300, 66, 3, { pc: { o: [305, M + 3], polo: 'f', pie: -38 }, d: 1400, q: 500 })] };
   })(),
   chair_mountain_climb: { aparato: 'silla', poses: [
-    { t: 124, fr: 'ccw', ancla: ['pelvis', [236, 92]], pc: { o: [192, 67], p: 180 }, pl: { o: 'pedal', p: 205, punta: true }, bc: { o: { j: 'rodilla:pc', d: [4, 6, 0] } }, ap: { pedal: 3 }, d: 1000, q: 400 },
+    { t: 124, fr: 'ccw', ancla: ['pelvis', [236, 92]], pc: { o: [192, 67], p: 180, polo: [-0.6, 1, 0] }, pl: { o: 'pedal', p: 205, punta: true }, bc: { o: { j: 'rodilla:pc', d: [2, 5, 3] } }, bl: { o: { j: 'rodilla:pc', d: [6, 7, -5] } }, ap: { pedal: 3 }, d: 1000, q: 400 },
     { t: 100, fr: 'ccw', ancla: ['pelvis', [200, 140]], pc: { o: [192, 67], p: 180 }, pl: { o: 'pedal', p: 235, punta: true }, bc: [150, 10, 0, 10], ap: { pedal: 30 }, d: 1700, q: 500 },
   ] },
   chair_triceps_press: (() => {
@@ -820,7 +820,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
   })(),
   chair_spine_twist: (() => {
     const p = (r: number, l: number, pedal: number, e: P = {}): Pose => ({ t: 90, fr: 'z', col: { r: [r * 0.15, r * 0.35, r * 0.5], l: [l * 0.3, l * 0.35, l * 0.35] }, cab: { r: r * 0.3 }, ancla: ['pelvis', [202, 73]], pc: [90, 6, 0, 85, 25], bc: { o: { n: 'pedal', d: [0, 6, 0] }, polo: 'b' }, bl: [0, 12, 0, 20], ap: { pedal }, d: 1200, q: 300, ...e });
-    return { aparato: 'silla', cam: { yaw: 25, pitch: 18 }, poses: [p(0, 12, 32, { q: 400 }), p(45, 22, 15, { d: 1400, q: 500 })] };
+    return { aparato: 'silla', cam: { yaw: 25, pitch: 18 }, poses: [p(0, 12, 32, { q: 400 }), p(45, 34, 25, { d: 1400, q: 500 })] };
   })(),
   // ---------- Corrector de columna y Ladder Barrel ----------
   sc_apertura: (() => {
@@ -828,7 +828,7 @@ export const ESQUEMAS: Record<string, Esquema> = {
     return { aparato: 'barril', cam: { yaw: 30, pitch: 20 }, poses: [p(0, { q: 500 }), p(80, { pecho: 3, d: 1700, q: 800 })] };
   })(),
   sc_swan: (() => {
-    const p = (t: number, f: number[], cab: number, e: P = {}): Pose => ({ t, fr: 'ccw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [152, 32]], pc: { o: [232, M + 3], p: 0 }, bc: { o: [86, M + 2.8], polo: 'b' }, d: 1300, q: 400, ...e });
+    const p = (t: number, f: number[], cab: number, e: P = {}): Pose => ({ t, fr: 'ccw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [152, 32]], pc: { o: [232, M + 3], p: 0 }, bc: { o: [86, M + 2.8], polo: 'fuera' }, d: 1300, q: 400, ...e });
     return { aparato: 'barril', poses: [p(189, [0, 0, 0], -10, { q: 400 }), p(184, [-6, -14, -18], -12, { d: 1500, q: 700 })] };
   })(),
   bar_swan_dive: (() => {
@@ -846,5 +846,251 @@ export const ESQUEMAS: Record<string, Esquema> = {
       sup(150, { bc: vientre(8), bl: vientre(-8), pecho: 3, d: 1600, q: 300 }),
       sup(150, { bc: vientre(7), bl: vientre(-7), pecho: 0, d: 1300, q: 2200 }),
     ] };
+  })(),
+  // ======================= Tanda 3 (22/12/2026): lo que sale en las fichas de sala y más Generador =======================
+  // ---------- Suelo y accesorios ----------
+  mat_teaser: (() => {
+    const p = (t: number, f: number[], cab: number, y: number, brazo: number, d: number, q = 0): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [150, y]], pc: [228 - t, 0, 0, 0, 70], bc: [brazo, 4, 0, 0], d, q });
+    return { aparato: 'mat', poses: [
+      p(180, [0, 0, 0], 10, YS, 168, 1000, 300), p(180, [0, 14, 20], 20, YS, 120, 800), p(150, [12, 18, 18], 18, M + 8, 118, 900), p(122, [4, 5, 3], 2, M + 10, 116, 1000, 1200),
+      p(150, [12, 18, 18], 18, M + 8, 118, 1000), p(180, [0, 14, 20], 20, YS, 120, 900),
+    ] };
+  })(),
+  mat_leg_pull_front: (() => {
+    const punta: Apoyo = { o: [228.6, 22.5], p: -100 }, sube = [-16, 0, 0, 0, 0, -12];
+    const p = (e: P = {}): Pose => ({ t: 162.5, fr: 'ccw', cab: { f: -6 }, ancla: ['pelvis', [148.6, 47.8]], pc: punta, bc: { o: [105, M + 2.8] }, d: 1000, q: 300, ...e });
+    return { aparato: 'mat', poses: [p({ t: 167, cab: { f: 0 }, ancla: ['pelvis', [151, 50]], pc: { o: [191, 22.5], p: -100 }, q: 400 }), p({ d: 1400, q: 1200 }), p({ pc: sube, pl: punta, q: 400 }), p({ q: 200 }), p({ pl: sube, q: 400 }), p({ q: 300 })] };
+  })(),
+  mat_push_up: (() => {
+    const plano: Apoyo = { o: [58, M + 3], p: 0 }, puntas: Apoyo = { o: [71, 22.5], p: -80 }, talones: Apoyo = { o: [63, 19], p: -50 }, cerca: Apoyo = { o: [95, M + 2.8], polo: 'b' };
+    const p = (t: number, x: number, y: number, e: P): Pose => ({ t, fr: 'cw', cab: { f: -4 }, ancla: ['pelvis', [x, y]], pc: puntas, bc: { o: [195, M + 2.8], polo: 'd' }, d: 1000, q: 200, ...e });
+    const abajo: P = { pc: plano, col: { f: [20, 28, 24] }, cab: { f: 14 }, bc: cerca, d: 1400, q: 200 }, camina: P = { pc: talones, cab: { f: 4 }, bc: { o: [147, M + 2.8], polo: 'd' }, d: 900, q: 0 };
+    return { aparato: 'mat', poses: [
+      p(90, 58, 90, { pc: plano, cab: { f: 0 }, bc: [0, 6, 0, 0], q: 300 }), p(8, 54, 88, abajo), p(-38, 105, 90, camina),
+      p(17.5, 151, 47.8, { d: 1000, q: 300 }), p(5, 154.6, 29.8, { d: 1100 }), p(17.5, 151, 47.8, { d: 900, q: 300 }), p(-38, 105, 90, { ...camina, d: 1000 }), p(8, 54, 88, abajo),
+    ] };
+  })(),
+  mat_side_bend: (() => {
+    const arco: P = { t: 148, col: { l: [-8, -14, -14] }, ancla: ['tobillo:pl', [226, M + 7]], pc: [0, -6, 0, 0, 40], pl: [0, 6, 0, 0, 30], bl: { o: [116, M + 2.8], polo: [0, 0, -1] }, bc: [0, 168, 0, 0], d: 1500, q: 700 };
+    const baja: P = { t: 152, col: { l: [8, 10, 10] }, ancla: ['tobillo:pl', [226, M + 7]], pc: [0, 17, 0, 0, 40], pl: [0, -17, 0, 0, 30], bl: { o: [116, M + 2.8], polo: [0, 0, -1] }, bc: [0, 60, 0, 0], d: 1300, q: 150 };
+    const base = sentadoLado({ bc: [0, 25, 0, 20], bl: { o: [116, M + 2.8], polo: [0, 0, -1] }, q: 300 });
+    return { aparato: 'mat', poses: [base, { ...base, ...arco }, { ...base, ...baja }, { ...base, ...arco }] };
+  })(),
+  acc_pica_bisagra: (() => {
+    // La pica toca cabeza, espalda alta y sacro: una mano detrás del cuello y la otra detrás de la cintura
+    const p = (t: number, x: number, y: number, cuello: V3, cintura: V3, e: P = {}): Pose => ({ t, fr: 'cw', ancla: ['pelvis', [x, y]], pc: { o: [150, M + 3], p: 0 }, bc: { o: { j: 'hombros', d: cuello }, polo: 'fuera' }, bl: { o: { j: 'pelvis', d: cintura }, polo: 'b' }, d: 1300, q: 400, ...e });
+    return { aparato: 'mat', extras: [{ tipo: 'barra', a: { j: 'muneca:bc' }, b: { j: 'muneca:bl' }, r: 25 }], poses: [
+      p(90, 149, 89.5, [-10.5, 6, 3], [-10.5, 14, -3]), p(42, 125, 84, [-2.6, 11.8, 3], [3.4, 17.2, -3], { d: 1600, q: 500 }),
+    ] };
+  })(),
+  acc_fitball_descanso: (() => {
+    const p = (pecho: number, e: P = {}): Pose => ({ t: 122, fr: 'ccw', col: { f: [12, 26, 26] }, cab: { f: 14 }, ancla: ['pelvis', [161, 58]], pc: { o: [237, M + 2.8], p: -62, punta: true }, bc: { o: [92, 30, 20], polo: 'fuera' }, bl: { o: [92, 30, -20], polo: 'fuera' }, pecho, d: 1800, q: 300, ...e });
+    return { aparato: 'mat', extras: [{ tipo: 'balon', c: [130, 35, 0], r: 32 }], poses: [p(0, { q: 500 }), p(4, { d: 1700 })] };
+  })(),
+  acc_rulo_sacro: (() => {
+    const p = (giro: number, e: P = {}): Pose => ({ t: 196, fr: 'cw', giro, col: { r: -giro }, h: 170, ancla: ['pelvis', [150, M + 21.5]], pc: [118, 0, 0, 135, 40], bc: { o: { j: 'rodilla:pc', d: [2, -7, 0] }, polo: 'fuera' }, bl: { o: { j: 'rodilla:pl', d: [2, -7, 0] }, polo: 'fuera' }, d: 1100, q: 200, ...e });
+    return { aparato: 'mat', cam: { yaw: 48, pitch: 16 }, extras: [{ tipo: 'rulo', a: [150, 10.5, -30], b: [150, 10.5, 30], r: 7.5 }], poses: [
+      p(0, { pc: { o: [206, M + 3], p: 0 }, bc: BRAZOS, bl: BRAZOS, q: 400 }), p(0, { d: 1400, q: 400 }), p(-14), p(0, { q: 0 }), p(14), p(0),
+    ] };
+  })(),
+  // ---------- Reformer ----------
+  ref_stomach_massage: (() => {
+    const p = (carro: number, e: P = {}): Pose => ({ t: 106, fr: 'cw', col: { f: [12, 16, 18] }, cab: { f: 12 }, ancla: ['pelvis', { n: 'carro', d: [28, 9, 0] }], pc: { o: { n: 'barra', d: [-2, 3, 0] }, p: 60, punta: true }, bc: { o: { n: 'carro', d: [40, 2, 0] }, polo: 'b' }, ap: { carro }, d: 1100, q: 200, ...e });
+    return { aparato: 'reformer', cam: { yaw: 12, pitch: 6 }, poses: [p(0, { q: 400 }), p(0.6, { d: 1200, q: 300 })] };
+  })(),
+  ref_dead_bug_straps: (() => {
+    const larga = [28, 0, 0, 4, 50], arriba = [160, 4, 0, 0], frente90 = [90, 4, 0, 0];
+    const p = (e: P): Pose => ({ t: 180, fr: 'cw', h: 162, ancla: ['hombros', 'hombro'], pc: MESA, pl: MESA, bc: frente90, bl: frente90, correas: 'manos', ap: { carro: 0.16 }, d: 1100, q: 300, ...e });
+    return { aparato: 'reformer', poses: [p({ q: 400 }), p({ pc: larga, bl: arriba, d: 1300 }), p({}), p({ pl: larga, bc: arriba, d: 1300 })] };
+  })(),
+  ref_short_box_flat: (() => {
+    const p = (t: number, e: P = {}): Pose => ({ t, fr: 'cw', ancla: ['pelvis', { n: 'cajaCorta', d: [0, 9, 0] }], pc: { o: [213, 46], p: 20 }, bc: [82, 6, 0, 0], d: 1300, q: 300, ...e });
+    return { aparato: 'reformer', opc: ['cajaCorta', 'correa'], cam: { yaw: 14, pitch: 6 }, poses: [p(89, { q: 400 }), p(122, { d: 1600, q: 600 })] };
+  })(),
+  ref_pelvic_curl: (() => {
+    const pu = (t: number, e: P = {}): Pose => ({ t, fr: 'cw', h: 162, ancla: ['hombros', 'hombro'], pc: { o: 'talonBarra', p: 80 }, bc: [-3, 6, 0, 0], ap: { carro: 0 }, d: 900, ...e });
+    return { aparato: 'reformer', poses: [pu(180, { q: 300 }), pu(187, { d: 700, q: 200 }), pu(220, { col: { f: [0, 16, 14] }, d: 1200 }), pu(214, { d: 700, q: 900 }), pu(220, { col: { f: [0, 16, 14] } })] };
+  })(),
+  ref_standing_row: (() => {
+    const p = (bc: number[], carro: number, e: P = {}): Pose => ({ t: 90, fr: 'cw', ancla: ['tobillo:pc', [-62, 3]], pc: [0, 0, 0, 0, 0, 0], bc, correas: 'manos', ap: { carro }, d: 1100, q: 250, ...e });
+    return { aparato: 'reformer', cam: { yaw: 14, pitch: 8 }, poses: [p([62, 10, 0, 4], 0.04, { q: 400 }), p([62, 10, 0, 4], 0.04, { col: { f: [0, -2, -4] }, d: 600 }), p([-22, 14, 0, 96], 0.42, { col: { f: [0, -2, -4] }, d: 1200, q: 400 })] };
+  })(),
+  ref_long_stretch: (() => {
+    const p = (x: number, y: number, t: number, carro: number, e: P = {}): Pose => ({ t, fr: 'cw', cab: { f: -4 }, ancla: ['pelvis', [x, y]], pc: { o: { n: 'carro', d: [-14, 17, 0] }, p: -80 }, bc: { o: 'barra' }, ap: { carro }, d: 1200, q: 300, ...e });
+    return { aparato: 'reformer', poses: [p(200, 111.5, 32, 0, { q: 500 }), p(179.5, 110.4, 31, 0.5, { d: 1400, q: 300 })] };
+  })(),
+  ref_heel_raises: (() => {
+    // Las piernas no se doblan: el carro solo se mueve lo que da el tobillo
+    const p = (ang: number, carro: number, e: P = {}): Pose => ({ t: 180, fr: 'cw', h: 162, ancla: ['hombros', 'hombro'], pc: { o: { n: 'barra', d: [2, 3, 0] }, p: ang, punta: true }, bc: [-3, 6, 0, 0], ap: { carro }, d: 900, q: 300, ...e });
+    return { aparato: 'reformer', poses: [p(60, 0.814, { q: 300 }), p(92, 0.606, { d: 1100 }), p(38, 0.913, { d: 1100, q: 500 })] };
+  })(),
+  ref_knee_stretch_flat: (() => {
+    const p = (x: number, y: number, t: number, carro: number, e: P = {}): Pose => ({ t, fr: 'cw', cab: { f: -2 }, ancla: ['pelvis', [x, y]], pc: { o: { n: 'carro', d: [-12, 6, 0] }, p: 170, polo: 'f' }, bc: { o: 'barra' }, ap: { carro }, d: 1000, q: 200, ...e });
+    return { aparato: 'reformer', poses: [p(150, 92.5, 28, 0, { q: 400 }), p(150.3, 96.3, 25, 0.4, { d: 1100, q: 250 })] };
+  })(),
+  ref_hundred: (() => {
+    const cur: P = { col: { f: [0, 14, 20] }, cab: { f: 18, n: 6 } };
+    const p = (bc: number, carro: number, e: P = {}): Pose => ({ t: 180, fr: 'cw', ancla: ['pelvis', 'cadera'], pc: [48, 0, 0, 0, 70], bc: [bc, 5, 0, 0], correas: 'manos', ap: { carro }, d: 200, ...e });
+    return { aparato: 'reformer', poses: [
+      p(90, 0.1, { cab: { f: 10 }, pc: MESA, d: 900, q: 300 }), p(40, 0.45, { ...cur, d: 1200, q: 200 }),
+      p(48, 0.44, cur), p(33, 0.46, cur), p(48, 0.44, cur), p(33, 0.46, cur), p(48, 0.44, cur), p(33, 0.46, cur), p(48, 0.44, cur), p(33, 0.46, cur), p(40, 0.45, { ...cur, q: 300 }),
+    ] };
+  })(),
+  ref_short_spine: (() => {
+    const p = (t: number, f: number[], pc: number[], carro: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, h: 162, ancla: ['hombros', 'hombro'], pc, bc: [-3, 8, 0, 0], correas: 'pies', ap: { carro }, d: 1200, q: 250, ...e });
+    return { aparato: 'reformer', cam: { yaw: 14, pitch: 6 }, poses: [
+      p(180, [0, 0, 0], [105, 28, 45, 110, 40], 0.12, { q: 400 }), p(180, [0, 0, 0], [58, 6, 20, 0, 50], 0.44), p(254, [18, 26, 24], [96, 4, 10, 0, 50], 0.02, { d: 1600 }),
+      p(254, [18, 26, 24], [122, 26, 40, 105, 40], 0.02, { d: 1000 }), p(206, [4, 14, 10], [118, 28, 45, 112, 40], 0.06, { d: 1600, q: 0 }),
+    ] };
+  })(),
+  ref_swan: (() => {
+    const p = (f: number[], cab: number, carro: number, e: P = {}): Pose => ({ t: 0, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', { n: 'cajaX', d: [60, 6.5, 0] }], pc: [0, 0, 0, 0, 85], bc: { o: 'barra', polo: [-0.4, -1, 0] }, ap: { carro }, d: 1200, q: 300, ...e });
+    return { aparato: 'reformer', opc: ['caja'], poses: [p([0, 0, 0], -4, 0, { q: 400 }), p([-6, -14, -18], -12, 0.42, { d: 1600, q: 600 })] };
+  })(),
+  ref_footwork_prehensil: (() => {
+    // Dedos sobre la barra y talón por debajo, como si el pie la abrazara
+    const garra: Apoyo = { o: { n: 'barra', d: [1, 7, 0] }, p: 100, punta: true };
+    const p = (carro: number, e: P = {}): Pose => ({ t: 180, fr: 'cw', h: 162, ancla: ['hombros', 'hombro'], pc: garra, bc: [-3, 6, 0, 0], ap: { carro }, d: 1100, q: 250, ...e });
+    return { aparato: 'reformer', poses: [p(0, { q: 300 }), p(0.5, { d: 1200 })] };
+  })(),
+  ref_box_t: (() => {
+    const p = (bc: number[], carro: number, e: P = {}): Pose => ({ t: 180, fr: 'ccw', cab: { f: -6 }, ancla: ['pelvis', { n: 'cajaX', d: [82, 6.5, 0] }], pc: [0, 0, 0, 0, 80], bc, correas: 'manos', ap: { carro }, d: 1200, q: 300, ...e });
+    return { aparato: 'reformer', opc: ['caja'], cam: { yaw: 18, pitch: 42 }, poses: [p([150, 14, 0, 0], 0.06, { q: 400 }), p([-6, 90, 0, 0], 0.36, { col: { f: [0, -6, -10] }, cab: { f: -4 }, d: 1500, q: 700 })] };
+  })(),
+  // ---------- Cadillac ----------
+  cad_roll_down: (() => {
+    const p = (t: number, f: number[], cab: number, barra: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [132, 75]], pc: { o: [215, 71], p: 80 }, bc: { o: 'barra', polo: 'd' }, ap: { barra }, d: 1200, q: 200, ...e });
+    return { aparato: 'cadillac', opc: ['barraArriba'], poses: [
+      p(90, [0, 0, 0], 0, 149, { q: 400 }), p(98, [8, 14, 16], 16, 144), p(138, [10, 16, 18], 18, 180, { d: 1700, q: 500 }), p(98, [8, 14, 16], 16, 144, { d: 1600 }), p(90, [0, 0, 0], 0, 149, { d: 900 }),
+    ] };
+  })(),
+  cad_seated_rowing: (() => {
+    const p = (bc: number[], e: P = {}): Pose => ({ t: 90, fr: 'ccw', ancla: ['pelvis', [120, 75]], pc: { o: [36, 71], p: 92 }, bc, muelles: 'manos', d: 1100, q: 250, ...e });
+    return { aparato: 'cadillac', opc: ['muelleBajo'], cam: { yaw: -14, pitch: 8 }, poses: [p([80, 10, 0, 4], { q: 400 }), p([80, 10, 0, 4], { col: { f: [0, -2, -4] }, d: 600 }), p([-14, 20, 0, 108], { col: { f: [0, -2, -4] }, d: 1200, q: 400 })] };
+  })(),
+  cad_mermaid_bar: (() => {
+    const p = (l: number[], barra: number, abd: number, e: P = {}): Pose => ({ t: 90, fr: 'z', col: { l }, ancla: ['pelvis', [108, 75]], pc: CRUZADAS, bc: { o: 'barra', polo: 'd' }, bl: [0, abd, 0, 6], ap: { barra }, d: 1300, q: 300, ...e });
+    return { aparato: 'cadillac', opc: ['barraAbajo'], poses: [p([0, 0, 0], 176, 20, { q: 400 }), p([0, 0, 0], 176, 165, { d: 900, q: 150 }), p([8, 14, 16], 150, 176, { d: 1500, q: 700 }), p([0, 0, 0], 176, 165, { d: 1300, q: 150 })] };
+  })(),
+  cad_seated_back_ext: (() => {
+    const p = (f: number[], cab: number, barra: number, e: P = {}): Pose => ({ t: 90, fr: 'ccw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [140, 75]], pc: { o: [57, 71], p: 95 }, bc: { o: 'barra', polo: 'fuera' }, ap: { barra }, d: 1300, q: 400, ...e });
+    return { aparato: 'cadillac', opc: ['barraArriba'], poses: [p([0, 2, 4], 0, 150, { q: 400 }), p([-3, -14, -22], -14, 137, { d: 1700, q: 700 })] };
+  })(),
+  cad_cat_stretch: (() => {
+    const p = (t: number, f: number[], cab: number, x: number, barra: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [x, 112.5]], pc: { o: [81, 72], p: 180, polo: 'f' }, bc: { o: 'barra' }, ap: { barra }, d: 1400, q: 300, ...e });
+    return { aparato: 'cadillac', opc: ['barraAbajo'], poses: [p(88, [0, 0, 0], 0, 123, 156, { q: 400 }), p(62, [12, 20, 22], 26, 114, 194, { d: 1700, q: 500 }), p(50, [0, -8, -10], -8, 112, 139, { d: 1700, q: 500 })] };
+  })(),
+  cad_standing_pull_down: (() => {
+    const p = (b: number, e: P = {}): Pose => ({ t: 90, fr: 'cw', ancla: ['tobillo:pc', [-62, 3]], pc: [0, 0, 0, 0, 0, 0], bc: [b, 9, 0, 0], muelles: 'manos', d: 1200, q: 300, ...e });
+    return { aparato: 'cadillac', poses: [p(94, { q: 400 }), p(94, { col: { f: [0, -2, -3] }, d: 500 }), p(2, { col: { f: [0, -2, -3] }, d: 1400, q: 500 })] };
+  })(),
+  cad_hamstring_spring: (() => {
+    const p = (a: number, e: P = {}): Pose => sup(100, { pc: [a, 0, 0, 0, 20], pl: LARGA, bc: BRAZOS, muelles: 'pc', d: 1300, q: 300, ...e }, YC);
+    return { aparato: 'cadillac', poses: [p(56, { q: 300 }), p(100, { d: 1700, q: 900 }), p(84, { d: 1000, q: 200 })] };
+  })(),
+  cad_roll_up_bar: (() => {
+    const p = (t: number, f: number[], cab: number, y: number, brazo: number, e: P = {}): Pose => ({ t, fr: 'ccw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [118, y]], pc: { o: [35, 71], p: 92 }, bc: [brazo, 10, 0, 0], muelles: 'manos', d: 1100, q: 150, ...e });
+    return { aparato: 'cadillac', extras: [{ tipo: 'barra', a: { j: 'muneca:bc', d: [0, 0, 10] }, b: { j: 'muneca:bl', d: [0, 0, -10] } }], poses: [
+      p(0, [0, 0, 0], 10, YC, 78, { q: 400 }), p(0, [0, 16, 22], 20, YC, 64, { d: 900 }), p(42, [10, 16, 18], 18, 75, 92, { d: 1200, q: 0 }), p(84, [8, 14, 16], 16, 75, 122, { q: 0 }), p(92, [0, 0, 0], 0, 75, 84, { d: 700, q: 500 }),
+      p(84, [8, 14, 16], 16, 75, 122, { d: 800, q: 0 }), p(42, [10, 16, 18], 18, 75, 92, { q: 0 }), p(0, [0, 16, 22], 20, YC, 64, { d: 1200, q: 0 }),
+    ] };
+  })(),
+  cad_teaser: (() => {
+    const p = (t: number, f: number[], cab: number, y: number, barra: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [165, y]], pc: [228 - t, 0, 0, 0, 70], bc: { o: 'barra', polo: 'fuera' }, ap: { barra }, d: 1200, q: 200, ...e });
+    return { aparato: 'cadillac', opc: ['barraArriba'], poses: [
+      p(180, [0, 0, 0], 10, YC, 184, { q: 400 }), p(180, [0, 12, 18], 18, YC, 176, { d: 900, q: 0 }), p(150, [12, 16, 16], 16, 74, 156, { d: 900, q: 0 }), p(124, [4, 6, 5], 3, 76, 140, { d: 1000, q: 1100 }), p(150, [12, 16, 16], 16, 74, 156, { d: 1000, q: 0 }),
+    ] };
+  })(),
+  cad_tower: (() => {
+    const pieB: Apoyo = { o: { n: 'barra', d: [6, 4, 0] }, p: 180, polo: [-1, 0.4, 0] };
+    const p = (t: number, f: number[], barra: number, e: P = {}): Pose => ({ t, fr: 'ccw', col: { f }, h: 8, ancla: ['hombros', [220, YC]], pc: pieB, bc: BRAZOS, ap: { barra }, d: 1300, q: 300, ...e });
+    return { aparato: 'cadillac', opc: ['barraAbajo'], poses: [p(0, [0, 0, 0], 165, { q: 400 }), p(0, [0, 0, 0], 146.5), p(-85, [20, 25, 25], 121, { d: 1900, q: 500 }), p(0, [0, 0, 0], 146.5, { d: 2000 })] };
+  })(),
+  cad_monkey: (() => {
+    const p = (t: number, f: number[], cab: number, y: number, barra: number, pp: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [165, y]], pc: { o: { n: 'barra', d: [0, -4, 0] }, p: pp, polo: [-0.6, 1, 0.5] }, pl: { o: { n: 'barra', d: [0, -4, 0] }, p: pp, polo: [-0.6, 1, -0.5] }, bc: { o: { n: 'barra', d: [0, 0, 20] }, polo: 'fuera' }, bl: { o: { n: 'barra', d: [0, 0, -20] }, polo: 'fuera' }, ap: { barra }, d: 1400, q: 400, ...e });
+    return { aparato: 'cadillac', opc: ['barraAbajo'], cam: { yaw: 10, pitch: 6 }, poses: [p(180, [0, 8, 10], 12, YC, 178, 100, { q: 400 }), p(152, [14, 20, 20], 20, 78, 143, 150, { d: 1700, q: 600 })] };
+  })(),
+  cad_thigh_stretch: (() => {
+    const p = (t: number, e: P = {}): Pose => ({ t, fr: 'ccw', ancla: ['rodilla:pc', [128, 71]], pc: [0, 0, 0, 180 - t, 90], bc: [t - 4, 8, 0, 0], muelles: 'manos', d: 1300, q: 400, ...e });
+    return { aparato: 'cadillac', poses: [p(90, { q: 400 }), p(60, { d: 1600, q: 600 })] };
+  })(),
+  cad_leg_openings: (() => {
+    const p = (abd: number, e: P = {}): Pose => sup(100, { pc: [60, abd, abd * 0.7, 0, 45], bc: [-4, 12, 0, 0], muelles: 'pies', d: 1200, q: 250, ...e }, YC);
+    return { aparato: 'cadillac', cam: { yaw: 42, pitch: 14 }, poses: [p(3, { q: 300 }), p(36, { d: 1300, q: 500 })] };
+  })(),
+  cad_prone_swan_springs: (() => {
+    const p = (f: number[], cab: number, bc: number[], e: P = {}): Pose => ({ t: 180, fr: 'ccw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [150, YC]], pc: [0, 0, 0, 0, 88], bc, muelles: 'manos', d: 1200, q: 300, ...e });
+    return { aparato: 'cadillac', opc: ['muelleBajo'], poses: [p([0, 0, 0], -6, [172, 8, 0, 0], { q: 400 }), p([0, -2, -4], -8, [166, 10, 0, 0], { d: 700, q: 200 }), p([-3, -12, -16], -8, [-8, 14, 0, 0], { d: 1500, q: 700 })] };
+  })(),
+  cad_supine_triceps: (() => {
+    const p = (codo: number, e: P = {}): Pose => sup(125, { pc: { o: [186, 69], p: 0 }, bc: [4, 7, 0, codo], muelles: 'manos', d: 1200, q: 300, ...e }, YC);
+    return { aparato: 'cadillac', poses: [p(108, { q: 300 }), p(3, { d: 1300, q: 400 })] };
+  })(),
+  // ---------- Silla ----------
+  chair_washer_woman: (() => {
+    const p = (t: number, f: number[], cab: number, pedal: number, e: P = {}): Pose => ({ t, fr: 'ccw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [290, 88]], pc: { o: [300, M + 3], p: 180 }, bc: { o: 'pedal' }, ap: { pedal }, d: 1300, q: 400, ...e });
+    return { aparato: 'silla', opc: ['mat'], poses: [p(146, [16, 24, 24], 22, 17, { q: 400 }), p(164, [20, 28, 26], 24, 4, { d: 1600, q: 500 })] };
+  })(),
+  chair_mermaid: (() => {
+    const p = (l: number, pedal: number, abd: number, e: P = {}): Pose => ({ t: 90, fr: 'z', col: { l: [l * 0.26, l * 0.36, l * 0.38] }, cab: { l: l * 0.15 }, ancla: ['pelvis', [202, 73]], pc: [90, 6, 0, 85, 25], bc: { o: { n: 'pedal', d: [0, 6, 0] }, polo: 'b' }, bl: [0, abd, 0, 6], ap: { pedal }, d: 1300, q: 300, ...e });
+    return { aparato: 'silla', cam: { yaw: 16, pitch: 12 }, poses: [p(12, 32, 20, { q: 400 }), p(12, 32, 165, { d: 900, q: 150 }), p(48, 21, 176, { d: 1500, q: 700 }), p(12, 32, 165, { q: 150 })] };
+  })(),
+  chair_pull_up: (() => {
+    const p = (t: number, f: number[], cab: number, x: number, y: number, pedal: number, e: P = {}): Pose => ({ t, fr: 'ccw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [x, y]], pc: { o: 'pedal', p: 205, punta: true }, bc: { o: [176, 66.5] }, ap: { pedal }, d: 1300, q: 400, ...e });
+    return { aparato: 'silla', poses: [p(150, [6, 10, 10], 10, 229, 103, 4, { q: 400 }), p(172, [10, 14, 14], 18, 214, 132, 26, { d: 1700, q: 700 })] };
+  })(),
+  chair_single_leg_pump: (() => {
+    const p = (pedal: number): Pose => ({ t: 90, fr: 'cw', ancla: ['pelvis', [188, 70]], pc: { o: 'pedal', p: -24, punta: true }, pl: [91, 0, 0, 0, 50], bc: { o: [172, 66.5] }, ap: { pedal }, d: 1100, q: 250 });
+    return { aparato: 'silla', poses: [p(17), p(3)] };
+  })(),
+  chair_bridge_pedal: (() => {
+    const xh = 336, apoyo = (p: number): Apoyo => ({ o: 'pedal', p, punta: true });
+    const pu = (t: number, pp: number, pedal: number, e: P = {}): Pose => ({ t, fr: 'ccw', h: 8, ancla: ['hombros', [xh, YS]], pc: apoyo(pp), bc: { o: [xh - 52, M + 3], polo: 'fuera' }, ap: { pedal }, d: 1000, ...e });
+    return { aparato: 'silla', opc: ['mat'], poses: [
+      pu(0, 112, 17, { q: 400 }), pu(0, 150, 4, { d: 1100, q: 150 }), pu(-32, 146, 4, { col: { f: [0, 16, 14] }, d: 1200 }), pu(-26, 146, 4, { d: 600, q: 1000 }), pu(-32, 146, 4, { col: { f: [0, 16, 14] } }), pu(0, 150, 4, { d: 900 }),
+    ] };
+  })(),
+  chair_calf_press: (() => {
+    const p = (pp: number, pedal: number, e: P = {}): Pose => ({ t: 90, fr: 'cw', ancla: ['pelvis', [172, 70]], pc: { o: 'pedal', p: pp, punta: true }, bc: { o: [156, 66.5] }, ap: { pedal }, d: 1000, q: 300, ...e });
+    return { aparato: 'silla', poses: [p(-2, 18, { q: 300 }), p(-52, 9, { d: 1000, q: 400 })] };
+  })(),
+  // ---------- Corrector de columna y Ladder Barrel ----------
+  bar_short_box_flat: (() => {
+    const p = (t: number, e: P = {}): Pose => ({ t, fr: 'cw', ancla: ['pelvis', [126, 102]], pc: { o: [205, 77], p: 30 }, bc: [82, 6, 0, 0], d: 1300, q: 300, ...e });
+    return { aparato: 'barril', opc: ['escalera'], poses: [p(89, { q: 400 }), p(122, { d: 1600, q: 600 })] };
+  })(),
+  bar_short_box: (() => {
+    const p = (t: number, f: number[], cab: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [126, 102]], pc: { o: [205, 77], p: 30 }, bc: [74, 6, 0, 0], d: 1200, q: 200, ...e });
+    return { aparato: 'barril', opc: ['escalera'], poses: [p(88, [0, 0, 0], 0, { q: 400 }), p(98, [8, 14, 16], 16), p(160, [10, 16, 16], 16, { d: 1700, q: 500 }), p(98, [8, 14, 16], 16, { d: 1600 }), p(88, [0, 0, 0], 0, { d: 900 })] };
+  })(),
+  bar_side_leg_lift: (() => {
+    const p = (abd: number, e: P = {}): Pose => ({ t: 180, fr: 'z', col: { l: [-4, -9, -9] }, cab: { l: -2 }, ancla: ['pelvis', [122, 107]], pc: [-8, abd, 0, 0, 60], pl: { o: [204, 94, 0], polo: 'f', pie: 0 }, bl: { o: [62, 36, 0], polo: 'b' }, bc: [0, -10, 0, 0], d: 1100, q: 300, ...e });
+    return { aparato: 'barril', opc: ['escalera'], cam: { yaw: 12, pitch: 8 }, poses: [p(-2, { q: 400 }), p(34, { d: 1100, q: 400 })] };
+  })(),
+  bar_side_stretch_standing: (() => {
+    const p = (t: number, x: number, l: number[], abd: number, mano: V3, e: P = {}): Pose => ({ t, fr: 'z', col: { l }, ancla: ['pelvis', [x, 86.6]], pc: { o: [56, 3], polo: 'f', pie: 0 }, pl: { o: [36, 3], polo: 'f', pie: 0 }, bc: { o: mano, polo: 'd' }, bl: [0, abd, 0, 4], d: 1300, q: 300, ...e });
+    return { aparato: 'barril', opc: ['escalera'], poses: [p(90, 46, [0, 0, 0], 14, [92, 90, 8], { q: 400 }), p(90, 46, [0, 0, 0], 168, [92, 90, 8], { d: 900, q: 150 }), p(68, 47, [16, 22, 24], 176, [134, 99, 8], { ancla: ['pelvis', [47, 84]], pc: { o: [56, 3], polo: 'f', pie: -22 }, pl: { o: [36, 3], polo: 'f', pie: 0 }, d: 1700, q: 800 }), p(90, 46, [0, 0, 0], 168, [92, 90, 8], { d: 1300, q: 150 })] };
+  })(),
+  sc_hip_flexor_stretch: (() => {
+    const suelo: Apoyo = { o: [198, M + 3], p: 0 };
+    const p = (e: P): Pose => ({ t: 195, fr: 'cw', col: { f: [0, -12, -12] }, h: 178, ancla: ['pelvis', [140, 34.5]], pc: suelo, pl: suelo, bc: [0, 25, 0, 0], d: 1200, q: 300, ...e });
+    const abraza: P = { pc: [112, 0, 0, 128, 40], bc: { o: { j: 'rodilla:pc', d: [2, -7, 0] }, polo: 'fuera' }, bl: { o: { j: 'rodilla:pc', d: [-2, -9, -5] }, polo: 'fuera' } };
+    return { aparato: 'barril', poses: [p({ q: 400 }), p({ ...abraza, d: 1300 }), p({ ...abraza, pl: { o: [218, 8], p: 62 }, d: 1500, q: 1400 }), p({ ...abraza })] };
+  })(),
+  sc_thoracic_ext_seated: (() => {
+    const p = (t: number, f: number[], cab: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [190, 12]], pc: { o: [240, M + 3], p: 0 }, bc: nuca(7), bl: nuca(-7), d: 1400, q: 400, ...e });
+    return { aparato: 'barril', poses: [p(136, [0, 6, 10], 14, { q: 400 }), p(148, [0, -10, -22], -4, { d: 1700, q: 700 })] };
+  })(),
+  sc_side_kick: (() => {
+    const p = (fl: number, e: P = {}): Pose => ({ t: 178, fr: 'z', col: { l: [-3, -7, -7] }, cab: { l: 6 }, ancla: ['pelvis', [160, 41]], pc: [fl, 12, 0, 0, 60], pl: { o: [240, 14, 0], polo: 'f', pie: 40 }, bl: { o: [82, M + 3, 26], polo: 'b' }, bc: { o: [112, M + 3, 34], polo: 'b' }, d: 1000, q: 150, ...e });
+    return { aparato: 'barril', cam: { yaw: -30, pitch: 28 }, poses: [p(0, { q: 300 }), p(62), p(-20, { d: 1200 }), p(0, { d: 700 })] };
+  })(),
+  sc_hundred: (() => {
+    const p = (b: number, e: P = {}): Pose => ({ t: 148, fr: 'cw', col: { f: [0, -9, -13] }, cab: { f: 2 }, ancla: ['pelvis', [188, 12]], pc: [77, 0, 0, 0, 65], bc: [b, 6, 0, 0], d: 200, ...e });
+    return { aparato: 'barril', poses: [p(8, { pc: { o: [240, M + 3], p: 0 }, d: 900, q: 400 }), p(20, { d: 1300, q: 200 }), p(28), p(12), p(28), p(12), p(28), p(12), p(28), p(12), p(20, { q: 300 })] };
+  })(),
+  sc_roll_up: (() => {
+    const p = (t: number, f: number[], cab: number, brazo: number, e: P = {}): Pose => ({ t, fr: 'cw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [190, 12]], pc: { o: [240, M + 3], p: 0 }, bc: [brazo, 6, 0, 0], d: 1100, q: 150, ...e });
+    return { aparato: 'barril', poses: [p(150, [0, -8, -12], -2, 150, { q: 400 }), p(148, [0, 6, 14], 18, 92, { d: 1000, q: 0 }), p(112, [8, 14, 16], 16, 104, { d: 1100, q: 0 }), p(90, [0, 0, 0], 0, 88, { d: 800, q: 500 }), p(112, [8, 14, 16], 16, 104, { d: 900, q: 0 }), p(148, [0, 6, 14], 18, 92, { d: 1200, q: 0 })] };
   })(),
 };
