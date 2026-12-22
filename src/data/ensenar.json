@@ -3458,22 +3458,23 @@
  },
  "fund_costal_oposicion": {
   "pasos": [
-   "Supino en neutro, respira hacia las costillas",
-   "Lleva un brazo hacia atrás y alarga la pierna contraria a la vez",
-   "Vuelve cerrando las costillas"
+   "Supino con las rodillas dobladas y los brazos en cruz, palmas al techo",
+   "Exhala en 3 tiempos: estira una pierna por el suelo con el pie en flex y, a la vez, sube el brazo del mismo lado a la vertical y llévalo hacia la otra mano",
+   "Aprieta cuádriceps y glúteo contra la colchoneta: gira la caja torácica, no solo el brazo",
+   "Inspira y vuelve"
   ],
-  "cue": "Brazo y pierna llegan a la vez, las costillas no se abren",
+  "cue": "Pierna y brazo llegan a la vez, y giran las costillas",
   "errores": [
    {
     "error": "Tensión en el hombro",
-    "corregir": "Reducir el recorrido del brazo"
+    "corregir": "Girar las costillas y dejar el brazo en la vertical"
    },
    {
     "error": "Pierde el neutro",
-    "corregir": "Menos pierna y exhalar al alargar"
+    "corregir": "Estirar menos la pierna y exhalar al alargar"
    }
   ],
-  "senal": "6 por lado sin que la caja torácica se levante"
+  "senal": "5 por lado con pierna y brazo llegando a la vez y el hombro suelto"
  },
  "fund_rotacion_lateral": {
   "pasos": [

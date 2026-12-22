@@ -131,12 +131,13 @@ export const ESQUEMAS: Record<string, Esquema> = {
     const p = (carro: number, e: P = {}): Pose => ({ t: 90, fr: 'z', ancla: ['pelvis', { n: 'carro', d: [32, 9, 0] }], pc: CRUZADAS, bc: { o: 'barra', polo: 'd' }, bl: [0, 165, 0, 10], ap: { carro }, d: 1000, q: 300, ...e });
     return { aparato: 'reformer', poses: [p(0.05), p(0.6, { col: { l: [8, 14, 16] }, bl: [0, 178, 0, 5], d: 1600, q: 600 })] };
   })(),
-  fund_costal_oposicion: { aparato: 'mat', poses: [
-    sup(150, { q: 400 }),
-    sup(150, { bl: [160, 6, 0, 0], pc: { o: [232, 7], p: 70 }, pl: pieSuelo(150), d: 1300, q: 500 }),
-    sup(150, { q: 400 }),
-    sup(150, { bc: [160, 6, 0, 0], bl: BRAZOS, pl: { o: [232, 7], p: 70 }, pc: pieSuelo(150), d: 1300, q: 500 }),
-  ] },
+  // Manual de suelo, pág. 2: pierna y brazo del mismo lado; el brazo cruza hacia la otra mano y giran las costillas
+  fund_costal_oposicion: (() => {
+    const T = [0, 88, 0, 0], quieta: Apoyo = { o: [103, M + 3, -72.4], polo: 'u' }, larga: Apoyo = { o: [232, 7], p: 70 };
+    const p = (r: number, e: P = {}): Pose => sup(150, { col: { r: [r * 0.1, r * 0.35, r * 0.55] }, cab: { f: 10, r: r * 0.4 }, bc: T, bl: quieta, pl: pieSuelo(150), d: 900, ...e });
+    const media = (e: P = {}): Pose => p(10, { pc: { o: [221, 6], p: 40 }, bc: [90, 0, 0, 0], ...e });
+    return { aparato: 'mat', cam: { yaw: 40, pitch: 32 }, poses: [p(0, { q: 400 }), media(), p(30, { pc: larga, bc: { o: [102, 27, -39], polo: 'u' }, q: 800 }), media()] };
+  })(),
   acc_fitball_equilibrio: (() => {
     const p = (e: P = {}): Pose => ({ t: 90, fr: 'z', ancla: ['pelvis', [150, 73]], pc: { o: [172, 6, 38], polo: 'f' }, pl: { o: [128, 6, 38], polo: 'f' }, bc: { o: { j: 'pelvis', d: [16, 10, 0] }, polo: 'fuera' }, bl: { o: { j: 'pelvis', d: [-16, 10, 0] }, polo: 'fuera' }, d: 900, q: 500, ...e });
     return { aparato: 'mat', opc: ['sinMat'], extras: [{ tipo: 'balon', c: [150, 32, 0], r: 32 }], poses: [p(), p({ pc: { o: [175, 17, 44], polo: 'f' }, d: 1000, q: 1200 })] };
@@ -746,6 +747,10 @@ export const ESQUEMAS: Record<string, Esquema> = {
     const pies: Apoyo = { o: [242, 2], p: -30, punta: true };
     const p = (t: number, f: number[], cab: number, e: P = {}): Pose => ({ t, fr: 'ccw', col: { f }, cab: { f: cab }, ancla: ['pelvis', [165, 66]], pc: pies, bc: { o: { j: 'cabeza', d: [2, 2, 9] }, polo: 'fuera' }, bl: { o: { j: 'cabeza', d: [2, 2, -9] }, polo: 'fuera' }, d: 1300, q: 400, ...e });
     return { aparato: 'mat', extras: [{ tipo: 'balon', c: [150, 32, 0], r: 32 }, { tipo: 'pared', x: 248 }], poses: [p(210, [4, 8, 8], 6, { q: 400 }), p(140, [0, 0, 0], -4, { d: 1500, q: 700 })] };
+  })(),
+  acc_fitball_pared: (() => {
+    const p = (t: number, e: P = {}): Pose => ({ t, fr: 'cw', ancla: ['tobillo:pc', [86, M + 3]], pc: [0, 0, 0, 0, 0, 0], bc: { o: [165, 126, 13], polo: [-0.3, -1, 0.6] }, bl: { o: [165, 126, -13], polo: [-0.3, -1, -0.6] }, d: 1300, q: 300, ...e });
+    return { aparato: 'mat', extras: [{ tipo: 'pared', x: 230 }, { tipo: 'balon', c: [198, 126, 0], r: 32 }], poses: [p(78), p(70, { d: 1500, q: 400 })] };
   })(),
   acc_pesas_sentadilla: { aparato: 'mat', extras: [{ tipo: 'pesa', a: { j: 'muneca:bc' } }, { tipo: 'pesa', a: { j: 'muneca:bl' } }], poses: [
     { t: 90, fr: 'cw', ancla: ['pelvis', [148, 90]], pc: { o: [150, 6], p: 0 }, bc: [0, 6, 0, 0], d: 900, q: 400 },

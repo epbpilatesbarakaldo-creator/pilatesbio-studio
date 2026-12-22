@@ -1,6 +1,8 @@
 // Auditoría de etiquetas de riesgo: la posición, los movimientos y el nombre de cada ejercicio
 // implican ciertos tags. Si falta uno, el motor de reglas dejaría pasar algo peligroso.
-import { EX } from '../src/data';
+import { EX, PATS } from '../src/data';
+import EN from '../src/data/ensenar.json';
+import { resolver } from '../src/engine/rules';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const INVERSION = /rollover|roll over|jackknife|jack knife|corkscrew|boomerang|control balance|tower|short spine|long spine|overhead|rocker con|teaser.*over|bicycle|scissors \(invert|candle|vela|pike.*inver|airplane|hip circles invert/;
@@ -27,11 +29,31 @@ const reglas: [string, (e: any, t: Set<string>, m: Set<string>, n: string) => bo
   ['cadera >90', (e, t, m, n) => (t.has('inversion') || /elephant|washer|hamstring stretch|estiramiento de isquios|roll up|neck pull|single straight leg/.test(n)) && !t.has('flexion_cadera_profunda'), 'inversión, pica o estiramiento de isquios sin flexion_cadera_profunda'],
   // Bloque Sculpt (15/12/2026): el peso en manos o tobillos se declara con carga_externa y el nombre lo dice
   ['pesas', (e, t, m, n) => /mancuerna|tobillera|\bpesas?\b/.test(n) !== t.has('carga_externa'), 'nombre con pesas o tobilleras y tag carga_externa no coinciden'],
+  // Segunda lectura de las fichas (22/12/2026): el mismo gesto lleva la misma etiqueta en todos los aparatos
+  ['brazo arriba', (e, t, m, n) => /superman|mermaid|sirenita|dead bug/.test(n) && !t.has('overhead'), 'brazo por encima de 90° sin overhead'],
+  ['roll back', (e, t, m, n) => e.posicion === 'sentado' && /roll ?(back|down)/.test(n) && !t.has('flexion_espinal_cargada'), 'roll back sentado sin flexión cargada'],
+  ['short box plana', (e, t, m, n) => /short box/.test(n) && /flat|plana/.test(n) && !t.has('presion_intraabdominal_alta'), 'bisagra atrás sentado sin presion_intraabdominal_alta'],
+  ['pierna atras', (e, t, m, n) => /side kick/.test(n) && !t.has('extension_cadera_final'), 'la pierna va atrás sin extension_cadera_final'],
+  ['thigh stretch', (e, t, m, n) => /thigh stretch|rest position/.test(n) && !t.has('flexion_rodilla_profunda_carga'), 'rodilla a más de 90° con el peso del cuerpo sin la etiqueta'],
+  ['arco', (e, t) => e.id.startsWith('sc_') && t.has('supino') && /(espalda|lumbar|supino) sobre el arco/i.test(pasosDe(e.id)) && !t.has('extension_espinal') && !e.biomecanica?.espalda_sobre_arco,
+    'espalda sobre el arco sin extension_espinal ni espalda_sobre_arco: pasaría en estenosis'],
   ['tobillo', (e, t, m) => m.has('flex_plantar') && e.fisica !== 'gravedad' && !t.has('carga_tobillo') && e.posicion !== 'supino', 'flexión plantar con resistencia sin carga_tobillo'],
 ];
+const pasosDe = (id: string): string => { const x = (EN as any)[id]; return [...(x?.pasos || []), x?.cue || ''].join(' ') + ' ' + ((EX as any[]).find((e) => e.id === id)?.claves || []).join(' '); };
 for (const e of EX as any[]) {
   const t = new Set<string>(e.tags), m = new Set<string>(e.movimientos), n = norm(e.nombre + ' ' + e.id.replace(/_/g, ' '));
   for (const [id, f, txt] of reglas) if (f(e, t, m, n)) { console.log(`TAG ${e.id}: ${txt}`); mal++; }
+}
+// Variantes que prometían lo que no se puede hacer: sentado en la Silla con los pies en el pedal la rodilla no baja de unos 60°,
+// y la plancha en antebrazos sigue siendo la plancha entera (misma presión)
+for (const e of EX as any[]) for (const v of e.variantes || []) {
+  if (e.equipo === 'silla' && e.posicion === 'sentado' && (v.parametros?.flexion_rodilla_deg ?? 90) < 80) { console.log(`VARIANTE ${v.id}: rango que no se alcanza sentado en la Silla`); mal++; }
+  if ((v.elimina_tags || []).includes('presion_intraabdominal_alta') && /antebrazo/i.test(v.descripcion)) { console.log(`VARIANTE ${v.id}: en antebrazos la presión es la misma`); mal++; }
+}
+// Tumbarse sobre el arco no pasa donde la extensión está excluida
+for (const p of PATS as any[]) if (p.excluir.tags.includes('extension_espinal')) for (const e of EX as any[]) {
+  const r = resolver(e, [p], { trimestre: 2 }).ok;
+  if (r && r.params.espalda_sobre_arco) { console.log(`ARCO ${p.id}: ${e.id} -> ${r.id}`); mal++; }
 }
 console.log('ejercicios auditados', EX.length, '· problemas', mal);
 if (mal) process.exit(1);

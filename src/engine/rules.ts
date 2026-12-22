@@ -33,6 +33,9 @@ export function infracciones(tags: string[], params: any, pats: any[]): string[]
     const limC = p.limites?.flexion_cadera_max_deg, cad = params.flexion_cadera_max_deg;
     if (limC && cad != null && cad > limC && !(tags.includes('flexion_cadera_profunda') && p.excluir.tags.includes('flexion_cadera_profunda')))
       out.push(`${p.nombre}: flexión de cadera de unos ${cad}° (máximo ${limC}°)`);
+    // Tumbarse con la espalda sobre el arco extiende la columna aunque el gesto sea otro (Toe taps, Hundred en Spine Corrector)
+    if (params.espalda_sobre_arco && p.excluir.tags.includes('extension_espinal') && !tags.includes('extension_espinal'))
+      out.push(`${p.nombre}: espalda sobre el arco (extiende la columna)`);
   }
   return out;
 }
@@ -52,7 +55,8 @@ const puntos = (tags: string[], pats: any[]) => pats.reduce((s, p) => s + p.prio
 function hacer(ex: any, varId: string | undefined, pats: any[], ctx: Ctx, de?: string): Resuelto {
   const e = efectivo(ex, varId);
   return { key: ex.id + (varId ? ':' + varId : ''), base: ex, id: ex.id, nombre: e.nombre, tags: e.tags, params: e.params,
-    variante: varId, sustituidoDe: de, precauciones: precauciones(e.tags, pats, ctx), puntos: puntos(e.tags, pats) };
+    variante: varId, sustituidoDe: de, puntos: puntos(e.tags, pats),
+    precauciones: precauciones(e.params.espalda_sobre_arco ? [...e.tags, 'extension_espinal'] : e.tags, pats, ctx) };
 }
 
 export function resolver(ex: any, pats: any[], ctx: Ctx, varId?: string): { ok?: Resuelto; excl?: Excluido } {

@@ -19,6 +19,18 @@ for (const id of CONOCIDOS) if (!exById(id)) err('no existe', id);
 if (corto('Rolling Like a Ball (rodar como una pelota)') !== 'Rolling Like a Ball' || corto('Short Box: round back') !== 'Short Box: round back') err('nombre corto');
 if (esc(`<b>"a" & 'b'</b>`) !== '&lt;b&gt;&quot;a&quot; &amp; &#39;b&#39;&lt;/b&gt;') err('escape');
 
+// Lo que una segunda lectura (22/12/2026) encontró en alternativas que pasaban el motor: el motor decide por etiquetas y estas
+// reglas miran la postura. La alternativa a un ejercicio conocido no puede ser, en esas patologías:
+const NUNCA: [string[], string, (e: any, tags: string[]) => boolean][] = [
+  [['hernia_lumbar', 'protrusion_prolapso'], 'sentado con las piernas recogidas o piernas rectas altas contra el muelle', (e) => (e.posicion === 'sentado' && e.biomecanica?.flexion_cadera_max_deg > 90) || ['cad_leg_springs', 'cad_tower_prep', 'ref_feet_in_straps'].includes(e.id)],
+  [['hernia_cervical', 'latigazo'], 'cabeza sin apoyo (sentado en C, roll back o sobre el arco) o puente', (e, t) => t.includes('cabeza_elevada') || (e.posicion === 'sentado' && t.includes('flexion_espinal')) || !!e.biomecanica?.espalda_sobre_arco || /puente|bridg|pelvic curl/i.test(e.nombre)],
+  [['protesis_cadera'], 'pierna que se balancea tumbado de lado, o cadera a 90° empujando', (e) => (e.posicion === 'decubito_lateral' && e.movimientos.includes('flex_cadera')) || e.id === 'cad_tower_prep'],
+  [['posparto_inicial'], 'piernas en mesa, brazo y pierna en el aire o costado con carga', (e, t) => ['mat_toe_taps', 'fund_dead_bug', 'ref_dead_bug_straps', 'fund_superman', 'fund_hover', 'sc_toe_taps'].includes(e.id) || t.includes('inclinacion_lateral')],
+  [['posparto', 'suelo_pelvico', 'embarazo'], 'plancha o hover', (e, t) => e.id === 'fund_hover' || e.posicion === 'plancha' || t.includes('apoyo_manos_carga_alta')],
+  [['manguito_subacromial', 'inestabilidad_escapular'], 'brazos por encima de 90° o el peso del tronco en un hombro', (e, t) => t.includes('overhead') || e.id === 'fund_plancha_lateral' || e.id === 'chair_washer_woman'],
+  [['femoropatelar'], 'rodilla a más de 60° con carga', (e, t) => t.includes('flexion_rodilla_profunda_carga') || (e.equipo === 'silla' && e.posicion === 'sentado')],
+];
+
 let filas = 0;
 for (const p of PATS) {
   const c = CASOS_RESUELTOS.find((x) => x.pat === p.id)!, ctx = { trimestre: c.trimestre ?? 2 };
@@ -29,6 +41,7 @@ for (const p of PATS) {
     for (const id of f.ids) { const e = efectivo(exById(id)); if (!infracciones(e.tags, e.params, [p]).length) err(p.id, id, 'está permitido y sale como cambio'); }
     const a = efectivo(exById(f.aId), f.variante);
     if (infracciones(a.tags, a.params, [p]).length) err(p.id, f.aId, 'no pasa el motor');
+    for (const [pats, que, no] of NUNCA) if (pats.includes(p.id) && no(exById(f.aId), a.tags)) err(p.id, f.ids.join(', '), '→', f.aId, f.variante || '', '·', que);
   }
   const f = fichaDe(p.id), h = fichaHtml(p.id, '1 de enero de 2027');
   filas += f.suelo.length + f.aparatos.length;
