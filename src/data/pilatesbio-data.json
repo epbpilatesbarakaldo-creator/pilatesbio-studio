@@ -174,9 +174,9 @@
       ],
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
-        "mat_double_leg_stretch",
         "mat_criss_cross",
-        "mat_rolling_ball"
+        "mat_rolling_ball",
+        "mat_chest_lift"
       ],
       "movimientos": [
         "flex_tronco",
@@ -318,8 +318,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_roll_up",
-        "mat_teaser_prep",
-        "mat_rolling_ball"
+        "mat_rolling_ball",
+        "mat_chest_lift"
       ],
       "movimientos": [
         "flex_tronco",
@@ -1769,8 +1769,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_roll_up",
-        "mat_teaser_prep",
-        "mat_rolling_ball"
+        "mat_rolling_ball",
+        "mat_chest_lift"
       ],
       "movimientos": [
         "rot_tronco",
@@ -2301,7 +2301,8 @@
         "supino",
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": "flexion_tronco",
@@ -2802,8 +2803,8 @@
       "fuente": "Manual de suelo EPB Interpilates",
       "sustitutos": [
         "mat_roll_up",
-        "mat_teaser_prep",
-        "sc_teaser"
+        "acc_rulo_sls",
+        "acc_banda_uve_prep"
       ],
       "movimientos": [
         "flex_cadera",
@@ -2931,9 +2932,9 @@
         "Tensión cervical"
       ],
       "sustitutos": [
-        "mat_double_leg_stretch",
         "ref_short_box_round",
-        "sc_teaser"
+        "sc_teaser",
+        "ref_hundred_prep"
       ],
       "movimientos": [
         "flex_tronco",
@@ -3792,7 +3793,8 @@
         "supino",
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": "flexion_tronco",
@@ -4436,7 +4438,8 @@
         "supino",
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": "flexion_tronco",
@@ -5269,7 +5272,7 @@
       "sustitutos": [
         "mat_single_straight_leg",
         "mat_teaser",
-        "mat_double_leg_stretch"
+        "acc_rulo_prep_abdominal"
       ]
     },
     {
@@ -5586,7 +5589,7 @@
       "sustitutos": [
         "mat_rolling_ball",
         "mat_open_leg_rocker",
-        "mat_teaser_prep"
+        "acc_banda_rolling"
       ]
     },
     {
@@ -6032,7 +6035,8 @@
         "rodar_columna",
         "flexion_espinal_cargada",
         "palanca_larga_piernas",
-        "flexion_cadera_profunda"
+        "flexion_cadera_profunda",
+        "presion_intraabdominal_alta"
       ],
       "biomecanica": {
         "simulador": null,
@@ -7786,9 +7790,9 @@
       ],
       "fisica": "correas",
       "sustitutos": [
-        "cad_teaser",
-        "sc_teaser",
-        "mat_teaser_prep"
+        "ref_chest_lift_straps",
+        "ref_teaser_prep",
+        "cad_chest_lift_springs"
       ]
     },
     {
@@ -28565,7 +28569,7 @@
       "sustitutos": [
         "acc_aro_uve_prep",
         "mat_crab",
-        "mat_double_leg_stretch"
+        "mat_single_straight_leg"
       ],
       "origen": "repertorio"
     },
@@ -33940,15 +33944,99 @@
           "tipo": "ejercicio"
         },
         "ref_hundred": {
-          "por": "ref_hundred_prep",
+          "por": "ref_dead_bug_straps",
           "tipo": "ejercicio"
         },
         "ref_coordination": {
-          "por": "ref_hundred_prep",
+          "por": "ref_dead_bug_straps",
           "tipo": "ejercicio"
         },
         "ref_backstroke": {
-          "por": "ref_hundred_prep",
+          "por": "ref_dead_bug_straps",
+          "tipo": "ejercicio"
+        },
+        "mat_double_straight_leg": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_teaser_prep": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_teaser": {
+          "por": "fund_dead_bug",
+          "tipo": "ejercicio"
+        },
+        "mat_teaser2": {
+          "por": "fund_dead_bug",
+          "tipo": "ejercicio"
+        },
+        "mat_teaser3": {
+          "por": "fund_dead_bug",
+          "tipo": "ejercicio"
+        },
+        "mat_boomerang": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "mat_jackknife": {
+          "por": "mat_shoulder_bridge",
+          "tipo": "ejercicio"
+        },
+        "acc_pelota_leg_lowers": {
+          "por": "mat_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "acc_fitball_pase": {
+          "por": "acc_fitball_dead_bug",
+          "tipo": "ejercicio"
+        },
+        "acc_fitball_pike": {
+          "por": "fund_hover",
+          "tipo": "ejercicio"
+        },
+        "acc_rulo_pike": {
+          "por": "fund_hover",
+          "tipo": "ejercicio"
+        },
+        "ref_teaser_straps": {
+          "por": "ref_dead_bug_straps",
+          "tipo": "ejercicio"
+        },
+        "ref_overhead": {
+          "por": "ref_pelvic_curl",
+          "tipo": "ejercicio"
+        },
+        "ref_tendon_stretch": {
+          "por": "ref_elephant",
+          "tipo": "ejercicio"
+        },
+        "ref_horseback": {
+          "por": "ref_short_box_flat",
+          "tipo": "ejercicio"
+        },
+        "ref_pike": {
+          "por": "ref_knee_stretch_flat",
+          "tipo": "ejercicio"
+        },
+        "cad_teaser": {
+          "por": "cad_tower_prep",
+          "tipo": "ejercicio"
+        },
+        "cad_long_spine_springs": {
+          "por": "cad_tower_prep",
+          "tipo": "ejercicio"
+        },
+        "chair_pull_up": {
+          "por": "chair_kneeling_plank",
+          "tipo": "ejercicio"
+        },
+        "sc_teaser": {
+          "por": "sc_toe_taps",
+          "tipo": "ejercicio"
+        },
+        "bar_horseback": {
+          "por": "sc_toe_taps",
           "tipo": "ejercicio"
         }
       },
